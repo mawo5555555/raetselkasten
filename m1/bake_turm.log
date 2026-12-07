@@ -1,0 +1,1160 @@
+OBJ T_tisch 12
+OBJ M_beschlag 19184
+OBJ H_korpus 43180
+OBJ M_schild 108
+OBJ M_buchse 380
+OBJ E_buchse_loch 236
+OBJ H_lade 540
+OBJ H_lade_fut 176
+OBJ S_lade 108
+OBJ M_lade 588
+OBJ M_rad_ablage 3556
+OBJ H_fut_innen 1996
+OBJ E_innen 4860
+OBJ M_rad1 4800
+OBJ M_rad3 3412
+OBJ M_rad_heil 4396
+OBJ M_rad_bruch 3880
+OBJ H_tuer 592
+OBJ M_tuerknopf 444
+OBJ E_pendel 980
+OBJ M_gewicht 1536
+OBJ M_hebel 520
+OBJ M_glocke 4512
+DREIECKE 99996 OBJEKTE 23
+AO T_tisch 2048
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:30:46)
+Fra:1 Mem:249.58M (Peak 249.58M) | Time:499043:23:10.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:249.58M (Peak 249.58M) | Time:499043:23:10.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:249.58M (Peak 249.58M) | Time:499043:23:10.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:249.65M (Peak 249.65M) | Time:499043:23:10.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:249.66M (Peak 249.66M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:253.41M (Peak 253.41M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:253.49M (Peak 253.49M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:253.44M (Peak 253.49M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:254.67M (Peak 254.67M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:254.79M (Peak 254.79M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:255.45M (Peak 255.45M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:255.45M (Peak 255.45M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:255.54M (Peak 255.54M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:255.49M (Peak 255.54M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:255.66M (Peak 255.66M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:255.87M (Peak 255.87M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:256.01M (Peak 256.01M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:256.21M (Peak 256.21M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:256.22M (Peak 256.22M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:256.20M (Peak 256.22M) | Time:499043:23:10.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:258.41M (Peak 261.94M) | Time:499043:23:10.78 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:258.41M (Peak 261.94M) | Time:499043:23:10.78 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_T_tisch
+Fra:1 Mem:269.62M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:269.62M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:272.45M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:272.45M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:272.78M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:272.68M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:272.88M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:272.89M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:272.89M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:273.28M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:273.29M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:273.32M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:273.35M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:274.07M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:275.83M (Peak 806.50M) | Time:499043:23:59.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:274.48M (Peak 806.50M) | Time:499043:23:59.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:274.51M (Peak 806.50M) | Time:499043:23:59.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:274.56M (Peak 806.50M) | Time:499043:23:59.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:274.59M (Peak 806.50M) | Time:499043:23:59.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:274.48M (Peak 806.50M) | Time:499043:23:59.40 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:274.48M (Peak 806.50M) | Time:499043:23:59.40 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_T_tisch
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_beschlag 512
+Fra:1 Mem:44.75M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:44.75M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:44.84M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:45.20M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:45.73M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:45.79M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:46.51M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:46.53M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:46.54M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:46.54M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:46.56M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:47.75M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:47.70M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:47.94M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:47.88M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:48.76M (Peak 822.58M) | Time:499043:24:02.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:49.44M (Peak 822.58M) | Time:499043:24:02.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:49.89M (Peak 822.58M) | Time:499043:24:02.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:48.41M (Peak 822.58M) | Time:499043:24:02.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:49.49M (Peak 822.58M) | Time:499043:24:02.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:49.62M (Peak 822.58M) | Time:499043:24:02.62 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:49.62M (Peak 822.58M) | Time:499043:24:02.62 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_beschlag
+Fra:1 Mem:45.82M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:45.83M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:45.83M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:45.92M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.81M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:46.92M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:47.12M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:47.25M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:47.42M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:47.44M (Peak 822.58M) | Time:499043:24:05.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:47.50M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:47.53M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:48.98M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.12M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:51.16M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:50.53M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:50.42M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:51.26M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:51.47M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:53.46M (Peak 822.58M) | Time:499043:24:05.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:50.51M (Peak 822.58M) | Time:499043:24:05.22 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:50.50M (Peak 822.58M) | Time:499043:24:05.22 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_beschlag
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_korpus 2048
+Fra:1 Mem:255.93M (Peak 822.58M) | Time:499043:24:05.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:255.93M (Peak 822.58M) | Time:499043:24:05.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:255.93M (Peak 822.58M) | Time:499043:24:05.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:256.03M (Peak 822.58M) | Time:499043:24:05.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:259.03M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:259.04M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:260.29M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:260.31M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:260.32M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:260.34M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:260.39M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:261.11M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:261.11M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:263.03M (Peak 822.58M) | Time:499043:24:05.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:262.81M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:263.28M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:263.18M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:263.37M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:263.67M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:263.89M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:263.58M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:261.24M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:261.23M (Peak 822.58M) | Time:499043:24:05.79 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_korpus
+Fra:1 Mem:272.00M (Peak 826.77M) | Time:499043:24:44.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:272.01M (Peak 826.77M) | Time:499043:24:44.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:272.01M (Peak 826.77M) | Time:499043:24:44.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:272.29M (Peak 826.77M) | Time:499043:24:44.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:273.00M (Peak 826.77M) | Time:499043:24:44.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:273.18M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:273.53M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:273.59M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:273.79M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:273.83M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:274.86M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:274.89M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:275.36M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:275.36M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:275.76M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:277.28M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:278.02M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:278.20M (Peak 826.77M) | Time:499043:24:44.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:279.63M (Peak 826.77M) | Time:499043:24:44.18 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:276.97M (Peak 826.77M) | Time:499043:24:44.22 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:276.97M (Peak 826.77M) | Time:499043:24:44.22 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_korpus
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_schild 256
+Fra:1 Mem:33.68M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.68M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:33.68M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:33.79M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.14M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:34.14M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:34.47M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.95M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:35.14M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:35.26M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.31M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:36.71M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.50M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.34M (Peak 850.20M) | Time:499043:24:47.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.02M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:39.78M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:39.31M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:39.51M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:39.82M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.57M (Peak 850.20M) | Time:499043:24:47.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:39.98M (Peak 850.20M) | Time:499043:24:47.83 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:39.97M (Peak 850.20M) | Time:499043:24:47.83 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_schild
+Fra:1 Mem:34.00M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.00M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.01M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:34.12M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.99M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:35.01M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:35.55M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.78M (Peak 850.20M) | Time:499043:24:48.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:35.82M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:36.90M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.20M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.14M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.40M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:37.62M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.74M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:39.42M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:39.76M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:39.73M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.89M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:41.75M (Peak 850.20M) | Time:499043:24:48.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:40.30M (Peak 850.20M) | Time:499043:24:48.99 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.30M (Peak 850.20M) | Time:499043:24:48.99 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_schild
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_buchse 256
+Fra:1 Mem:33.90M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.90M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:33.91M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:34.05M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.04M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:34.80M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:35.47M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.52M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:35.70M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:35.70M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.76M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.36M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.96M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.06M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:37.52M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:37.36M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:37.56M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:38.00M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:37.96M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:38.40M (Peak 850.20M) | Time:499043:24:49.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:40.21M (Peak 850.20M) | Time:499043:24:49.23 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.20M (Peak 850.20M) | Time:499043:24:49.23 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_buchse
+Fra:1 Mem:34.23M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.23M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.23M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:34.23M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:34.29M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.76M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:34.76M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.05M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:35.11M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:35.13M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.12M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:35.25M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:36.42M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:36.58M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.58M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:36.99M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:37.39M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:37.80M (Peak 850.20M) | Time:499043:24:50.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:37.73M (Peak 850.20M) | Time:499043:24:50.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:38.51M (Peak 850.20M) | Time:499043:24:50.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.53M (Peak 850.20M) | Time:499043:24:50.68 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.52M (Peak 850.20M) | Time:499043:24:50.68 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_buchse
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_buchse_loch 256
+Fra:1 Mem:34.11M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.11M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.11M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:34.23M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.57M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:35.13M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:35.12M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.33M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:35.37M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:35.34M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.11M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:35.65M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.47M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.62M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:37.72M (Peak 850.20M) | Time:499043:24:50.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.18M (Peak 850.20M) | Time:499043:24:50.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:38.79M (Peak 850.20M) | Time:499043:24:50.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:39.34M (Peak 850.20M) | Time:499043:24:50.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:39.60M (Peak 850.20M) | Time:499043:24:50.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:39.30M (Peak 850.20M) | Time:499043:24:50.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:40.42M (Peak 850.20M) | Time:499043:24:50.91 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.41M (Peak 850.20M) | Time:499043:24:50.91 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_buchse_loch
+Fra:1 Mem:34.43M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.43M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.43M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:34.55M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:34.65M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:35.16M (Peak 850.20M) | Time:499043:24:52.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:36.19M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.19M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.24M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:36.12M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.58M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.59M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.62M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.87M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:38.24M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.24M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.01M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:39.92M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:40.21M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.32M (Peak 850.20M) | Time:499043:24:52.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:40.74M (Peak 850.20M) | Time:499043:24:52.33 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.73M (Peak 850.20M) | Time:499043:24:52.33 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_buchse_loch
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_lade 512
+Fra:1 Mem:44.83M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:44.83M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:44.84M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:44.95M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:45.05M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:45.32M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:46.01M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:46.43M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:46.45M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:46.64M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:46.71M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:48.01M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:48.04M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:48.25M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:48.26M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:48.96M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:49.46M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:49.60M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:50.10M (Peak 850.20M) | Time:499043:24:52.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:49.28M (Peak 850.20M) | Time:499043:24:52.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:51.15M (Peak 850.20M) | Time:499043:24:52.56 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:51.14M (Peak 850.20M) | Time:499043:24:52.56 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_lade
+Fra:1 Mem:45.91M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:45.91M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:45.91M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:46.03M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.13M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:46.92M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:46.92M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:47.51M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:47.52M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:47.54M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:47.63M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:48.84M (Peak 850.20M) | Time:499043:24:57.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.30M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:49.37M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:49.81M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:49.68M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:51.60M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:51.29M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:51.51M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:52.75M (Peak 850.20M) | Time:499043:24:57.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:52.22M (Peak 850.20M) | Time:499043:24:57.64 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:52.21M (Peak 850.20M) | Time:499043:24:57.64 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_lade_fut 512
+Fra:1 Mem:45.01M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:45.02M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:45.14M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.95M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:46.98M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:47.06M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:47.28M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:47.63M (Peak 850.20M) | Time:499043:24:58.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:47.82M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:47.68M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:47.91M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:49.67M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:48.14M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:48.16M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:48.20M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:48.60M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:48.31M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:49.10M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.11M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:49.12M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:49.13M (Peak 850.20M) | Time:499043:24:58.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:51.34M (Peak 850.20M) | Time:499043:24:58.10 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:51.34M (Peak 850.20M) | Time:499043:24:58.10 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_lade_fut
+Fra:1 Mem:46.09M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:46.09M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:46.09M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:46.15M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.30M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:46.31M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:47.01M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:47.41M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.29M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:48.88M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:48.88M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:49.01M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:48.96M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:49.15M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:50.26M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:50.28M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:50.89M (Peak 850.20M) | Time:499043:25:03.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:49.70M (Peak 850.20M) | Time:499043:25:03.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:49.87M (Peak 850.20M) | Time:499043:25:03.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:52.21M (Peak 850.20M) | Time:499043:25:03.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:52.42M (Peak 850.20M) | Time:499043:25:03.51 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:52.41M (Peak 850.20M) | Time:499043:25:03.51 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_lade_fut
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_lade 256
+Fra:1 Mem:34.73M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.73M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:34.74M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.83M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.38M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.45M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.67M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.38M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.41M (Peak 850.20M) | Time:499043:25:03.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:37.96M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.06M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.99M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.23M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.25M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.65M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.74M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:38.90M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.16M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:40.75M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:40.54M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.55M (Peak 850.20M) | Time:499043:25:03.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:41.06M (Peak 850.20M) | Time:499043:25:03.94 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.06M (Peak 850.20M) | Time:499043:25:03.94 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_lade
+Fra:1 Mem:35.05M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.05M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.06M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:35.14M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.04M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:36.04M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:36.75M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.86M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.87M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:36.86M (Peak 850.20M) | Time:499043:25:05.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.35M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.92M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:38.05M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:38.06M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.40M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:38.54M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.86M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:39.58M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:39.38M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.33M (Peak 850.20M) | Time:499043:25:05.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:41.38M (Peak 850.20M) | Time:499043:25:05.81 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.38M (Peak 850.20M) | Time:499043:25:05.81 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_S_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_lade 256
+Fra:1 Mem:34.96M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.96M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.96M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:35.06M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:35.37M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:35.46M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:35.79M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.37M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.78M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:36.60M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.80M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.92M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:37.89M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:38.39M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.46M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.41M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:38.42M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:38.56M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:38.58M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:38.68M (Peak 850.20M) | Time:499043:25:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:41.30M (Peak 850.20M) | Time:499043:25:06.07 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.29M (Peak 850.20M) | Time:499043:25:06.07 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_lade
+Fra:1 Mem:35.28M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.29M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.29M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:35.38M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.07M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:36.32M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.09M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.11M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.12M (Peak 850.20M) | Time:499043:25:07.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.03M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.13M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:38.81M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:38.68M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.76M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.78M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:39.06M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:40.15M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:40.49M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:40.41M (Peak 850.20M) | Time:499043:25:07.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:41.61M (Peak 850.20M) | Time:499043:25:07.51 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.61M (Peak 850.20M) | Time:499043:25:07.51 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rad_ablage 256
+Fra:1 Mem:35.40M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.40M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.41M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:35.63M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:35.78M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:36.42M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:36.45M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.50M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.50M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:36.51M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.28M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_ablage
+Fra:1 Mem:38.53M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:38.42M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.82M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.02M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.18M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:39.53M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:40.76M (Peak 850.20M) | Time:499043:25:07.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:41.49M (Peak 850.20M) | Time:499043:25:07.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:42.81M (Peak 850.20M) | Time:499043:25:07.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:43.75M (Peak 850.20M) | Time:499043:25:07.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:41.95M (Peak 850.20M) | Time:499043:25:07.75 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.95M (Peak 850.20M) | Time:499043:25:07.75 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rad_ablage
+Fra:1 Mem:35.73M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.73M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.73M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:35.95M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.71M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.29M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.36M (Peak 850.20M) | Time:499043:25:09.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.34M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.55M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.56M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.62M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_ablage
+Fra:1 Mem:37.69M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:39.22M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:39.17M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.19M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.74M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:39.96M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:40.72M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:40.77M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:40.67M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.45M (Peak 850.20M) | Time:499043:25:09.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:42.24M (Peak 850.20M) | Time:499043:25:09.14 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.23M (Peak 850.20M) | Time:499043:25:09.14 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_rad_ablage
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_fut_innen 512
+Fra:1 Mem:46.04M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:46.04M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:46.04M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:46.16M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.25M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:46.74M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:47.06M (Peak 850.20M) | Time:499043:25:09.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:47.84M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:47.85M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:48.97M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:49.22M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.28M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:49.43M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:49.66M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:49.59M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:50.53M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:51.74M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:51.97M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:52.70M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:53.30M (Peak 850.20M) | Time:499043:25:09.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:52.38M (Peak 850.20M) | Time:499043:25:09.41 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:52.38M (Peak 850.20M) | Time:499043:25:09.41 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_fut_innen
+Fra:1 Mem:47.11M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:47.11M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:47.11M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:47.21M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:47.35M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:48.49M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:48.63M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:48.92M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:48.93M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:48.94M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:50.09M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:50.54M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:50.48M (Peak 850.20M) | Time:499043:25:14.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:50.55M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:50.60M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:51.18M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:52.60M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:53.74M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:53.68M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:54.69M (Peak 850.20M) | Time:499043:25:14.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:53.44M (Peak 850.20M) | Time:499043:25:14.07 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:53.43M (Peak 850.20M) | Time:499043:25:14.07 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_fut_innen
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_innen 512
+Fra:1 Mem:46.47M (Peak 850.20M) | Time:499043:25:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.85M (Peak 850.20M) | Time:499043:25:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:46.85M (Peak 850.20M) | Time:499043:25:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:47.40M (Peak 850.20M) | Time:499043:25:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:48.65M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.17M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:49.60M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:49.87M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:50.22M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:49.18M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:51.84M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:52.95M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:52.96M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:52.96M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:53.26M (Peak 850.20M) | Time:499043:25:14.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:54.21M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:53.48M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:53.93M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:55.02M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:53.70M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:53.32M (Peak 850.20M) | Time:499043:25:14.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:52.85M (Peak 850.20M) | Time:499043:25:14.50 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:52.85M (Peak 850.20M) | Time:499043:25:14.50 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_innen
+Fra:1 Mem:47.53M (Peak 850.20M) | Time:499043:25:21.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:47.54M (Peak 850.20M) | Time:499043:25:21.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:47.57M (Peak 850.20M) | Time:499043:25:21.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:49.48M (Peak 850.20M) | Time:499043:25:21.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.50M (Peak 850.20M) | Time:499043:25:21.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:49.82M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:49.88M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:49.90M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:50.44M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:51.02M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:52.44M (Peak 850.20M) | Time:499043:25:21.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:53.81M (Peak 850.20M) | Time:499043:25:21.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:54.39M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:54.74M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:54.77M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:54.78M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:55.51M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:56.02M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:55.24M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:55.45M (Peak 850.20M) | Time:499043:25:21.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:53.86M (Peak 850.20M) | Time:499043:25:21.51 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:53.85M (Peak 850.20M) | Time:499043:25:21.51 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_innen
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rad1 512
+Fra:1 Mem:46.59M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:46.67M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:46.69M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:46.98M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:47.03M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:47.17M (Peak 850.20M) | Time:499043:25:22.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:47.65M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:47.65M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:47.30M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:47.54M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:49.40M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.43M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:49.51M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:49.61M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:49.54M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:49.62M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:49.76M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:49.92M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:50.67M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:51.84M (Peak 850.20M) | Time:499043:25:22.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:53.09M (Peak 850.20M) | Time:499043:25:22.06 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:53.09M (Peak 850.20M) | Time:499043:25:22.06 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rad1
+Fra:1 Mem:47.66M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:47.66M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:47.67M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:47.69M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:48.42M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:48.43M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:48.82M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:49.26M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.29M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:49.30M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:49.32M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:49.44M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:49.58M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:50.70M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:51.56M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:53.58M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:54.10M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:54.69M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:54.63M (Peak 850.20M) | Time:499043:25:26.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:54.36M (Peak 850.20M) | Time:499043:25:26.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:54.12M (Peak 850.20M) | Time:499043:25:26.94 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:54.12M (Peak 850.20M) | Time:499043:25:26.94 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_rad1
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rad3 256
+Fra:1 Mem:36.24M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.24M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.25M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.28M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:36.56M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.04M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.55M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.23M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.88M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.88M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.14M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:38.09M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.08M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:41.45M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:41.50M (Peak 850.20M) | Time:499043:25:27.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:41.58M (Peak 850.20M) | Time:499043:25:27.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.25M (Peak 850.20M) | Time:499043:25:27.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:42.45M (Peak 850.20M) | Time:499043:25:27.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:42.85M (Peak 850.20M) | Time:499043:25:27.49 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.85M (Peak 850.20M) | Time:499043:25:27.49 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rad3
+Fra:1 Mem:36.56M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.56M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.57M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.68M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.79M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.57M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.59M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.60M (Peak 850.20M) | Time:499043:25:28.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.82M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.97M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.43M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:39.53M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:39.51M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.97M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.45M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:40.46M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.79M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:40.80M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.33M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:41.46M (Peak 850.20M) | Time:499043:25:28.92 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:43.14M (Peak 850.20M) | Time:499043:25:28.94 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.14M (Peak 850.20M) | Time:499043:25:28.94 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_rad3
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rad_heil 256
+Fra:1 Mem:36.50M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.50M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.50M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.61M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:36.72M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.51M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.51M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.63M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.70M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.41M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.37M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.37M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.80M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.28M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.53M (Peak 850.20M) | Time:499043:25:29.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:41.39M (Peak 850.20M) | Time:499043:25:29.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.83M (Peak 850.20M) | Time:499043:25:29.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.41M (Peak 850.20M) | Time:499043:25:29.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:42.42M (Peak 850.20M) | Time:499043:25:29.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:42.71M (Peak 850.20M) | Time:499043:25:29.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.19M (Peak 850.20M) | Time:499043:25:29.22 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.19M (Peak 850.20M) | Time:499043:25:29.22 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rad_heil
+Fra:1 Mem:36.82M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.82M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.83M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.04M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.37M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.88M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.73M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.76M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:37.80M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.00M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.62M (Peak 850.20M) | Time:499043:25:30.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:39.90M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:39.97M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:39.90M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:39.91M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.95M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.53M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:41.18M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:43.18M (Peak 850.20M) | Time:499043:25:30.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.47M (Peak 850.20M) | Time:499043:25:30.63 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.47M (Peak 850.20M) | Time:499043:25:30.63 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_rad_heil
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rad_bruch 256
+Fra:1 Mem:36.75M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.75M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.76M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:36.88M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.74M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.74M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.78M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.04M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.66M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.58M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.60M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.63M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.97M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:39.12M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.79M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:40.85M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:40.87M (Peak 850.20M) | Time:499043:25:30.90 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:41.33M (Peak 850.20M) | Time:499043:25:30.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_bruch
+Fra:1 Mem:43.02M (Peak 850.20M) | Time:499043:25:30.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:43.02M (Peak 850.20M) | Time:499043:25:30.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.41M (Peak 850.20M) | Time:499043:25:30.92 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.41M (Peak 850.20M) | Time:499043:25:30.92 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rad_bruch
+Fra:1 Mem:37.08M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.08M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.08M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.18M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.32M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.09M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.11M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.28M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.44M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.57M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.95M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.95M (Peak 850.20M) | Time:499043:25:32.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.29M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:39.32M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:41.05M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:41.17M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:41.44M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.46M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_bruch
+Fra:1 Mem:42.78M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:42.78M (Peak 850.20M) | Time:499043:25:32.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.70M (Peak 850.20M) | Time:499043:25:32.46 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.70M (Peak 850.20M) | Time:499043:25:32.46 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_rad_bruch
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_tuer 512
+Fra:1 Mem:47.30M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:47.31M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:47.31M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:47.43M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:47.53M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:48.32M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:48.34M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:49.05M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.07M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:49.12M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:50.07M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:50.07M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:50.38M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:50.34M (Peak 850.20M) | Time:499043:25:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:51.29M (Peak 850.20M) | Time:499043:25:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:51.81M (Peak 850.20M) | Time:499043:25:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:52.04M (Peak 850.20M) | Time:499043:25:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:52.48M (Peak 850.20M) | Time:499043:25:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:51.76M (Peak 850.20M) | Time:499043:25:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:54.10M (Peak 850.20M) | Time:499043:25:32.76 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:54.10M (Peak 850.20M) | Time:499043:25:32.76 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_tuer
+Fra:1 Mem:48.38M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:48.38M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:48.38M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:48.48M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:48.62M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:49.43M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:49.47M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:49.66M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.45M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:49.52M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:50.25M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:51.43M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:51.33M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:51.38M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:51.47M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:52.80M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:53.16M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:51.80M (Peak 850.20M) | Time:499043:25:38.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:53.14M (Peak 850.20M) | Time:499043:25:38.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:52.87M (Peak 850.20M) | Time:499043:25:38.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:55.17M (Peak 850.20M) | Time:499043:25:38.27 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:55.16M (Peak 850.20M) | Time:499043:25:38.27 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_tuer
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_tuerknopf 256
+Fra:1 Mem:37.01M (Peak 850.20M) | Time:499043:25:38.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.02M (Peak 850.20M) | Time:499043:25:38.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.02M (Peak 850.20M) | Time:499043:25:38.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.10M (Peak 850.20M) | Time:499043:25:38.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.78M (Peak 850.20M) | Time:499043:25:38.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.07M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.21M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.62M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.83M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.84M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.86M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:40.01M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.01M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.13M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.59M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:41.15M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.12M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.43M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:44.95M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:44.30M (Peak 850.20M) | Time:499043:25:38.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.82M (Peak 850.20M) | Time:499043:25:38.75 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.82M (Peak 850.20M) | Time:499043:25:38.75 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_tuerknopf
+Fra:1 Mem:37.34M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.34M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.34M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.54M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.56M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.85M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.74M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.87M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.99M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:39.08M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:40.55M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.55M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.56M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:41.08M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:42.09M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.17M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:43.85M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:44.54M (Peak 850.20M) | Time:499043:25:40.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:43.43M (Peak 850.20M) | Time:499043:25:40.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:45.49M (Peak 850.20M) | Time:499043:25:40.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:44.14M (Peak 850.20M) | Time:499043:25:40.21 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.14M (Peak 850.20M) | Time:499043:25:40.21 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_tuerknopf
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_pendel 256
+Fra:1 Mem:37.24M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.25M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.25M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.35M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.49M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.26M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.28M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.33M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.44M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.63M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:39.12M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:40.50M (Peak 850.20M) | Time:499043:25:40.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.42M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.74M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.81M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:41.43M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:42.12M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.82M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.58M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.37M (Peak 850.20M) | Time:499043:25:40.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:44.06M (Peak 850.20M) | Time:499043:25:40.47 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.06M (Peak 850.20M) | Time:499043:25:40.47 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_pendel
+Fra:1 Mem:37.57M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.57M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.57M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.60M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:38.33M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:39.16M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:39.33M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:39.18M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:39.20M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:39.22M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:39.22M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:40.70M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.49M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.60M (Peak 850.20M) | Time:499043:25:40.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:41.63M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:42.22M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.38M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:43.19M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:41.94M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:42.10M (Peak 850.20M) | Time:499043:25:40.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:44.38M (Peak 850.20M) | Time:499043:25:40.90 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.37M (Peak 850.20M) | Time:499043:25:40.90 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_pendel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_gewicht 256
+Fra:1 Mem:37.48M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.48M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.49M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:37.59M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.70M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.97M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.51M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.63M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.72M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:38.74M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:39.15M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:40.96M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.96M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:40.53M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.99M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:41.71M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:43.27M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:43.16M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:43.27M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:43.29M (Peak 850.20M) | Time:499043:25:41.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:44.32M (Peak 850.20M) | Time:499043:25:41.14 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.32M (Peak 850.20M) | Time:499043:25:41.14 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_gewicht
+Fra:1 Mem:37.80M (Peak 850.20M) | Time:499043:25:42.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.81M (Peak 850.20M) | Time:499043:25:42.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.83M (Peak 850.20M) | Time:499043:25:42.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:38.59M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.49M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.52M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.58M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:41.05M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.53M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:42.58M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:44.08M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:44.14M (Peak 850.20M) | Time:499043:25:42.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:45.62M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:45.59M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:46.19M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:46.90M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:44.58M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:43.29M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:43.07M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:44.20M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:44.86M (Peak 850.20M) | Time:499043:25:42.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:44.63M (Peak 850.20M) | Time:499043:25:42.05 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.63M (Peak 850.20M) | Time:499043:25:42.05 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_gewicht
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_hebel 256
+Fra:1 Mem:37.64M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.64M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.68M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:37.70M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.24M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:40.27M (Peak 850.20M) | Time:499043:25:42.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:40.88M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:40.84M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:41.03M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:41.37M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:41.52M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:41.53M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:41.53M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:41.76M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:41.76M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:42.76M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:42.91M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:43.19M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:43.30M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:43.97M (Peak 850.20M) | Time:499043:25:42.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:44.51M (Peak 850.20M) | Time:499043:25:42.32 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.51M (Peak 850.20M) | Time:499043:25:42.32 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_hebel
+Fra:1 Mem:37.97M (Peak 850.20M) | Time:499043:25:43.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:38.22M (Peak 850.20M) | Time:499043:25:43.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:38.24M (Peak 850.20M) | Time:499043:25:43.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:38.35M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:38.43M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:38.47M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:38.51M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:38.59M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:38.85M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:38.92M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:39.33M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:39.52M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:39.58M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:39.60M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:39.63M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:39.64M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:39.62M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:39.96M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:41.75M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:41.56M (Peak 850.20M) | Time:499043:25:43.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:44.83M (Peak 850.20M) | Time:499043:25:43.85 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:44.83M (Peak 850.20M) | Time:499043:25:43.85 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_hebel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_glocke 512
+Fra:1 Mem:48.47M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:48.48M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:48.48M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:48.57M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:48.93M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:48.93M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:49.59M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:49.70M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:49.86M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_lade
+Fra:1 Mem:50.30M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:50.31M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:50.72M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:50.34M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:51.11M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:51.12M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:51.15M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:51.94M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:52.35M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:53.52M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:53.38M (Peak 850.20M) | Time:499043:25:44.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:55.36M (Peak 850.20M) | Time:499043:25:44.12 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:55.36M (Peak 850.20M) | Time:499043:25:44.12 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_glocke
+Fra:1 Mem:49.55M (Peak 850.20M) | Time:499043:25:46.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_glocke
+Fra:1 Mem:50.08M (Peak 850.20M) | Time:499043:25:46.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:50.10M (Peak 850.20M) | Time:499043:25:46.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:52.17M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:52.39M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schild
+Fra:1 Mem:52.57M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:52.55M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:52.11M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_hebel
+Fra:1 Mem:52.59M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_gewicht
+Fra:1 Mem:52.80M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:52.91M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:52.75M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_pendel
+Fra:1 Mem:52.86M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:52.76M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_tuerknopf
+Fra:1 Mem:53.33M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_tuer
+Fra:1 Mem:53.27M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:53.56M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad_heil
+Fra:1 Mem:53.99M (Peak 850.20M) | Time:499043:25:46.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:55.98M (Peak 850.20M) | Time:499043:25:46.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad3
+Fra:1 Mem:57.34M (Peak 850.20M) | Time:499043:25:46.89 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rad1
+Fra:1 Mem:56.39M (Peak 850.20M) | Time:499043:25:46.90 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:56.39M (Peak 850.20M) | Time:499043:25:46.90 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_glocke
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+EXPCOL {'export_vertex_color': 'ACTIVE', 'export_active_vertex_color_when_no_material': True}
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+12:25:47 | INFO: Starting glTF 2.0 export
+12:25:47 | INFO: Extracting primitive: Cube
+12:25:47 | INFO: Primitives created: 1
+12:25:47 | INFO: Extracting primitive: M_fuss-1-1
+12:25:47 | INFO: Primitives created: 1
+12:25:47 | INFO: Extracting primitive: H_sockel_u
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.035
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cylinder
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cylinder.001
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.036
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.041
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.045
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_lade_rosette
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_rad_ablage
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cylinder.005
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.112
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_rad1
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_rad3
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_rad_heil
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_rad_bruch
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.147
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_tuerknopf
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cylinder.033
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_gewicht
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: Cube.155
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Extracting primitive: M_glocke
+12:25:48 | INFO: Primitives created: 1
+12:25:48 | INFO: Finished glTF 2.0 export in 1.1654651165008545 s
+
+FERTIG 23
+
+Blender quit

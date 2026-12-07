@@ -1,0 +1,1443 @@
+RELIEF T_zrel_v 4902
+RELIEF T_zrel_s-1 1868
+RELIEF T_zrel_s1 1868
+RELIEF H_pilrel-1 3002
+RELIEF H_pilrel1 3002
+RELIEF H_seitrel-10 2972
+RELIEF H_seitrel-11 2972
+RELIEF H_seitrel10 2972
+RELIEF H_seitrel11 2972
+RELIEF M_eckrel-1-1y 461
+RELIEF M_eckrel-1-1x 461
+RELIEF M_eckrel-11y 461
+RELIEF M_eckrel-11x 461
+RELIEF M_eckrel1-1y 461
+RELIEF M_eckrel1-1x 461
+RELIEF M_eckrel11y 461
+RELIEF M_eckrel11x 461
+OBJ T_tisch 22608
+OBJ F_boden 12
+OBJ M_beschlag 12908
+OBJ H_korpus 43404
+OBJ A_fut 176
+OBJ S_bezug 88
+OBJ G_glas 12
+OBJ E_innen 568
+OBJ M_walze 7860
+OBJ E_windfang 1344
+OBJ M_kurbel 1884
+OBJ M_klinke 248
+OBJ M_regler 108
+OBJ M_start 108
+OBJ M_taste0 120
+OBJ M_taste1 120
+OBJ M_taste2 120
+OBJ M_taste3 120
+OBJ H_lade 240
+OBJ A_lade 44
+OBJ M_lade 236
+OBJ H_fach 240
+OBJ M_fachschild 80
+OBJ H_deckel 808
+OBJ A_deckel 44
+OBJ M_deckelgriff 332
+DREIECKE 93832 OBJEKTE 26
+AO T_tisch 2048
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:30:46)
+Fra:1 Mem:251.62M (Peak 251.62M) | Time:499046:50:48.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:251.63M (Peak 251.63M) | Time:499046:50:48.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:251.80M (Peak 251.80M) | Time:499046:50:48.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:251.80M (Peak 251.80M) | Time:499046:50:48.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:254.81M (Peak 255.89M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:255.42M (Peak 255.89M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:255.73M (Peak 255.89M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:256.01M (Peak 256.01M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:256.14M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:253.96M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:254.22M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:255.06M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:255.24M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:254.83M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:255.02M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:255.14M (Peak 256.14M) | Time:499046:50:48.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:255.15M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:255.16M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:255.17M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:255.19M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:255.19M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:255.18M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:255.24M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:255.30M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:255.30M (Peak 256.14M) | Time:499046:50:48.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:257.82M (Peak 261.38M) | Time:499046:50:48.91 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:257.82M (Peak 261.38M) | Time:499046:50:48.91 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_T_tisch
+Fra:1 Mem:269.22M (Peak 805.77M) | Time:499046:54:08.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:269.22M (Peak 805.77M) | Time:499046:54:08.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:269.37M (Peak 805.77M) | Time:499046:54:08.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:275.58M (Peak 805.77M) | Time:499046:54:08.28 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:275.62M (Peak 805.77M) | Time:499046:54:08.28 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:276.24M (Peak 805.77M) | Time:499046:54:08.28 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:275.67M (Peak 805.77M) | Time:499046:54:08.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:278.46M (Peak 805.77M) | Time:499046:54:08.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:278.53M (Peak 805.77M) | Time:499046:54:08.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:278.63M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:278.71M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:278.73M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:278.73M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:278.77M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:278.78M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:278.80M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:278.81M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:278.82M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:278.84M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:278.85M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:278.85M (Peak 805.77M) | Time:499046:54:08.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:276.76M (Peak 805.77M) | Time:499046:54:08.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:276.77M (Peak 805.77M) | Time:499046:54:08.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:276.78M (Peak 805.77M) | Time:499046:54:08.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:273.71M (Peak 805.77M) | Time:499046:54:08.33 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:273.70M (Peak 805.77M) | Time:499046:54:08.33 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_T_tisch
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_beschlag 1024
+Fra:1 Mem:84.91M (Peak 825.59M) | Time:499046:54:18.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:87.13M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:87.15M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:87.15M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:87.19M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:87.19M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:87.22M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:87.23M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:87.23M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:87.26M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:87.26M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:87.29M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:87.29M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:87.29M (Peak 825.59M) | Time:499046:54:18.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:93.07M (Peak 825.59M) | Time:499046:54:18.18 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:92.96M (Peak 825.59M) | Time:499046:54:18.18 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:93.22M (Peak 825.59M) | Time:499046:54:18.18 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:93.77M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:92.73M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:91.70M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:92.06M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:92.24M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:92.16M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:92.17M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:92.21M (Peak 825.59M) | Time:499046:54:18.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:90.10M (Peak 825.59M) | Time:499046:54:18.21 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:90.10M (Peak 825.59M) | Time:499046:54:18.21 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_beschlag
+Fra:1 Mem:88.99M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:88.99M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:89.14M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:89.13M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:89.14M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:89.14M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:89.18M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:89.24M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:89.26M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:89.42M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:89.73M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:89.69M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:89.72M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:90.12M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:91.07M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:91.01M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:91.38M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:91.43M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:91.78M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:92.18M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:91.73M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:91.41M (Peak 825.59M) | Time:499046:55:06.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:91.74M (Peak 825.59M) | Time:499046:55:06.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:91.76M (Peak 825.59M) | Time:499046:55:06.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:94.07M (Peak 825.59M) | Time:499046:55:06.42 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:94.06M (Peak 825.59M) | Time:499046:55:06.42 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_beschlag
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_korpus 2048
+Fra:1 Mem:254.49M (Peak 825.59M) | Time:499046:55:08.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:254.49M (Peak 825.59M) | Time:499046:55:08.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:254.49M (Peak 825.59M) | Time:499046:55:08.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:256.02M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:256.85M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:256.85M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:258.45M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:258.79M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:259.05M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:259.45M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:259.64M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:260.11M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:260.34M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:259.55M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:260.34M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:260.86M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:259.81M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:259.88M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:259.89M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:261.54M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:261.61M (Peak 825.59M) | Time:499046:55:08.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:262.91M (Peak 825.59M) | Time:499046:55:08.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:264.08M (Peak 825.59M) | Time:499046:55:08.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:264.09M (Peak 825.59M) | Time:499046:55:08.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:259.98M (Peak 825.59M) | Time:499046:55:08.54 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:259.98M (Peak 825.59M) | Time:499046:55:08.54 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_korpus
+Fra:1 Mem:270.57M (Peak 828.74M) | Time:499046:58:01.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:270.60M (Peak 828.74M) | Time:499046:58:01.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:270.60M (Peak 828.74M) | Time:499046:58:01.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:270.68M (Peak 828.74M) | Time:499046:58:01.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:272.61M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:272.80M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:272.83M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:272.85M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:272.06M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:272.69M (Peak 828.74M) | Time:499046:58:01.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:273.26M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:273.33M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:274.00M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:274.01M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:274.08M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:274.40M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:274.41M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:275.08M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:275.10M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:275.33M (Peak 828.74M) | Time:499046:58:01.48 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:278.58M (Peak 828.74M) | Time:499046:58:01.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:278.88M (Peak 828.74M) | Time:499046:58:01.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:278.89M (Peak 828.74M) | Time:499046:58:01.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:277.78M (Peak 828.74M) | Time:499046:58:01.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:278.47M (Peak 828.74M) | Time:499046:58:01.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:275.71M (Peak 828.74M) | Time:499046:58:01.66 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:275.71M (Peak 828.74M) | Time:499046:58:01.66 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_korpus
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO A_fut 1024
+Fra:1 Mem:84.72M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:84.72M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:84.75M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:84.85M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:84.97M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:85.15M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:85.42M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:85.62M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:85.58M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:85.73M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:86.49M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:86.57M (Peak 851.82M) | Time:499046:58:13.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:90.06M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:89.58M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:90.64M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:90.83M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:91.24M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:91.92M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:90.89M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:92.65M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:92.21M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:92.37M (Peak 851.82M) | Time:499046:58:13.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:91.91M (Peak 851.82M) | Time:499046:58:13.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:92.37M (Peak 851.82M) | Time:499046:58:13.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:94.04M (Peak 851.82M) | Time:499046:58:13.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:91.20M (Peak 851.82M) | Time:499046:58:13.12 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:91.20M (Peak 851.82M) | Time:499046:58:13.12 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_A_fut
+Fra:1 Mem:88.80M (Peak 851.82M) | Time:499046:59:11.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:88.82M (Peak 851.82M) | Time:499046:59:11.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:88.82M (Peak 851.82M) | Time:499046:59:11.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:88.86M (Peak 851.82M) | Time:499046:59:11.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:88.87M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:88.89M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:88.91M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:88.91M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:88.93M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:88.94M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:88.95M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:88.95M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:88.96M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:88.97M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:88.98M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:88.99M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:89.09M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:89.16M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:89.17M (Peak 851.82M) | Time:499046:59:11.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:92.06M (Peak 851.82M) | Time:499046:59:11.67 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:92.06M (Peak 851.82M) | Time:499046:59:11.67 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:92.98M (Peak 851.82M) | Time:499046:59:11.69 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:93.76M (Peak 851.82M) | Time:499046:59:11.69 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:94.41M (Peak 851.82M) | Time:499046:59:11.69 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:93.88M (Peak 851.82M) | Time:499046:59:11.69 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:95.27M (Peak 851.82M) | Time:499046:59:11.74 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:95.27M (Peak 851.82M) | Time:499046:59:11.74 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_A_fut
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_bezug 256
+Fra:1 Mem:32.43M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:32.43M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:32.46M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:32.64M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:32.83M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:33.13M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.13M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:33.16M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:33.15M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:33.36M (Peak 851.82M) | Time:499046:59:14.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:37.86M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:37.52M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:38.15M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:38.00M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:38.01M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.60M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:37.61M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:37.62M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:37.63M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:37.63M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:39.25M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:39.26M (Peak 851.82M) | Time:499046:59:14.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:39.73M (Peak 851.82M) | Time:499046:59:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:40.63M (Peak 851.82M) | Time:499046:59:14.47 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:38.91M (Peak 851.82M) | Time:499046:59:14.49 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.91M (Peak 851.82M) | Time:499046:59:14.49 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_bezug
+Fra:1 Mem:32.76M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:32.78M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:32.78M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:32.82M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:32.83M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:32.85M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:32.87M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:32.87M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:32.89M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:32.90M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:32.90M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:32.91M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:32.92M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:32.93M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:32.94M (Peak 851.82M) | Time:499046:59:17.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:32.95M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:33.05M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:33.12M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:33.32M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.35M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:34.39M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:35.78M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.93M (Peak 851.82M) | Time:499046:59:17.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.54M (Peak 851.82M) | Time:499046:59:17.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:36.54M (Peak 851.82M) | Time:499046:59:17.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:39.24M (Peak 851.82M) | Time:499046:59:17.28 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:39.23M (Peak 851.82M) | Time:499046:59:17.28 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_S_bezug
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_innen 1024
+Fra:1 Mem:85.18M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:85.20M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:85.20M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:85.24M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:85.25M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:85.27M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:85.29M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:85.29M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:85.31M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:85.32M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:85.32M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:85.33M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:85.34M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:85.35M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:85.36M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:85.37M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:85.47M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:85.54M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:85.68M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:85.80M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:85.80M (Peak 851.82M) | Time:499046:59:17.91 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:87.81M (Peak 851.82M) | Time:499046:59:17.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:89.81M (Peak 851.82M) | Time:499046:59:17.93 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:94.93M (Peak 851.82M) | Time:499046:59:17.94 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:91.66M (Peak 851.82M) | Time:499046:59:17.96 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:91.66M (Peak 851.82M) | Time:499046:59:17.96 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_innen
+Fra:1 Mem:89.25M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:89.25M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:89.28M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:89.44M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:89.40M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:89.42M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:89.94M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:90.24M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:90.21M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:90.82M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:91.90M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:91.90M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:93.00M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:92.59M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:92.87M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:93.09M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:92.53M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:92.53M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:92.54M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:92.56M (Peak 851.82M) | Time:499046:59:37.51 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:94.69M (Peak 851.82M) | Time:499046:59:37.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:94.95M (Peak 851.82M) | Time:499046:59:37.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:94.25M (Peak 851.82M) | Time:499046:59:37.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:94.30M (Peak 851.82M) | Time:499046:59:37.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:94.06M (Peak 851.82M) | Time:499046:59:37.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:95.73M (Peak 851.82M) | Time:499046:59:37.55 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:95.72M (Peak 851.82M) | Time:499046:59:37.55 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_innen
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_walze 1024
+Fra:1 Mem:85.74M (Peak 851.82M) | Time:499046:59:39.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:85.77M (Peak 851.82M) | Time:499046:59:39.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:85.77M (Peak 851.82M) | Time:499046:59:39.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:85.81M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:85.81M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:85.83M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:85.85M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:85.85M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:85.87M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:85.88M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:85.89M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:85.90M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:85.91M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:85.91M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:85.92M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:85.94M (Peak 851.82M) | Time:499046:59:39.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:86.13M (Peak 851.82M) | Time:499046:59:39.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:88.24M (Peak 851.82M) | Time:499046:59:39.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:88.32M (Peak 851.82M) | Time:499046:59:39.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:88.51M (Peak 851.82M) | Time:499046:59:39.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:88.52M (Peak 851.82M) | Time:499046:59:39.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:89.23M (Peak 851.82M) | Time:499046:59:39.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:95.10M (Peak 851.82M) | Time:499046:59:39.35 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:95.63M (Peak 851.82M) | Time:499046:59:39.35 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:95.20M (Peak 851.82M) | Time:499046:59:39.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:92.24M (Peak 851.82M) | Time:499046:59:39.37 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:92.24M (Peak 851.82M) | Time:499046:59:39.37 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_walze
+Fra:1 Mem:89.82M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:89.84M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:89.84M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:89.88M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:89.89M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:89.91M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:89.93M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:89.93M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:89.95M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:89.96M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:89.96M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:89.97M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:89.98M (Peak 851.82M) | Time:499047:00:50.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:89.99M (Peak 851.82M) | Time:499047:00:50.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:90.00M (Peak 851.82M) | Time:499047:00:50.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:90.01M (Peak 851.82M) | Time:499047:00:50.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:90.11M (Peak 851.82M) | Time:499047:00:50.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:90.18M (Peak 851.82M) | Time:499047:00:50.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:90.97M (Peak 851.82M) | Time:499047:00:50.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:91.58M (Peak 851.82M) | Time:499047:00:50.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:91.68M (Peak 851.82M) | Time:499047:00:50.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:91.70M (Peak 851.82M) | Time:499047:00:50.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:91.92M (Peak 851.82M) | Time:499047:00:50.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:96.24M (Peak 851.82M) | Time:499047:00:50.48 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:96.24M (Peak 851.82M) | Time:499047:00:50.48 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_walze
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_windfang 256
+Fra:1 Mem:33.14M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.14M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.16M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:33.38M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:33.39M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:33.41M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.88M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:33.88M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:33.96M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.16M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.18M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:34.26M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.32M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.34M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.35M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.28M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.50M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.47M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.73M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.30M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.53M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.58M (Peak 851.82M) | Time:499047:00:53.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:39.81M (Peak 851.82M) | Time:499047:00:53.48 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:39.81M (Peak 851.82M) | Time:499047:00:53.48 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_windfang
+Fra:1 Mem:33.46M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.48M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.48M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:33.52M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:33.53M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:33.55M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:33.57M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:33.57M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:33.59M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:33.60M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.72M (Peak 851.82M) | Time:499047:00:56.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:33.73M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.00M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.01M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.02M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.03M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.05M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.33M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.65M (Peak 851.82M) | Time:499047:00:56.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:36.82M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:37.23M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:36.79M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.09M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.24M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.25M (Peak 851.82M) | Time:499047:00:56.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.12M (Peak 851.82M) | Time:499047:00:56.11 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.12M (Peak 851.82M) | Time:499047:00:56.11 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_windfang
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_kurbel 256
+Fra:1 Mem:33.37M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.50M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.54M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:33.79M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.79M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:33.85M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:33.84M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:34.14M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.30M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.32M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.99M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.00M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.01M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.99M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.40M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.42M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:37.05M (Peak 851.82M) | Time:499047:00:56.71 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:36.58M (Peak 851.82M) | Time:499047:00:56.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:37.86M (Peak 851.82M) | Time:499047:00:56.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:40.15M (Peak 851.82M) | Time:499047:00:56.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:40.15M (Peak 851.82M) | Time:499047:00:56.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.08M (Peak 851.82M) | Time:499047:00:56.74 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.08M (Peak 851.82M) | Time:499047:00:56.74 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_kurbel
+Fra:1 Mem:33.70M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.72M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.72M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:33.76M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:33.77M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:33.79M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:33.81M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:33.81M (Peak 851.82M) | Time:499047:01:00.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:33.83M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:33.84M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:33.84M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:33.85M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:33.86M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:33.87M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:33.88M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:33.89M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.02M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.55M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.13M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:35.35M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:35.35M (Peak 851.82M) | Time:499047:01:00.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:38.16M (Peak 851.82M) | Time:499047:01:00.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.21M (Peak 851.82M) | Time:499047:01:00.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:38.22M (Peak 851.82M) | Time:499047:01:00.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:38.23M (Peak 851.82M) | Time:499047:01:00.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.39M (Peak 851.82M) | Time:499047:01:00.46 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.38M (Peak 851.82M) | Time:499047:01:00.46 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_kurbel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_klinke 256
+Fra:1 Mem:33.51M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.53M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.53M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:33.57M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:33.58M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:33.60M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:33.62M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:33.62M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:33.64M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:33.65M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:33.65M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:33.66M (Peak 851.82M) | Time:499047:01:01.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:33.67M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:33.68M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:33.69M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:33.70M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:33.84M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:33.94M (Peak 851.82M) | Time:499047:01:01.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:34.54M (Peak 851.82M) | Time:499047:01:01.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:34.59M (Peak 851.82M) | Time:499047:01:01.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:34.60M (Peak 851.82M) | Time:499047:01:01.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:34.61M (Peak 851.82M) | Time:499047:01:01.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.73M (Peak 851.82M) | Time:499047:01:01.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:41.01M (Peak 851.82M) | Time:499047:01:01.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:41.26M (Peak 851.82M) | Time:499047:01:01.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:40.26M (Peak 851.82M) | Time:499047:01:01.16 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.25M (Peak 851.82M) | Time:499047:01:01.16 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_klinke
+Fra:1 Mem:33.83M (Peak 851.82M) | Time:499047:01:05.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:33.96M (Peak 851.82M) | Time:499047:01:05.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.25M (Peak 851.82M) | Time:499047:01:05.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.25M (Peak 851.82M) | Time:499047:01:05.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.29M (Peak 851.82M) | Time:499047:01:05.36 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.29M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.29M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.29M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.55M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.56M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.56M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.58M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:34.52M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:34.70M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.13M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.29M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.65M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.85M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:37.80M (Peak 851.82M) | Time:499047:01:05.37 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:42.16M (Peak 851.82M) | Time:499047:01:05.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:42.58M (Peak 851.82M) | Time:499047:01:05.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:41.31M (Peak 851.82M) | Time:499047:01:05.38 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.58M (Peak 851.82M) | Time:499047:01:05.44 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.57M (Peak 851.82M) | Time:499047:01:05.44 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_klinke
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_regler 256
+Fra:1 Mem:33.71M (Peak 851.82M) | Time:499047:01:06.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:33.73M (Peak 851.82M) | Time:499047:01:06.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:33.74M (Peak 851.82M) | Time:499047:01:06.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:33.78M (Peak 851.82M) | Time:499047:01:06.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:33.78M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:33.80M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:33.82M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:33.82M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:33.84M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:33.85M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:33.86M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:33.87M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:33.87M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:33.87M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.01M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.02M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.30M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.95M (Peak 851.82M) | Time:499047:01:06.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.36M (Peak 851.82M) | Time:499047:01:06.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:36.50M (Peak 851.82M) | Time:499047:01:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.50M (Peak 851.82M) | Time:499047:01:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.75M (Peak 851.82M) | Time:499047:01:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:39.00M (Peak 851.82M) | Time:499047:01:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:39.38M (Peak 851.82M) | Time:499047:01:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:39.38M (Peak 851.82M) | Time:499047:01:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.47M (Peak 851.82M) | Time:499047:01:06.21 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.46M (Peak 851.82M) | Time:499047:01:06.21 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_regler
+Fra:1 Mem:34.04M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.06M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.06M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.10M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.10M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.13M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.14M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.15M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.17M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.17M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.18M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.19M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.20M (Peak 851.82M) | Time:499047:01:08.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.21M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.21M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.23M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.47M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.76M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.05M (Peak 851.82M) | Time:499047:01:08.60 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:37.29M (Peak 851.82M) | Time:499047:01:08.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.34M (Peak 851.82M) | Time:499047:01:08.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.34M (Peak 851.82M) | Time:499047:01:08.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:37.35M (Peak 851.82M) | Time:499047:01:08.61 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:39.27M (Peak 851.82M) | Time:499047:01:08.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:39.27M (Peak 851.82M) | Time:499047:01:08.62 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:40.79M (Peak 851.82M) | Time:499047:01:08.64 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.78M (Peak 851.82M) | Time:499047:01:08.64 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_regler
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_start 256
+Fra:1 Mem:33.92M (Peak 851.82M) | Time:499047:01:09.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.04M (Peak 851.82M) | Time:499047:01:09.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.33M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.34M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.38M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.38M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.36M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.61M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.61M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.65M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:34.63M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.11M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.12M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.12M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.31M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.52M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.70M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.75M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.37M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:37.22M (Peak 851.82M) | Time:499047:01:09.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:38.96M (Peak 851.82M) | Time:499047:01:09.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.44M (Peak 851.82M) | Time:499047:01:09.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:41.56M (Peak 851.82M) | Time:499047:01:09.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:41.56M (Peak 851.82M) | Time:499047:01:09.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.68M (Peak 851.82M) | Time:499047:01:09.38 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.67M (Peak 851.82M) | Time:499047:01:09.38 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_start
+Fra:1 Mem:34.24M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.27M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.27M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.33M (Peak 851.82M) | Time:499047:01:12.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.35M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.35M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.38M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.38M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.39M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.40M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.41M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.41M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.42M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.44M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.58M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:34.68M (Peak 851.82M) | Time:499047:01:12.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:35.46M (Peak 851.82M) | Time:499047:01:12.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.86M (Peak 851.82M) | Time:499047:01:12.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.38M (Peak 851.82M) | Time:499047:01:12.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:36.39M (Peak 851.82M) | Time:499047:01:12.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:36.40M (Peak 851.82M) | Time:499047:01:12.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:41.75M (Peak 851.82M) | Time:499047:01:12.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:41.75M (Peak 851.82M) | Time:499047:01:12.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:41.00M (Peak 851.82M) | Time:499047:01:12.44 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.00M (Peak 851.82M) | Time:499047:01:12.44 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_start
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_taste0 256
+Fra:1 Mem:34.13M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.15M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.15M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.19M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.20M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.22M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.24M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.24M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.26M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.27M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.27M (Peak 851.82M) | Time:499047:01:13.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.28M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.29M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.30M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.31M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.33M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.53M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.86M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.15M (Peak 851.82M) | Time:499047:01:13.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:37.39M (Peak 851.82M) | Time:499047:01:13.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.44M (Peak 851.82M) | Time:499047:01:13.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.44M (Peak 851.82M) | Time:499047:01:13.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:37.45M (Peak 851.82M) | Time:499047:01:13.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.41M (Peak 851.82M) | Time:499047:01:13.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:40.41M (Peak 851.82M) | Time:499047:01:13.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:40.89M (Peak 851.82M) | Time:499047:01:13.20 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.88M (Peak 851.82M) | Time:499047:01:13.20 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_taste0
+Fra:1 Mem:34.45M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.47M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.48M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.52M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.52M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.54M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.54M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.68M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.69M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.97M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.99M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.95M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.19M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.20M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.21M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:35.24M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.46M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.59M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.70M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:35.89M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:35.90M (Peak 851.82M) | Time:499047:01:19.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:36.37M (Peak 851.82M) | Time:499047:01:19.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:41.21M (Peak 851.82M) | Time:499047:01:19.14 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.21M (Peak 851.82M) | Time:499047:01:19.14 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_taste0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_taste1 256
+Fra:1 Mem:34.34M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.36M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.36M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.40M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.41M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.43M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.44M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.45M (Peak 851.82M) | Time:499047:01:19.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.47M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.48M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.48M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.49M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.50M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.51M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.52M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.54M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:34.73M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.81M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.17M (Peak 851.82M) | Time:499047:01:19.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:37.79M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:37.79M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:38.01M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.69M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:38.69M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:38.75M (Peak 851.82M) | Time:499047:01:19.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:41.10M (Peak 851.82M) | Time:499047:01:19.78 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.09M (Peak 851.82M) | Time:499047:01:19.78 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_taste1
+Fra:1 Mem:34.66M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.68M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.69M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.72M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.73M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.75M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.77M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.77M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.79M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.80M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.81M (Peak 851.82M) | Time:499047:01:23.52 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.81M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.82M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.83M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.85M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.87M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.00M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.11M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:35.30M (Peak 851.82M) | Time:499047:01:23.53 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.41M (Peak 851.82M) | Time:499047:01:23.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.46M (Peak 851.82M) | Time:499047:01:23.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:36.47M (Peak 851.82M) | Time:499047:01:23.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:36.48M (Peak 851.82M) | Time:499047:01:23.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:42.04M (Peak 851.82M) | Time:499047:01:23.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:42.17M (Peak 851.82M) | Time:499047:01:23.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:41.42M (Peak 851.82M) | Time:499047:01:23.59 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.42M (Peak 851.82M) | Time:499047:01:23.59 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_taste1
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_taste2 256
+Fra:1 Mem:34.54M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.67M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.96M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.96M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.00M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.96M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.23M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.23M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.25M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.26M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.22M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.75M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.76M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.77M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.78M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.80M (Peak 851.82M) | Time:499047:01:24.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.93M (Peak 851.82M) | Time:499047:01:24.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:35.98M (Peak 851.82M) | Time:499047:01:24.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:36.17M (Peak 851.82M) | Time:499047:01:24.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.27M (Peak 851.82M) | Time:499047:01:24.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:38.42M (Peak 851.82M) | Time:499047:01:24.22 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.76M (Peak 851.82M) | Time:499047:01:24.23 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.63M (Peak 851.82M) | Time:499047:01:24.23 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:37.65M (Peak 851.82M) | Time:499047:01:24.23 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:41.31M (Peak 851.82M) | Time:499047:01:24.28 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.31M (Peak 851.82M) | Time:499047:01:24.28 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_taste2
+Fra:1 Mem:34.87M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.89M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.89M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.93M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.94M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.96M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.98M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.00M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.01M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.01M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.03M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.04M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.05M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.06M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.08M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.22M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.32M (Peak 851.82M) | Time:499047:01:27.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:35.92M (Peak 851.82M) | Time:499047:01:27.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:35.97M (Peak 851.82M) | Time:499047:01:27.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:35.98M (Peak 851.82M) | Time:499047:01:27.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:35.99M (Peak 851.82M) | Time:499047:01:27.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.74M (Peak 851.82M) | Time:499047:01:27.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:41.08M (Peak 851.82M) | Time:499047:01:27.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:41.08M (Peak 851.82M) | Time:499047:01:27.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:41.63M (Peak 851.82M) | Time:499047:01:27.87 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.63M (Peak 851.82M) | Time:499047:01:27.87 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_taste2
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_taste3 256
+Fra:1 Mem:34.76M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:34.78M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:34.78M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:34.82M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:34.83M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:34.85M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:34.86M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:34.87M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:34.89M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:34.89M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:34.91M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:34.92M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:34.93M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:34.94M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:34.95M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:34.97M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.11M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:35.21M (Peak 851.82M) | Time:499047:01:28.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:35.71M (Peak 851.82M) | Time:499047:01:28.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.06M (Peak 851.82M) | Time:499047:01:28.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.29M (Peak 851.82M) | Time:499047:01:28.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:42.61M (Peak 851.82M) | Time:499047:01:28.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:42.61M (Peak 851.82M) | Time:499047:01:28.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:42.63M (Peak 851.82M) | Time:499047:01:28.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:41.52M (Peak 851.82M) | Time:499047:01:28.61 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.52M (Peak 851.82M) | Time:499047:01:28.61 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_taste3
+Fra:1 Mem:35.08M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.10M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.11M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.15M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.15M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.17M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.19M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.19M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.21M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.22M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.23M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.24M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.25M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.26M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.27M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.29M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:35.48M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.46M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.01M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:35.92M (Peak 851.82M) | Time:499047:01:32.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:39.11M (Peak 851.82M) | Time:499047:01:32.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.36M (Peak 851.82M) | Time:499047:01:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.41M (Peak 851.82M) | Time:499047:01:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:40.42M (Peak 851.82M) | Time:499047:01:32.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:41.85M (Peak 851.82M) | Time:499047:01:32.77 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.84M (Peak 851.82M) | Time:499047:01:32.77 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_taste3
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_lade 1024
+Fra:1 Mem:87.48M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:87.61M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:88.15M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:88.22M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:88.37M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:88.38M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:88.52M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:88.53M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:89.44M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:91.06M (Peak 851.82M) | Time:499047:01:33.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:92.52M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:93.30M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:93.27M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:93.30M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:93.43M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:94.04M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:94.06M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:94.28M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:94.25M (Peak 851.82M) | Time:499047:01:33.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:94.11M (Peak 851.82M) | Time:499047:01:33.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:94.11M (Peak 851.82M) | Time:499047:01:33.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:94.26M (Peak 851.82M) | Time:499047:01:33.43 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:94.25M (Peak 851.82M) | Time:499047:01:33.43 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_lade
+Fra:1 Mem:91.56M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:91.56M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:91.71M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:91.71M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:92.01M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:92.02M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:91.95M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:92.00M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:92.01M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:92.06M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:92.16M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:92.33M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:92.50M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:92.48M (Peak 851.82M) | Time:499047:02:29.84 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:93.13M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:93.52M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:93.53M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:93.55M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:93.78M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:93.92M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:95.11M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:96.22M (Peak 851.82M) | Time:499047:02:29.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:100.73M (Peak 851.82M) | Time:499047:02:29.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:102.83M (Peak 851.82M) | Time:499047:02:29.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:103.70M (Peak 851.82M) | Time:499047:02:29.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:98.32M (Peak 851.82M) | Time:499047:02:29.87 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:98.32M (Peak 851.82M) | Time:499047:02:29.87 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO A_lade 256
+Fra:1 Mem:35.17M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.30M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.59M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.59M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.63M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.59M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.61M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.86M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.86M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.89M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.90M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:36.04M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.39M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.58M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.79M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.97M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:37.04M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:37.02M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:37.03M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.78M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:38.60M (Peak 851.82M) | Time:499047:02:32.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:39.39M (Peak 851.82M) | Time:499047:02:32.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.44M (Peak 851.82M) | Time:499047:02:32.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:39.44M (Peak 851.82M) | Time:499047:02:32.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.07M (Peak 851.82M) | Time:499047:02:32.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:41.95M (Peak 851.82M) | Time:499047:02:32.43 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:41.95M (Peak 851.82M) | Time:499047:02:32.43 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_A_lade
+Fra:1 Mem:35.50M (Peak 851.82M) | Time:499047:02:36.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.52M (Peak 851.82M) | Time:499047:02:36.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.52M (Peak 851.82M) | Time:499047:02:36.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.56M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.57M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.60M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.98M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.03M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:36.04M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:36.05M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.02M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.25M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.26M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.27M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.79M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:36.81M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.95M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:37.28M (Peak 851.82M) | Time:499047:02:36.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:38.35M (Peak 851.82M) | Time:499047:02:36.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.07M (Peak 851.82M) | Time:499047:02:36.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:39.08M (Peak 851.82M) | Time:499047:02:36.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:42.27M (Peak 851.82M) | Time:499047:02:36.36 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.27M (Peak 851.82M) | Time:499047:02:36.36 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_A_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_lade 256
+Fra:1 Mem:35.40M (Peak 851.82M) | Time:499047:02:37.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.43M (Peak 851.82M) | Time:499047:02:37.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.55M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.81M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.85M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.82M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:36.07M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.09M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:36.09M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.14M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:37.17M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:37.24M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:37.75M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.77M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.78M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.70M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:36.94M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:37.90M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:38.07M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:38.32M (Peak 851.82M) | Time:499047:02:37.15 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:38.76M (Peak 851.82M) | Time:499047:02:37.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:40.06M (Peak 851.82M) | Time:499047:02:37.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.64M (Peak 851.82M) | Time:499047:02:37.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.66M (Peak 851.82M) | Time:499047:02:37.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:40.26M (Peak 851.82M) | Time:499047:02:37.17 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:42.18M (Peak 851.82M) | Time:499047:02:37.20 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.17M (Peak 851.82M) | Time:499047:02:37.20 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_lade
+Fra:1 Mem:35.72M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.75M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.75M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.79M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.79M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.81M (Peak 851.82M) | Time:499047:02:40.81 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.83M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.83M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.86M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.87M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.88M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.89M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:35.90M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:35.91M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:35.92M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:35.94M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.08M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.18M (Peak 851.82M) | Time:499047:02:40.82 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:36.97M (Peak 851.82M) | Time:499047:02:40.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.36M (Peak 851.82M) | Time:499047:02:40.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.41M (Peak 851.82M) | Time:499047:02:40.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.42M (Peak 851.82M) | Time:499047:02:40.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:37.43M (Peak 851.82M) | Time:499047:02:40.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:42.66M (Peak 851.82M) | Time:499047:02:40.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:42.67M (Peak 851.82M) | Time:499047:02:40.85 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:42.50M (Peak 851.82M) | Time:499047:02:40.86 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.49M (Peak 851.82M) | Time:499047:02:40.86 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_lade
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_fach 256
+Fra:1 Mem:35.61M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.63M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.64M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.68M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.68M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.70M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.72M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.73M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.75M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.76M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.78M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.80M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.91M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.19M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.20M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.20M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:39.37M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:39.68M (Peak 851.82M) | Time:499047:02:41.63 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:40.87M (Peak 851.82M) | Time:499047:02:41.64 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:43.61M (Peak 851.82M) | Time:499047:02:41.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:43.74M (Peak 851.82M) | Time:499047:02:41.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:43.34M (Peak 851.82M) | Time:499047:02:41.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:43.64M (Peak 851.82M) | Time:499047:02:41.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:42.39M (Peak 851.82M) | Time:499047:02:41.66 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.39M (Peak 851.82M) | Time:499047:02:41.66 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_fach
+Fra:1 Mem:35.93M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.96M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.96M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:36.02M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.04M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:36.05M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.07M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:36.08M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:36.09M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.10M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.11M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.13M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.14M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:36.16M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.29M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.40M (Peak 851.82M) | Time:499047:02:46.54 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:37.00M (Peak 851.82M) | Time:499047:02:46.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.05M (Peak 851.82M) | Time:499047:02:46.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:37.05M (Peak 851.82M) | Time:499047:02:46.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:37.07M (Peak 851.82M) | Time:499047:02:46.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:41.11M (Peak 851.82M) | Time:499047:02:46.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:41.64M (Peak 851.82M) | Time:499047:02:46.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:41.64M (Peak 851.82M) | Time:499047:02:46.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:42.71M (Peak 851.82M) | Time:499047:02:46.59 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.71M (Peak 851.82M) | Time:499047:02:46.59 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_fach
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_fachschild 256
+Fra:1 Mem:35.81M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:35.83M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:35.83M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.87M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:35.88M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:35.90M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:35.92M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:35.93M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:35.95M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:35.96M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:35.98M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:35.99M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.00M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.01M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.02M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:36.04M (Peak 851.82M) | Time:499047:02:47.24 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.18M (Peak 851.82M) | Time:499047:02:47.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.28M (Peak 851.82M) | Time:499047:02:47.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:36.97M (Peak 851.82M) | Time:499047:02:47.25 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:39.02M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:39.07M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:39.08M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:39.16M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:39.90M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:39.90M (Peak 851.82M) | Time:499047:02:47.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:42.59M (Peak 851.82M) | Time:499047:02:47.29 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.59M (Peak 851.82M) | Time:499047:02:47.29 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_fachschild
+Fra:1 Mem:36.13M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:36.15M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:36.15M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:36.19M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:36.20M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:36.22M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.25M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:36.25M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.28M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:36.29M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:36.30M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.31M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.32M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:36.33M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:36.34M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:36.36M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:36.50M (Peak 851.82M) | Time:499047:02:50.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.55M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:36.73M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:36.94M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:39.67M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:39.42M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:40.00M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:40.54M (Peak 851.82M) | Time:499047:02:50.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:42.92M (Peak 851.82M) | Time:499047:02:50.17 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:42.91M (Peak 851.82M) | Time:499047:02:50.17 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_fachschild
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_deckel 1024
+Fra:1 Mem:88.55M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:88.57M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:88.57M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:88.61M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:88.62M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:88.64M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:88.67M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:88.67M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:88.70M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:88.71M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:88.72M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:88.73M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:88.74M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:88.75M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:88.76M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:88.78M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:88.92M (Peak 851.82M) | Time:499047:02:50.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:89.09M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:89.15M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:90.30M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:90.30M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:90.43M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:90.50M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:90.84M (Peak 851.82M) | Time:499047:02:50.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:95.34M (Peak 851.82M) | Time:499047:02:51.02 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:95.33M (Peak 851.82M) | Time:499047:02:51.02 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_deckel
+Fra:1 Mem:92.62M (Peak 851.82M) | Time:499047:03:35.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:92.62M (Peak 851.82M) | Time:499047:03:35.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:92.77M (Peak 851.82M) | Time:499047:03:35.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:92.77M (Peak 851.82M) | Time:499047:03:35.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:92.81M (Peak 851.82M) | Time:499047:03:35.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:94.11M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:94.42M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:94.75M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:94.77M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:94.78M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:95.15M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:95.64M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:95.93M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:95.51M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:96.91M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:97.78M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:97.73M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:97.97M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:98.96M (Peak 851.82M) | Time:499047:03:35.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:100.17M (Peak 851.82M) | Time:499047:03:35.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:100.37M (Peak 851.82M) | Time:499047:03:35.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:101.74M (Peak 851.82M) | Time:499047:03:35.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:101.74M (Peak 851.82M) | Time:499047:03:35.80 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:99.40M (Peak 851.82M) | Time:499047:03:35.81 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:99.40M (Peak 851.82M) | Time:499047:03:35.81 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_deckel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO A_deckel 1024
+Fra:1 Mem:88.72M (Peak 851.82M) | Time:499047:03:38.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:88.74M (Peak 851.82M) | Time:499047:03:38.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:88.74M (Peak 851.82M) | Time:499047:03:38.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:88.80M (Peak 851.82M) | Time:499047:03:38.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:88.82M (Peak 851.82M) | Time:499047:03:38.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:89.20M (Peak 851.82M) | Time:499047:03:38.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:90.02M (Peak 851.82M) | Time:499047:03:38.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:91.09M (Peak 851.82M) | Time:499047:03:38.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:91.10M (Peak 851.82M) | Time:499047:03:38.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:92.54M (Peak 851.82M) | Time:499047:03:38.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:92.64M (Peak 851.82M) | Time:499047:03:38.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:92.93M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:93.14M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:93.97M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:94.48M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:94.87M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:94.88M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:95.03M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:95.42M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:94.48M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:94.52M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:94.16M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:94.40M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:94.19M (Peak 851.82M) | Time:499047:03:38.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:95.53M (Peak 851.82M) | Time:499047:03:38.11 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:95.52M (Peak 851.82M) | Time:499047:03:38.11 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_A_deckel
+Fra:1 Mem:92.79M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:92.81M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:92.82M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:92.87M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:92.88M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:92.91M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:92.93M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:92.93M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:92.96M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:92.97M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:92.97M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:93.10M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:93.11M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:93.39M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:93.40M (Peak 851.82M) | Time:499047:04:38.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:94.65M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:94.77M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:95.39M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:95.50M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:95.64M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:95.64M (Peak 851.82M) | Time:499047:04:38.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:96.40M (Peak 851.82M) | Time:499047:04:38.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:99.94M (Peak 851.82M) | Time:499047:04:38.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:99.95M (Peak 851.82M) | Time:499047:04:38.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:99.96M (Peak 851.82M) | Time:499047:04:38.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:99.60M (Peak 851.82M) | Time:499047:04:38.06 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:99.60M (Peak 851.82M) | Time:499047:04:38.06 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_A_deckel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_deckelgriff 256
+Fra:1 Mem:36.45M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.58M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:36.87M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:36.87M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:36.94M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:36.94M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:36.96M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:37.36M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:37.36M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:37.51M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:37.52M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.09M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:38.40M (Peak 851.82M) | Time:499047:04:41.05 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:39.24M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:39.84M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:40.09M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:40.10M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:40.11M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:40.70M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:41.37M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:40.33M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:41.01M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:42.64M (Peak 851.82M) | Time:499047:04:41.06 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:43.19M (Peak 851.82M) | Time:499047:04:41.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:42.47M (Peak 851.82M) | Time:499047:04:41.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:43.27M (Peak 851.82M) | Time:499047:04:41.09 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.26M (Peak 851.82M) | Time:499047:04:41.09 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_deckelgriff
+Fra:1 Mem:36.78M (Peak 851.82M) | Time:499047:04:44.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckelgriff
+Fra:1 Mem:36.80M (Peak 851.82M) | Time:499047:04:44.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_deckel
+Fra:1 Mem:36.80M (Peak 851.82M) | Time:499047:04:44.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:36.86M (Peak 851.82M) | Time:499047:04:44.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_fachschild
+Fra:1 Mem:36.87M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fach
+Fra:1 Mem:36.89M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_lade
+Fra:1 Mem:36.92M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_lade
+Fra:1 Mem:36.92M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.95M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste3
+Fra:1 Mem:36.96M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste2
+Fra:1 Mem:36.97M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste1
+Fra:1 Mem:36.98M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_taste0
+Fra:1 Mem:36.99M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_start
+Fra:1 Mem:37.02M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.03M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_regler
+Fra:1 Mem:37.13M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_klinke
+Fra:1 Mem:37.42M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_kurbel
+Fra:1 Mem:37.56M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_windfang
+Fra:1 Mem:37.56M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:38.05M (Peak 851.82M) | Time:499047:04:44.03 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_walze
+Fra:1 Mem:39.85M (Peak 851.82M) | Time:499047:04:44.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | A_fut
+Fra:1 Mem:40.63M (Peak 851.82M) | Time:499047:04:44.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:40.67M (Peak 851.82M) | Time:499047:04:44.04 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:43.58M (Peak 851.82M) | Time:499047:04:44.11 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:43.58M (Peak 851.82M) | Time:499047:04:44.11 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_deckelgriff
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+16:04:45 | INFO: Starting glTF 2.0 export
+16:04:45 | INFO: Extracting primitive: T_platte
+16:04:45 | INFO: Primitives created: 1
+16:04:45 | INFO: Extracting primitive: Cube.037
+16:04:45 | INFO: Primitives created: 1
+16:04:45 | INFO: Extracting primitive: M_fuss-1-1
+16:04:46 | INFO: Primitives created: 1
+16:04:46 | INFO: Extracting primitive: Cube.042
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.135
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.138
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.144
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cylinder.002
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cylinder.003
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cylinder.007
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cylinder.008
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.159
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.161
+16:04:47 | INFO: Primitives created: 1
+16:04:47 | INFO: Extracting primitive: Cube.163
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_taste0
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_taste1
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_taste2
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_taste3
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.165
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.169
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_ladeknopf
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.171
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: M_fachschild
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.175
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.181
+16:04:48 | INFO: Primitives created: 1
+16:04:48 | INFO: Extracting primitive: Cube.182
+16:04:48 | INFO: Primitives created: 1
+16:04:49 | INFO: Finished glTF 2.0 export in 4.1620869636535645 s
+
+FERTIG 26
+
+Blender quit
+EXIT 0

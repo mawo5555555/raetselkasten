@@ -1,0 +1,672 @@
+OBJ H_korpus 3440
+OBJ H_fut_innen 3112
+OBJ M_beschlag 20028
+OBJ S_innen 4980
+OBJ M_zahnrad 2670
+OBJ E_innen 476
+OBJ H_lade 180
+OBJ M_ladegriff 388
+OBJ H_lade_fut 368
+OBJ S_ladeboden 1878
+OBJ H_feld_r 108
+OBJ M_schloss 108
+OBJ M_buchse 380
+OBJ E_buchse_loch 284
+OBJ H_deckel 808
+OBJ H_deckel_fut 560
+OBJ M_rahmen 6360
+OBJ S_deckel 300
+OBJ M_plakette 108
+OBJ E_klinge 1688
+OBJ L_einlage 972
+OBJ M_knauf 188
+OBJ T_tisch 12
+DREIECKE 49396 OBJEKTE 23
+AO H_korpus 1024
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:30:46)
+Fra:1 Mem:75.23M (Peak 75.23M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:75.23M (Peak 75.23M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:75.23M (Peak 75.23M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:75.28M (Peak 75.28M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:75.34M (Peak 75.34M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:75.94M (Peak 75.94M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:76.03M (Peak 76.03M) | Time:499032:05:17.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:75.89M (Peak 76.03M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:75.93M (Peak 76.03M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:76.06M (Peak 76.06M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:76.08M (Peak 76.08M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:78.49M (Peak 78.65M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:79.14M (Peak 79.14M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:79.30M (Peak 79.30M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:79.32M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:78.44M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:78.37M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:78.42M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:78.42M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:78.97M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:78.96M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:79.01M (Peak 79.32M) | Time:499032:05:17.46 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:78.70M (Peak 80.11M) | Time:499032:05:17.48 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:78.69M (Peak 80.11M) | Time:499032:05:17.48 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_korpus
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_fut_innen 2048
+Fra:1 Mem:244.32M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:244.32M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:244.33M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:244.39M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:244.49M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:244.50M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:244.51M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:244.89M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:244.90M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:245.42M (Peak 248.31M) | Time:499032:06:19.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:246.74M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:246.80M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:246.80M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:247.03M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:247.03M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:247.14M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:246.90M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:246.96M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:247.07M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:247.25M (Peak 248.31M) | Time:499032:06:19.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:247.47M (Peak 248.31M) | Time:499032:06:19.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:247.55M (Peak 248.31M) | Time:499032:06:19.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:246.92M (Peak 248.65M) | Time:499032:06:19.45 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:246.91M (Peak 248.65M) | Time:499032:06:19.45 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_fut_innen
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_beschlag 1024
+Fra:1 Mem:77.10M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:77.11M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:77.11M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:77.17M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:77.27M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:77.28M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:77.29M (Peak 797.19M) | Time:499032:09:53.86 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:77.62M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:77.65M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:77.69M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:77.70M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:77.72M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:77.72M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:77.80M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:77.82M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:77.84M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:77.85M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:77.88M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:78.15M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:78.15M (Peak 797.19M) | Time:499032:09:53.87 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:78.50M (Peak 797.19M) | Time:499032:09:53.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:78.79M (Peak 797.19M) | Time:499032:09:53.88 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:79.77M (Peak 797.19M) | Time:499032:09:53.90 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:79.76M (Peak 797.19M) | Time:499032:09:53.91 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_beschlag
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_innen 1024
+Fra:1 Mem:76.68M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:76.68M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:76.68M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:76.74M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:76.84M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:76.85M (Peak 797.19M) | Time:499032:10:06.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:76.86M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:77.19M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:77.23M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:77.26M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:77.27M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:77.29M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:77.30M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:77.44M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:77.55M (Peak 797.19M) | Time:499032:10:06.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:77.69M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:77.71M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:77.72M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:77.75M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:77.91M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:78.10M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:78.28M (Peak 797.19M) | Time:499032:10:06.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:79.80M (Peak 797.19M) | Time:499032:10:06.14 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:79.79M (Peak 797.19M) | Time:499032:10:06.14 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_innen
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_zahnrad 512
+Fra:1 Mem:34.77M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.77M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:34.78M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:34.84M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:34.94M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:34.95M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:34.96M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:35.50M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.68M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:35.59M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:35.77M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.86M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:35.88M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:36.05M (Peak 797.19M) | Time:499032:11:00.72 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:35.86M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:35.88M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:36.27M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.30M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:37.30M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.32M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.34M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:37.13M (Peak 797.19M) | Time:499032:11:00.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:38.01M (Peak 797.19M) | Time:499032:11:00.76 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.01M (Peak 797.19M) | Time:499032:11:00.76 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_zahnrad
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_innen 512
+Fra:1 Mem:34.84M (Peak 797.19M) | Time:499032:11:12.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.84M (Peak 797.19M) | Time:499032:11:12.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:34.85M (Peak 797.19M) | Time:499032:11:12.31 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:34.90M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:35.06M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.41M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:35.30M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:35.48M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:35.38M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:36.42M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:35.84M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:37.54M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:37.67M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:37.87M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:37.85M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:37.87M (Peak 797.19M) | Time:499032:11:12.32 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:37.89M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.91M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:37.98M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:37.99M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.01M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.01M (Peak 797.19M) | Time:499032:11:12.33 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:38.14M (Peak 797.19M) | Time:499032:11:12.35 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.13M (Peak 797.19M) | Time:499032:11:12.35 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_innen
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_lade 512
+Fra:1 Mem:34.98M (Peak 797.19M) | Time:499032:11:23.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:34.99M (Peak 797.19M) | Time:499032:11:23.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:34.99M (Peak 797.19M) | Time:499032:11:23.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:35.05M (Peak 797.19M) | Time:499032:11:23.00 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:35.15M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:35.16M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:35.17M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:35.55M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.79M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:36.02M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:38.00M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:37.86M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:38.12M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:37.20M (Peak 797.19M) | Time:499032:11:23.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.43M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.94M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:38.16M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:38.11M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:38.43M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.46M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:38.47M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.50M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.29M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.29M (Peak 797.19M) | Time:499032:11:23.02 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_lade
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_ladegriff 256
+Fra:1 Mem:24.65M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:24.65M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:24.66M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:24.71M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:24.82M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:24.82M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:24.84M (Peak 797.19M) | Time:499032:11:28.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:25.16M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:25.20M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:25.23M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:25.25M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:25.26M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:25.27M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:25.34M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:25.39M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.45M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:25.50M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:25.67M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:25.69M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:25.77M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:27.28M (Peak 797.19M) | Time:499032:11:28.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:27.96M (Peak 797.19M) | Time:499032:11:28.78 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:27.96M (Peak 797.19M) | Time:499032:11:28.78 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_ladegriff
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_lade_fut 512
+Fra:1 Mem:35.30M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.30M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:35.31M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:35.37M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:35.47M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:35.48M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:35.49M (Peak 797.19M) | Time:499032:11:31.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:35.82M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:35.85M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:35.95M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.06M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:36.18M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:36.21M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:36.22M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:36.31M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:36.26M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:36.44M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:36.56M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:36.58M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:36.61M (Peak 797.19M) | Time:499032:11:31.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:36.85M (Peak 797.19M) | Time:499032:11:31.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.11M (Peak 797.19M) | Time:499032:11:31.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:38.62M (Peak 797.19M) | Time:499032:11:31.77 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.62M (Peak 797.19M) | Time:499032:11:31.77 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_lade_fut
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_ladeboden 512
+Fra:1 Mem:35.49M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.50M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:35.50M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:35.56M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:35.66M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:35.67M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:35.68M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:36.23M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:36.51M (Peak 797.19M) | Time:499032:11:43.96 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:36.59M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:36.94M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:36.96M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:36.93M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:37.12M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:37.32M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.33M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.35M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:37.35M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:37.56M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.54M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:38.65M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.86M (Peak 797.19M) | Time:499032:11:43.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.82M (Peak 797.19M) | Time:499032:11:43.98 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.82M (Peak 797.19M) | Time:499032:11:43.98 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_ladeboden
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_feld_r 512
+Fra:1 Mem:35.60M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:35.60M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:35.61M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:35.66M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:35.76M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:35.77M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:35.78M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:35.89M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:35.89M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:36.95M (Peak 797.19M) | Time:499032:11:58.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:37.21M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:38.62M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:39.07M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:39.22M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:38.44M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.60M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.47M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.45M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:38.50M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_feld_r
+Fra:1 Mem:38.51M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.50M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:38.61M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:38.69M (Peak 797.19M) | Time:499032:11:58.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.98M (Peak 797.19M) | Time:499032:11:58.61 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:38.97M (Peak 797.19M) | Time:499032:11:58.61 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_feld_r
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_schloss 256
+Fra:1 Mem:25.26M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.26M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:25.26M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:25.32M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:25.42M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:25.43M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:25.44M (Peak 797.19M) | Time:499032:12:11.11 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:26.31M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.83M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:26.08M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:26.14M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:26.15M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:26.11M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:26.11M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:26.27M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:26.50M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:26.69M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:26.53M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.54M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:26.65M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.67M (Peak 797.19M) | Time:499032:12:11.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:28.63M (Peak 797.19M) | Time:499032:12:11.15 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:28.62M (Peak 797.19M) | Time:499032:12:11.15 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_schloss
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_buchse 256
+Fra:1 Mem:25.42M (Peak 797.19M) | Time:499032:12:13.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.42M (Peak 797.19M) | Time:499032:12:13.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:25.42M (Peak 797.19M) | Time:499032:12:13.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:25.48M (Peak 797.19M) | Time:499032:12:13.55 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:25.64M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.65M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:25.86M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:25.87M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:26.31M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:26.43M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:26.46M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:26.46M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.43M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:26.54M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:26.56M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:26.57M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:28.06M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:28.09M (Peak 797.19M) | Time:499032:12:13.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:27.78M (Peak 797.19M) | Time:499032:12:13.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:27.80M (Peak 797.19M) | Time:499032:12:13.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.83M (Peak 797.19M) | Time:499032:12:13.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:28.04M (Peak 797.19M) | Time:499032:12:13.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:28.79M (Peak 797.19M) | Time:499032:12:13.60 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:28.79M (Peak 797.19M) | Time:499032:12:13.60 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_buchse
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_buchse_loch 256
+Fra:1 Mem:25.56M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.56M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:25.57M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:25.65M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.89M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:26.15M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:25.99M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:26.03M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:26.04M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:26.68M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.87M (Peak 797.19M) | Time:499032:12:16.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:27.90M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:28.69M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:28.88M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:29.12M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:29.27M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:27.80M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:28.18M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:29.00M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:29.13M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:29.20M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:29.33M (Peak 797.19M) | Time:499032:12:16.21 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:28.95M (Peak 797.19M) | Time:499032:12:16.22 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:28.94M (Peak 797.19M) | Time:499032:12:16.22 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_buchse_loch
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_deckel 1024
+Fra:1 Mem:78.23M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:78.23M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:78.24M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:78.29M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:78.40M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:78.40M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:78.42M (Peak 797.19M) | Time:499032:12:19.57 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:78.74M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:78.78M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:78.81M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:78.83M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:78.86M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:78.87M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:78.98M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:79.02M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:79.04M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:79.06M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:79.10M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:79.30M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:79.62M (Peak 797.19M) | Time:499032:12:19.58 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:80.44M (Peak 797.19M) | Time:499032:12:19.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:81.55M (Peak 797.19M) | Time:499032:12:19.59 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:81.62M (Peak 797.19M) | Time:499032:12:19.60 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:81.62M (Peak 797.19M) | Time:499032:12:19.60 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_deckel
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_deckel_fut 1024
+Fra:1 Mem:78.39M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:78.39M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:78.40M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:78.49M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:78.73M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:78.75M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:79.08M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:79.49M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:80.43M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:80.50M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:80.51M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:80.67M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:80.97M (Peak 797.19M) | Time:499032:13:14.07 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:81.03M (Peak 797.19M) | Time:499032:13:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:81.05M (Peak 797.19M) | Time:499032:13:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:81.05M (Peak 797.19M) | Time:499032:13:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:81.42M (Peak 797.19M) | Time:499032:13:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:81.86M (Peak 797.19M) | Time:499032:13:14.08 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:81.86M (Peak 797.19M) | Time:499032:13:14.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:82.96M (Peak 797.19M) | Time:499032:13:14.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:83.47M (Peak 797.19M) | Time:499032:13:14.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:81.80M (Peak 797.19M) | Time:499032:13:14.10 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:81.79M (Peak 797.19M) | Time:499032:13:14.10 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_deckel_fut
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_rahmen 1024
+Fra:1 Mem:78.75M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:78.75M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:78.75M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:78.81M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:78.91M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:78.92M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:78.93M (Peak 797.19M) | Time:499032:13:36.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:79.48M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:79.73M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:79.99M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:80.06M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:81.68M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:82.27M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:82.34M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:82.43M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:82.76M (Peak 797.19M) | Time:499032:13:36.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:82.14M (Peak 797.19M) | Time:499032:13:36.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:82.40M (Peak 797.19M) | Time:499032:13:36.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:82.43M (Peak 797.19M) | Time:499032:13:36.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:82.44M (Peak 797.19M) | Time:499032:13:36.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:82.49M (Peak 797.19M) | Time:499032:13:36.75 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:82.17M (Peak 797.19M) | Time:499032:13:36.76 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:82.16M (Peak 797.19M) | Time:499032:13:36.77 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_rahmen
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_deckel 512
+Fra:1 Mem:36.67M (Peak 797.19M) | Time:499032:13:47.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:36.67M (Peak 797.19M) | Time:499032:13:47.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:36.68M (Peak 797.19M) | Time:499032:13:47.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:36.73M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:36.84M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:36.84M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:36.85M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:37.33M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:37.38M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:37.43M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:37.45M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:37.47M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:37.48M (Peak 797.19M) | Time:499032:13:47.77 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:37.60M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:37.63M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:37.67M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:37.67M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:37.74M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.17M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.26M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:38.63M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:38.43M (Peak 797.19M) | Time:499032:13:47.78 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:40.24M (Peak 797.19M) | Time:499032:13:47.81 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.23M (Peak 797.19M) | Time:499032:13:47.81 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_deckel
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_plakette 256
+Fra:1 Mem:26.32M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.33M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:26.33M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:26.39M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:26.49M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:26.50M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:26.52M (Peak 797.19M) | Time:499032:14:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:26.99M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:27.05M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:27.21M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:27.39M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:27.41M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:27.55M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:27.39M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:27.50M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:27.53M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:27.56M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:27.58M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.61M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:28.08M (Peak 797.19M) | Time:499032:14:03.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:28.43M (Peak 797.19M) | Time:499032:14:03.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:29.90M (Peak 797.19M) | Time:499032:14:03.48 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.89M (Peak 797.19M) | Time:499032:14:03.48 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_plakette
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_klinge 256
+Fra:1 Mem:26.54M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.54M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:26.55M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:26.60M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:26.71M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:26.72M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:26.73M (Peak 797.19M) | Time:499032:14:06.39 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:27.21M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:27.26M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:27.31M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:27.33M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:27.35M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:27.36M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:27.48M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:27.51M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:27.54M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:27.56M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.59M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:27.80M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:28.01M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:28.48M (Peak 797.19M) | Time:499032:14:06.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:28.84M (Peak 797.19M) | Time:499032:14:06.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:30.12M (Peak 797.19M) | Time:499032:14:06.42 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.11M (Peak 797.19M) | Time:499032:14:06.42 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_klinge
+Info: Baking map saved to internal image, save it externally or pack it
+AO L_einlage 512
+Fra:1 Mem:37.16M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:37.16M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:37.17M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:37.22M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:37.37M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:37.37M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:37.39M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:37.87M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:37.92M (Peak 797.19M) | Time:499032:14:09.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:37.99M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:38.03M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:38.30M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:38.31M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:38.32M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:38.44M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:38.47M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:38.50M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:38.68M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:38.50M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:38.53M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:38.97M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:39.32M (Peak 797.19M) | Time:499032:14:09.30 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:40.78M (Peak 797.19M) | Time:499032:14:09.33 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:40.77M (Peak 797.19M) | Time:499032:14:09.33 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_L_einlage
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_knauf 256
+Fra:1 Mem:26.77M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.77M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:26.78M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:26.86M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:27.00M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:27.01M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:27.03M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:27.50M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:27.55M (Peak 797.19M) | Time:499032:14:24.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:27.60M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:27.62M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:27.65M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:27.66M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:27.77M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:27.81M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:27.83M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:27.85M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.89M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:28.09M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:28.32M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:28.44M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:29.01M (Peak 797.19M) | Time:499032:14:24.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:30.41M (Peak 797.19M) | Time:499032:14:24.17 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.41M (Peak 797.19M) | Time:499032:14:24.17 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_knauf
+Info: Baking map saved to internal image, save it externally or pack it
+AO T_tisch 1024
+Fra:1 Mem:79.34M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:79.34M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_knauf
+Fra:1 Mem:79.35M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_einlage
+Fra:1 Mem:79.43M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_klinge
+Fra:1 Mem:79.57M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_plakette
+Fra:1 Mem:79.58M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_deckel
+Fra:1 Mem:79.60M (Peak 797.19M) | Time:499032:14:27.65 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_rahmen
+Fra:1 Mem:80.07M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel_fut
+Fra:1 Mem:80.12M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_deckel
+Fra:1 Mem:80.17M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_buchse_loch
+Fra:1 Mem:80.19M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_buchse
+Fra:1 Mem:80.22M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schloss
+Fra:1 Mem:80.23M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_ladeboden
+Fra:1 Mem:80.35M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade_fut
+Fra:1 Mem:80.38M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_ladegriff
+Fra:1 Mem:80.41M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_lade
+Fra:1 Mem:80.42M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:80.46M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_zahnrad
+Fra:1 Mem:80.67M (Peak 797.19M) | Time:499032:14:27.66 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_innen
+Fra:1 Mem:81.05M (Peak 797.19M) | Time:499032:14:27.67 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:81.28M (Peak 797.19M) | Time:499032:14:27.67 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:81.34M (Peak 797.19M) | Time:499032:14:27.67 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_fut_innen
+Fra:1 Mem:82.98M (Peak 797.19M) | Time:499032:14:27.68 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:82.98M (Peak 797.19M) | Time:499032:14:27.68 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_T_tisch
+Info: Baking map saved to internal image, save it externally or pack it
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+01:14:58 | INFO: Starting glTF 2.0 export
+01:14:58 | INFO: Extracting primitive: Cube.013
+01:14:59 | INFO: Primitives created: 1
+01:14:59 | INFO: Extracting primitive: Cube.017
+01:14:59 | INFO: Primitives created: 1
+01:14:59 | INFO: Extracting primitive: Cube.022
+01:14:59 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.029
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: M_zahnrad
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cone
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.055
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.056
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.057
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.062
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.084
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.109
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cylinder.048
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cylinder.049
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.160
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cylinder.057
+01:15:00 | INFO: Primitives created: 1
+01:15:00 | INFO: Extracting primitive: Cube.113
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.115
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.144
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.149
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.128
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.120
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Extracting primitive: Cube.123
+01:15:01 | INFO: Primitives created: 1
+01:15:01 | INFO: Finished glTF 2.0 export in 2.6715409755706787 s
+
+FERTIG 23
+
+Blender quit

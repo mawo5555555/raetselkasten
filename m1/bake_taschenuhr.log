@@ -1,0 +1,555 @@
+RELIEF T_zrel_v 1530
+OBJ T_tisch 6392
+OBJ F_boden 12
+OBJ L_matte 108
+OBJ H_korpus 1084
+OBJ M_beschlag 34892
+OBJ S_bezug 288
+OBJ B_blau 384
+OBJ R_rubin 512
+OBJ M_unruh 3624
+OBJ E_innen 2304
+OBJ E_hammer0 232
+OBJ E_hammer1 232
+OBJ M_krone 480
+OBJ M_schieber 252
+OBJ M_deckel 1792
+DREIECKE 52588 OBJEKTE 15
+AO T_tisch 2048
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:30:46)
+Fra:1 Mem:243.93M (Peak 243.93M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:244.03M (Peak 244.03M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:244.85M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:244.85M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:244.38M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:244.38M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:244.44M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:244.61M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:244.59M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:244.70M (Peak 244.85M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:245.08M (Peak 245.08M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:245.10M (Peak 245.10M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:245.15M (Peak 245.15M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:245.51M (Peak 245.51M) | Time:499047:33:54.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:247.65M (Peak 250.97M) | Time:499047:33:54.63 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:247.64M (Peak 250.97M) | Time:499047:33:54.63 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_T_tisch
+Fra:1 Mem:260.98M (Peak 794.01M) | Time:499047:36:23.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:260.99M (Peak 794.01M) | Time:499047:36:23.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:261.01M (Peak 794.01M) | Time:499047:36:23.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:261.31M (Peak 794.01M) | Time:499047:36:23.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:261.23M (Peak 794.01M) | Time:499047:36:23.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:261.71M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:261.74M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:261.86M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:262.03M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:262.02M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:262.07M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:262.25M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:263.03M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:263.23M (Peak 794.01M) | Time:499047:36:23.74 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:263.67M (Peak 794.01M) | Time:499047:36:23.76 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:263.67M (Peak 794.01M) | Time:499047:36:23.76 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_T_tisch
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO L_matte 1024
+Fra:1 Mem:76.82M (Peak 811.18M) | Time:499047:36:29.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:76.82M (Peak 811.18M) | Time:499047:36:29.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:76.86M (Peak 811.18M) | Time:499047:36:29.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:76.87M (Peak 811.18M) | Time:499047:36:29.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:77.03M (Peak 811.18M) | Time:499047:36:29.12 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:77.60M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:77.67M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:77.79M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:78.23M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:78.24M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:78.26M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:78.76M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:78.81M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:78.56M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:78.62M (Peak 811.18M) | Time:499047:36:29.13 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:79.71M (Peak 811.18M) | Time:499047:36:29.16 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:79.71M (Peak 811.18M) | Time:499047:36:29.16 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_L_matte
+Fra:1 Mem:80.90M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:80.97M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:80.99M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:81.06M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:81.01M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:81.14M (Peak 811.18M) | Time:499047:37:03.97 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:82.13M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:82.13M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:81.78M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:81.97M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:82.42M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:82.66M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:82.66M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:83.03M (Peak 811.18M) | Time:499047:37:03.98 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:83.78M (Peak 811.18M) | Time:499047:37:04.01 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:83.78M (Peak 811.18M) | Time:499047:37:04.01 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_L_matte
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO H_korpus 256
+Fra:1 Mem:24.58M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:24.84M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:24.66M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:24.79M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:24.86M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:25.05M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:25.05M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:25.06M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.33M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:25.31M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:25.81M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:25.97M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.35M (Peak 811.18M) | Time:499047:37:05.45 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.47M (Peak 811.18M) | Time:499047:37:05.51 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:27.47M (Peak 811.18M) | Time:499047:37:05.51 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_H_korpus
+Fra:1 Mem:24.90M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:24.90M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:24.95M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:24.95M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.18M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:25.33M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:25.59M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:25.61M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:26.02M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.03M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.15M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.26M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:26.38M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.78M (Peak 811.18M) | Time:499047:37:07.01 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.78M (Peak 811.18M) | Time:499047:37:07.04 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:27.78M (Peak 811.18M) | Time:499047:37:07.04 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_H_korpus
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_beschlag 2048
+Fra:1 Mem:246.94M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:246.94M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:246.95M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:247.07M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:247.07M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:247.72M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:247.69M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:247.96M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:248.38M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:248.39M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:248.41M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:248.39M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:248.40M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:249.00M (Peak 811.18M) | Time:499047:37:07.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:249.00M (Peak 811.18M) | Time:499047:37:07.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:249.86M (Peak 811.18M) | Time:499047:37:07.44 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:249.85M (Peak 811.18M) | Time:499047:37:07.44 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_beschlag
+Fra:1 Mem:263.02M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:263.10M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:263.11M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:263.13M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:263.14M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:263.16M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:263.42M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:263.41M (Peak 816.65M) | Time:499047:38:32.19 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:264.12M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:264.39M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:264.12M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:264.09M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:264.22M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:264.23M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:264.23M (Peak 816.65M) | Time:499047:38:32.20 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:265.62M (Peak 816.65M) | Time:499047:38:32.26 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:265.61M (Peak 816.65M) | Time:499047:38:32.26 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_beschlag
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO S_bezug 256
+Fra:1 Mem:24.97M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.05M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:25.06M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:25.08M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:25.10M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:25.11M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:25.36M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.43M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:26.07M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.10M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:26.47M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:26.59M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:26.59M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.28M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.01M (Peak 838.69M) | Time:499047:38:36.79 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:28.68M (Peak 838.69M) | Time:499047:38:36.82 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:28.68M (Peak 838.69M) | Time:499047:38:36.82 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_S_bezug
+Fra:1 Mem:25.29M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.37M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:25.37M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:25.44M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:25.52M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:25.77M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:25.66M (Peak 838.69M) | Time:499047:38:38.09 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:25.90M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.07M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.79M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.06M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.13M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.27M (Peak 838.69M) | Time:499047:38:38.10 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:29.00M (Peak 838.69M) | Time:499047:38:38.12 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.00M (Peak 838.69M) | Time:499047:38:38.12 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_S_bezug
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO B_blau 256
+Fra:1 Mem:25.18M (Peak 838.69M) | Time:499047:38:38.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.23M (Peak 838.69M) | Time:499047:38:38.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.61M (Peak 838.69M) | Time:499047:38:38.40 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:25.74M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:25.76M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:25.77M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:25.80M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:25.80M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:25.79M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:25.86M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.14M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.23M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:26.74M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:27.10M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.13M (Peak 838.69M) | Time:499047:38:38.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:28.91M (Peak 838.69M) | Time:499047:38:38.46 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:28.90M (Peak 838.69M) | Time:499047:38:38.46 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_B_blau
+Fra:1 Mem:25.51M (Peak 838.69M) | Time:499047:38:40.49 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.59M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:25.60M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:25.62M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:25.64M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:25.67M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.69M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:25.91M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:26.69M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:26.72M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:26.72M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.74M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.77M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.82M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.53M (Peak 838.69M) | Time:499047:38:40.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:29.22M (Peak 838.69M) | Time:499047:38:40.53 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.22M (Peak 838.69M) | Time:499047:38:40.53 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_B_blau
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO R_rubin 256
+Fra:1 Mem:25.40M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.45M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:26.03M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:26.10M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:26.15M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:26.16M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.18M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.26M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:26.26M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:26.26M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.30M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.49M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.35M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:26.56M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:26.53M (Peak 838.69M) | Time:499047:38:40.76 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:29.13M (Peak 838.69M) | Time:499047:38:40.78 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.13M (Peak 838.69M) | Time:499047:38:40.78 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_R_rubin
+Fra:1 Mem:25.73M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:25.73M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:25.79M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:25.79M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:25.87M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.28M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:26.22M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:26.27M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.34M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:26.82M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:26.83M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.94M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.05M (Peak 838.69M) | Time:499047:38:42.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:29.45M (Peak 838.69M) | Time:499047:38:42.48 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.45M (Peak 838.69M) | Time:499047:38:42.48 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_R_rubin
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_unruh 1024
+Fra:1 Mem:78.25M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:78.26M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:78.27M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:78.34M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:78.35M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:78.45M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:78.50M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:78.87M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:78.79M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:78.88M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:78.89M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:79.50M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:79.78M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:79.90M (Peak 838.69M) | Time:499047:38:42.73 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:81.99M (Peak 838.69M) | Time:499047:38:42.75 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:81.99M (Peak 838.69M) | Time:499047:38:42.75 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_unruh
+Fra:1 Mem:82.33M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:82.41M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:82.42M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:82.44M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:82.46M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:82.47M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:82.51M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:83.23M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:83.55M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:83.92M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:84.08M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:83.54M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:83.91M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:84.44M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:84.45M (Peak 838.69M) | Time:499047:38:52.29 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:86.04M (Peak 838.69M) | Time:499047:38:52.31 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:86.03M (Peak 838.69M) | Time:499047:38:52.31 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_unruh
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_innen 1024
+Fra:1 Mem:78.42M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:78.42M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:78.43M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:78.43M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:78.53M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:79.01M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:79.12M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:79.31M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:79.38M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:79.48M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:79.89M (Peak 838.69M) | Time:499047:38:53.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:80.43M (Peak 838.69M) | Time:499047:38:53.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:80.47M (Peak 838.69M) | Time:499047:38:53.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:80.52M (Peak 838.69M) | Time:499047:38:53.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:80.55M (Peak 838.69M) | Time:499047:38:53.44 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:82.25M (Peak 838.69M) | Time:499047:38:53.45 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:82.24M (Peak 838.69M) | Time:499047:38:53.45 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_innen
+Fra:1 Mem:82.50M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:82.54M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:82.74M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:82.77M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:82.87M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:82.87M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:83.44M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:83.54M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:83.26M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:83.98M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:83.99M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:84.01M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:84.02M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:84.21M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:84.22M (Peak 838.69M) | Time:499047:38:56.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:86.29M (Peak 838.69M) | Time:499047:38:56.46 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:86.29M (Peak 838.69M) | Time:499047:38:56.46 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_innen
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_hammer0 256
+Fra:1 Mem:26.02M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:26.09M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:26.12M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.14M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:26.23M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:26.49M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.50M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.99M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.71M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:27.20M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.24M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:27.24M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:27.25M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:27.35M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.36M (Peak 838.69M) | Time:499047:38:57.34 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:29.89M (Peak 838.69M) | Time:499047:38:57.36 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:29.89M (Peak 838.69M) | Time:499047:38:57.36 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_hammer0
+Fra:1 Mem:26.34M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.35M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:26.35M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.38M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:26.52M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.10M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:26.96M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.95M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:27.26M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.24M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:27.31M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:27.31M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:27.36M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:28.13M (Peak 838.69M) | Time:499047:38:58.83 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:30.21M (Peak 838.69M) | Time:499047:38:58.86 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.21M (Peak 838.69M) | Time:499047:38:58.86 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_hammer0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO E_hammer1 256
+Fra:1 Mem:26.23M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:26.30M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:26.31M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:26.34M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:26.35M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:26.37M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:26.57M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.08M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.84M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:26.88M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:26.91M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:26.94M (Peak 838.69M) | Time:499047:38:59.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:30.35M (Peak 838.69M) | Time:499047:38:59.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:30.44M (Peak 838.69M) | Time:499047:38:59.28 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:30.47M (Peak 838.69M) | Time:499047:38:59.28 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:30.10M (Peak 838.69M) | Time:499047:38:59.33 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.10M (Peak 838.69M) | Time:499047:38:59.33 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_E_hammer1
+Fra:1 Mem:26.55M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.59M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:27.13M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:27.10M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:27.27M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:27.30M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:27.32M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:27.89M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:28.04M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:27.43M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:27.44M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.69M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.74M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.90M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:28.46M (Peak 838.69M) | Time:499047:39:01.14 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:30.42M (Peak 838.69M) | Time:499047:39:01.16 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.42M (Peak 838.69M) | Time:499047:39:01.16 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_E_hammer1
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_krone 256
+Fra:1 Mem:26.44M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.44M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:26.49M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.51M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:26.71M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.26M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.31M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:27.39M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.78M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:27.84M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:27.96M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:27.75M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:28.63M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:28.65M (Peak 838.69M) | Time:499047:39:01.41 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:30.33M (Peak 838.69M) | Time:499047:39:01.42 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.32M (Peak 838.69M) | Time:499047:39:01.42 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_krone
+Fra:1 Mem:26.76M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.78M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:27.37M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:27.23M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:27.51M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:27.53M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:27.55M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:27.72M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:27.72M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:28.02M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.81M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:28.04M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:28.02M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:28.01M (Peak 838.69M) | Time:499047:39:03.16 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:30.65M (Peak 838.69M) | Time:499047:39:03.18 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.64M (Peak 838.69M) | Time:499047:39:03.18 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_krone
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_schieber 256
+Fra:1 Mem:26.65M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.65M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:26.71M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:26.71M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:26.80M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.24M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:27.15M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:27.56M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:27.72M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:27.94M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:27.91M (Peak 838.69M) | Time:499047:39:03.42 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:28.00M (Peak 838.69M) | Time:499047:39:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:28.06M (Peak 838.69M) | Time:499047:39:03.43 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:30.54M (Peak 838.69M) | Time:499047:39:03.45 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.54M (Peak 838.69M) | Time:499047:39:03.45 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_schieber
+Fra:1 Mem:26.97M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:26.97M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:27.02M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:27.06M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:27.25M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:27.81M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:27.81M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:28.42M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:28.44M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:28.43M (Peak 838.69M) | Time:499047:39:05.26 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:28.54M (Peak 838.69M) | Time:499047:39:05.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:28.47M (Peak 838.69M) | Time:499047:39:05.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:28.49M (Peak 838.69M) | Time:499047:39:05.27 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:30.87M (Peak 838.69M) | Time:499047:39:05.28 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:30.86M (Peak 838.69M) | Time:499047:39:05.28 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_schieber
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AO M_deckel 1024
+Fra:1 Mem:79.42M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:79.42M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | F_boden
+Fra:1 Mem:79.43M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:79.48M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:79.58M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:79.94M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:79.94M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:79.95M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:80.00M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:80.14M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:80.49M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:80.44M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:80.55M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:80.69M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:80.68M (Peak 838.69M) | Time:499047:39:05.56 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:83.32M (Peak 838.69M) | Time:499047:39:05.58 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:83.32M (Peak 838.69M) | Time:499047:39:05.58 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading ao_M_deckel
+Fra:1 Mem:83.49M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | T_tisch
+Fra:1 Mem:83.49M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | L_matte
+Fra:1 Mem:83.54M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | H_korpus
+Fra:1 Mem:83.58M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_deckel
+Fra:1 Mem:84.15M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_beschlag
+Fra:1 Mem:84.86M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_schieber
+Fra:1 Mem:85.11M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_krone
+Fra:1 Mem:85.35M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | S_bezug
+Fra:1 Mem:85.23M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | B_blau
+Fra:1 Mem:84.76M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | R_rubin
+Fra:1 Mem:84.79M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer1
+Fra:1 Mem:85.17M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_hammer0
+Fra:1 Mem:85.17M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | E_innen
+Fra:1 Mem:85.18M (Peak 838.69M) | Time:499047:39:22.50 | Mem:0.00M, Peak:0.00M | Scene | Synchronizing object | M_unruh
+Fra:1 Mem:87.39M (Peak 838.69M) | Time:499047:39:22.52 | Mem:0.00M, Peak:0.00M | Scene | Initializing
+Fra:1 Mem:87.38M (Peak 838.69M) | Time:499047:39:22.52 | Mem:0.00M, Peak:0.00M | Scene | Updating Images | Loading k_M_deckel
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+16:39:23 | INFO: Starting glTF 2.0 export
+16:39:23 | INFO: Extracting primitive: T_platte
+16:39:23 | INFO: Primitives created: 1
+16:39:23 | INFO: Extracting primitive: Cube.009
+16:39:23 | INFO: Primitives created: 1
+16:39:23 | INFO: Extracting primitive: Cube.010
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: H_sfuss
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Torus
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: S_skissen
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: B_schr0-1
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: R_stein0
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Torus.005
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Torus.006
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Cube.043
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Cube.044
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: M_krone
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: Cube.045
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Extracting primitive: M_deckel
+16:39:24 | INFO: Primitives created: 1
+16:39:24 | INFO: Finished glTF 2.0 export in 1.124718189239502 s
+
+FERTIG 15
+
+Blender quit
+EXIT 0

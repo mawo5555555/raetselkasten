@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#050506">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Uhrmacher">
+<title>Das Vermächtnis des Uhrmachers – Kapitel 2</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{height:100%;background:#050506;color:#e9dcc0;font-family:Georgia,serif;overflow:hidden;touch-action:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+#titel{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;background:radial-gradient(ellipse at center,#1a120add,#000);transition:opacity 1.6s}
+#titel.weg{opacity:0;pointer-events:none}
+h1{font-weight:400;font-size:clamp(28px,7vw,58px);color:#e8c77a;letter-spacing:.05em;text-shadow:0 0 34px #e8a84a66}
+h1 span{display:block;font-size:.55em;color:#c9b38a}
+p{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:#a8977a}
+small{color:#7d705c;font-size:12px}
+#lade{font-size:12px;color:#8a7a5f;height:1em}
+button{font:inherit;color:inherit;padding:14px 44px;border-radius:30px;border:1px solid #e8c77a66;background:rgba(40,30,15,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:18px;letter-spacing:.1em;cursor:pointer;transition:transform .2s,opacity .4s}
+button:active{transform:scale(.95)}
+button:disabled{opacity:.3}
+#meldung{position:fixed;z-index:5;top:calc(env(safe-area-inset-top) + 24px);left:50%;transform:translate(-50%,-16px);max-width:88vw;padding:12px 22px;border-radius:20px;background:rgba(20,23,29,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #ffffff17;opacity:0;transition:opacity .6s,transform .6s cubic-bezier(.2,1.3,.3,1);font-style:italic;text-align:center;pointer-events:none}
+#meldung.an{opacity:1;transform:translate(-50%,0)}
+#ver{cursor:pointer;padding:4px;position:fixed;z-index:13;top:calc(env(safe-area-inset-top) + 6px);right:10px;font:10px ui-monospace,monospace;color:#ffffff50}
+#fps{position:fixed;z-index:6;top:calc(env(safe-area-inset-top) + 6px);left:10px;font:10px ui-monospace,monospace;color:#ffffff50}
+#inv{position:fixed;z-index:6;left:50%;bottom:calc(env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);display:flex;gap:10px;padding:10px 14px;border-radius:26px;background:rgba(20,23,29,.62);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);border:1px solid #ffffff1c;box-shadow:0 10px 40px #0008;transition:opacity .5s,transform .6s cubic-bezier(.2,1.3,.3,1)}
+#inv.leer{opacity:0;transform:translate(-50%,30px);pointer-events:none}
+.slot{width:56px;height:56px;padding:10px;border-radius:18px;color:#e8c77a;background:#ffffff0d;border:1px solid #ffffff14}
+.slot svg{width:100%;height:100%}
+.slot.an{background:#e8c77a33;border-color:#e8c77acc;box-shadow:0 0 18px #e8a84a66;animation:glimm 1.6s ease-in-out infinite}
+@keyframes glimm{50%{box-shadow:0 0 30px #e8a84aaa}}
+#zeit{position:fixed;z-index:6;right:calc(env(safe-area-inset-right) + 16px);top:22%;height:46%;width:44px;border-radius:22px;background:linear-gradient(#e8c77a33,#ffffff08);border:1px solid #ffffff1c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);opacity:0;transform:translateX(70px);transition:opacity .8s,transform .9s cubic-bezier(.2,1.3,.3,1);touch-action:none}
+#zeit.an{opacity:1;transform:none}
+#zeit i{position:absolute;left:0;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c8,#c8963c 45%,#5a3c14);box-shadow:0 0 22px #e8a84a88;pointer-events:none}
+#zeit i::after{content:"";position:absolute;inset:9px;border-radius:50%;border:2px dashed #3a250a88;animation:dreh 8s linear infinite}
+#zeit b{position:absolute;right:52px;font:italic 11px Georgia;color:#c9b38a;white-space:nowrap;pointer-events:none}
+@keyframes dreh{to{transform:rotate(360deg)}}
+#hilfe{position:fixed;z-index:6;left:calc(env(safe-area-inset-left) + 14px);bottom:calc(env(safe-area-inset-bottom) + 22px);width:48px;height:48px;padding:12px;border-radius:50%;color:#c9b38a;background:rgba(20,23,29,.62);border:1px solid #ffffff1c}
+#hilfe svg,#musik svg{width:100%;height:100%}
+#musik{position:fixed;z-index:6;left:calc(env(safe-area-inset-left) + 72px);bottom:calc(env(safe-area-inset-bottom) + 22px);width:48px;height:48px;padding:12px;border-radius:50%;color:#c9b38a;background:rgba(20,23,29,.62);border:1px solid #ffffff1c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+#musik .strich{opacity:0;transition:opacity .3s}#musik.aus .strich{opacity:1}#musik.aus{color:#7d705c}
+#hilfe.puls{animation:glimm 1.6s ease-in-out infinite;color:#e8c77a}
+#ende{position:fixed;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;background:radial-gradient(ellipse,#2a1d0ccc,#000e);opacity:0;pointer-events:none;transition:opacity 3s}
+#ende.an{opacity:1;pointer-events:auto}
+#ende em{max-width:min(520px,86vw);color:#d8c49a;line-height:1.6}
+#neu,#weiter{font-size:14px;padding:10px 28px}#weiter{border-color:#e8c77acc;color:#f3dca0}
+#kapwahl{display:none}#kapwahl.an{display:block}#kapwahl a{display:inline-block;color:#e8c77a;font-size:15px;letter-spacing:.06em;text-decoration:none;padding:10px 26px;border-radius:24px;border:1px solid #e8c77a44;background:rgba(40,30,15,.4);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#bilanz{letter-spacing:.2em;text-transform:uppercase;font-size:11px;color:#a8977a}
+#ende h1{transform:translateY(14px);opacity:0;transition:transform 2.4s cubic-bezier(.2,.9,.3,1) .6s,opacity 2.4s .6s}#ende.an h1{transform:none;opacity:1}
+#ende em,#ende small,#neu,#weiter{opacity:0;transition:opacity 2s 1.8s}#ende.an em,#ende.an small,#ende.an #neu,#ende.an #weiter{opacity:1}
+#logbuch{position:fixed;z-index:12;top:calc(env(safe-area-inset-top) + 26px);right:10px;width:min(420px,90vw);max-height:60vh;overflow:auto;white-space:pre-wrap;font:10px/1.5 ui-monospace,monospace;color:#d8c49a;padding:12px;border-radius:14px;background:rgba(20,23,29,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #ffffff1c;display:none;user-select:text;-webkit-user-select:text;touch-action:pan-y}#logbuch.an{display:block}
+#blatt{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#000a;opacity:0;pointer-events:none;transition:opacity .6s}#blatt.an{opacity:1;pointer-events:auto}
+#blatt .blatt{position:relative;width:min(440px,84vw);min-height:300px;padding:34px 30px;border-radius:4px;background:radial-gradient(ellipse at 40% 30%,#e9d9b4,#b99b66);box-shadow:0 20px 60px #000c;transform:rotate(-1.5deg) translateY(20px);transition:transform .8s cubic-bezier(.2,1.3,.3,1);color:#2a1a0a;font:italic 19px/1.55 Georgia,serif;right:0}#blatt.an .blatt{transform:rotate(-1.5deg)}
+#blatt .alt,#blatt .frisch{white-space:pre-wrap}#blatt .frisch{position:absolute;inset:34px 30px;color:#1d1206}#blatt .alt{color:#6a5232;opacity:.55}
+#blatt small{color:#c9b38a}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+#blatt .blatt{min-height:320px}#blatt .alt,#blatt .frisch{font-size:18px}
+#blatt svg{width:100%;height:auto;display:block}
+#wahl{position:fixed;inset:0;z-index:11;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;background:radial-gradient(ellipse,#1a120acc,#000d);opacity:0;pointer-events:none;transition:opacity 1.6s}
+#wahl.an{opacity:1;pointer-events:auto}#wahl em{max-width:min(520px,86vw);color:#d8c49a;line-height:1.6}#wahl button{font-size:15px;padding:12px 30px;max-width:86vw}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="titel">
+  <h1>Das Vermächtnis<span>des Uhrmachers</span></h1>
+  <p>Kapitel 2 · Der Spieluhren-Salon</p>
+  <div id="lade">lade Orchestrion …</div>
+  <button id="start" disabled>Beginnen</button>
+  <div id="kapwahl" class="an"><a href="k1.html">← Kapitel 1</a></div>
+  <small>Ziehen = drehen · Zwei Finger / Mausrad = zoomen · Tippen = benutzen<br>Kopfhörer empfohlen · jeder Ton ist auch zu sehen</small>
+</div>
+<div id="meldung"></div>
+<div id="inv" class="leer"></div>
+<div id="zeit" aria-label="Zeitrad"><b style="top:-4px">1889</b><b style="bottom:-4px">heute</b><i></i></div>
+<button id="hilfe" aria-label="Hinweis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>
+<button id="musik" aria-label="Musik an/aus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="strich" d="M3 3l18 18"/></svg></button>
+<div id="ende"><h1>Ende von Kapitel 2</h1><em></em><small id="bilanz"></small><button id="weiter">Zu Kapitel 3</button><button id="neu">Kapitel 2 neu beginnen</button></div>
+<div id="wahl"></div>
+<div id="blatt"><div class="blatt"><div class="alt"></div><div class="frisch"></div></div><small>Tippen zum Schließen · Zeitrad wirkt auch hier</small></div>
+<div id="ver"></div>
+<div id="logbuch"></div>
+<div id="fps"></div>
+<script type="module" src="k2.js"></script>
+</body>
+</html>
