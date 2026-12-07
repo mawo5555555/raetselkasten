@@ -64,6 +64,8 @@ button:disabled{opacity:.3}
 #blatt svg{width:100%;height:auto;display:block}
 #wahl{position:fixed;inset:0;z-index:11;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;background:radial-gradient(ellipse,#1a120acc,#000d);opacity:0;pointer-events:none;transition:opacity 1.6s}
 #wahl.an{opacity:1;pointer-events:auto}#wahl em{max-width:min(520px,86vw);color:#d8c49a;line-height:1.6}#wahl button{font-size:15px;padding:12px 30px;max-width:86vw}
+#menue{position:fixed;z-index:7;left:calc(env(safe-area-inset-left) + 14px);top:calc(env(safe-area-inset-top) + 14px);width:48px;height:48px;padding:12px;border-radius:50%;color:#c9b38a;background:rgba(20,23,29,.62);border:1px solid #ffffff1c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;transition:transform .25s cubic-bezier(.2,1.4,.3,1)}#menue:active{transform:scale(.9)}#menue svg{width:100%;height:100%}
+#hilfe::after{content:'Tipp';position:absolute;left:50%;top:calc(100% + 3px);transform:translateX(-50%);font:italic 11px Georgia,serif;color:#c9b38a;pointer-events:none}#hilfe{overflow:visible}
 </style>
 <script>['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));document.addEventListener('dblclick',e=>e.preventDefault(),{passive:false});</script>
 </head>
@@ -78,6 +80,8 @@ button:disabled{opacity:.3}
   <small>Ziehen = drehen · Zwei Finger / Mausrad = zoomen · Tippen = benutzen<br>Kopfhörer empfohlen · jeder Ton ist auch zu sehen</small>
 </div>
 <div id="meldung"></div>
+<a id="menue" href="index.html#kapitel" aria-label="Hauptmenü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
+
 <div id="inv" class="leer"></div>
 <div id="zeit" aria-label="Zeitrad"><b style="top:-4px">1889</b><b style="bottom:-4px">heute</b><i></i></div>
 <button id="hilfe" aria-label="Hinweis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>

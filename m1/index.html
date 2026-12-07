@@ -56,6 +56,8 @@ button:disabled{opacity:.3}
 #ende em,#ende small,#neu,#weiter{opacity:0;transition:opacity 2s 1.8s}#ende.an em,#ende.an small,#ende.an #neu,#ende.an #weiter{opacity:1}
 #logbuch{position:fixed;z-index:12;top:calc(env(safe-area-inset-top) + 26px);right:10px;width:min(420px,90vw);max-height:60vh;overflow:auto;white-space:pre-wrap;font:10px/1.5 ui-monospace,monospace;color:#d8c49a;padding:12px;border-radius:14px;background:rgba(20,23,29,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #ffffff1c;display:none;user-select:text;-webkit-user-select:text;touch-action:pan-y}#logbuch.an{display:block}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+#menue{position:fixed;z-index:7;left:calc(env(safe-area-inset-left) + 14px);top:calc(env(safe-area-inset-top) + 14px);width:48px;height:48px;padding:12px;border-radius:50%;color:#c9b38a;background:rgba(20,23,29,.62);border:1px solid #ffffff1c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;transition:transform .25s cubic-bezier(.2,1.4,.3,1)}#menue:active{transform:scale(.9)}#menue svg{width:100%;height:100%}
+#hilfe::after{content:'Tipp';position:absolute;left:50%;top:calc(100% + 3px);transform:translateX(-50%);font:italic 11px Georgia,serif;color:#c9b38a;pointer-events:none}#hilfe{overflow:visible}
 </style>
 <script>['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));document.addEventListener('dblclick',e=>e.preventDefault(),{passive:false});</script>
 </head>
@@ -70,6 +72,8 @@ button:disabled{opacity:.3}
   <small>Ziehen = drehen · Zwei Finger / Mausrad = zoomen · Tippen = benutzen<br>Kopfhörer empfohlen</small>
 </div>
 <div id="meldung"></div>
+<a id="menue" href="index.html#kapitel" onclick="location.hash='kapitel';location.reload();return false" aria-label="Hauptmenü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
+
 <div id="inv" class="leer"></div>
 <div id="zeit" aria-label="Zeitrad"><b style="top:-4px">1889</b><b style="bottom:-4px">heute</b><i></i></div>
 <button id="hilfe" aria-label="Hinweis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>

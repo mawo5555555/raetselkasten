@@ -38,7 +38,12 @@ export function tween(dauer, fn, e = ease, nach) { return new Promise(r => tween
 export const warte = s => new Promise(r => setTimeout(r, s * 1000 * (window.__probe?.schnell ? .15 : 1)));
 export function zucke(o, amp = .006, achse = 'x') { const p0 = o.position.clone(); return tween(.35, t => o.position[achse] = p0[achse] + Math.sin(t * 30) * amp * (1 - t), x => x).then(() => o.position.copy(p0)); }
 
-let meldT; export function melde(t) { const m = $('#meldung'); m.textContent = t; m.classList.add('an'); clearTimeout(meldT); meldT = setTimeout(() => m.classList.remove('an'), 4600); }
+// v1.5: Tipp-Kasten bleibt stehen, bis das Ziel gelöst ist, der nächste Tipp kommt oder er angetippt wird
+const TIPPBOX = (() => { const st = document.createElement('style'); st.textContent = '#tippbox{position:fixed;z-index:8;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translate(-50%,20px);max-width:min(560px,86vw);padding:12px 40px 12px 18px;border-radius:20px;background:rgba(20,23,29,.78);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid #e8c77a44;box-shadow:0 10px 40px #0009;color:#e9dcc0;font:15px/1.45 Georgia,serif;opacity:0;pointer-events:none;transition:opacity .45s,transform .55s cubic-bezier(.2,1.3,.3,1)}#tippbox.an{opacity:1;transform:translate(-50%,0);pointer-events:auto}#tippbox b{display:block;font:italic 12px Georgia,serif;color:#e8c77a;margin-bottom:3px;letter-spacing:.05em}#tippbox i{position:absolute;right:12px;top:9px;font-style:normal;color:#c9b38a99;font-size:18px}@media (prefers-reduced-motion:reduce){#tippbox{transition:opacity .2s}}'; document.head.appendChild(st);
+  const el = document.createElement('div'); el.id = 'tippbox'; el.setAttribute('role', 'status'); document.body.appendChild(el);
+  el.addEventListener('pointerdown', e => e.stopPropagation()); el.addEventListener('click', e => { e.stopPropagation(); el.classList.remove('an'); });
+  return { zeigen(kopf, text) { el.innerHTML = '<b></b><span></span><i>×</i>'; el.querySelector('b').textContent = kopf; el.querySelector('span').textContent = text; el.classList.remove('an'); void el.offsetWidth; el.classList.add('an'); }, aus() { el.classList.remove('an'); }, get an() { return el.classList.contains('an'); } }; })();
+let meldT; export function melde(t, dauer = Math.max(4600, t.length * 75)) { const m = $('#meldung'); m.textContent = t; m.classList.add('an'); clearTimeout(meldT); meldT = setTimeout(() => m.classList.remove('an'), dauer); }
 
 /* cfg: { nr, version, aenderungen[], speicher, S0, glb, ladeText, kulisse:{hdr,blur,hell}, kamera:{yaw,pitch,dist,ziel,min,max}, licht:{ziel, innen:[[x,y,z,int,dist]]},
           musik, toene{}, startMeldung, hinweise{}, offeneZiele(S), faden(n), aufbauen(ctx), handle(n,o,p,ctx), schritt(dt,zt,v,ctx), endeText, weiter, icons{} } */
@@ -255,17 +260,31 @@ export function kapitel(cfg) {
   const ziel = new THREE.Vector3(...KA.ziel), zielZ = ziel.clone();
   const gyro = { x: 0, y: 0, bx: null, by: null };
   const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0;
+
+// v1.5: Zoom zielt auf die Finger/den Mauszeiger, zwei Finger verschieben den Ausschnitt
+const HEIM = zielZ.clone(); let mitte0 = null;
+function verschiebe(px, py) {
+  const w = 2 * blick.zDist * HOCHF * Math.tan(camera.fov * Math.PI / 360) / innerHeight / camera.zoom, m = camera.matrixWorld.elements;
+  zielZ.x += (m[0] * px - m[4] * py) * w; zielZ.y += (m[1] * px - m[5] * py) * w; zielZ.z += (m[2] * px - m[6] * py) * w;
+  zielZ.x = THREE.MathUtils.clamp(zielZ.x, -2.2, 2.2); zielZ.y = THREE.MathUtils.clamp(zielZ.y, -.6, 3.8); zielZ.z = THREE.MathUtils.clamp(zielZ.z, -1.6, 1.6);
+}
+function zoomAuf(mx, my, faktor) {
+  const d0 = blick.zDist, d1 = THREE.MathUtils.clamp(d0 * faktor, KA.min, KA.max);
+  if (d1 < d0) verschiebe((mx - innerWidth / 2) * (1 - d1 / d0), (my - innerHeight / 2) * (1 - d1 / d0));
+  else if (d1 > d0) zielZ.lerp(HEIM, Math.min(1, (d1 - d0) / (KA.max * .8 - d0 > .1 ? KA.max * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
+  blick.zDist = d1;
+}
   canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY }; ziehen = false;
-    if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); } });
+    if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); mitte0 = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; } });
   canvas.addEventListener('pointermove', e => {
     if (!zeiger.has(e.pointerId)) return; const alt = zeiger.get(e.pointerId); const dx = e.clientX - alt.x, dy = e.clientY - alt.y; zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); blick.zDist = THREE.MathUtils.clamp(blick.zDist * pinch0 / d, KA.min, KA.max); pinch0 = d; ziehen = true; return; }
+    if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
     if (Math.hypot(e.clientX - startXY.x, e.clientY - startXY.y) > 8) ziehen = true;
     if (ziehen) { blick.vy = -dx * .006; blick.vp = dy * .004; blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); }
   });
   canvas.addEventListener('pointerup', e => { zeiger.delete(e.pointerId); if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); });
   canvas.addEventListener('pointercancel', e => zeiger.delete(e.pointerId));
-  canvas.addEventListener('wheel', e => { blick.zDist = THREE.MathUtils.clamp(blick.zDist * (1 + e.deltaY * .001), KA.min, KA.max); }, { passive: true });
+  canvas.addEventListener('wheel', e => { zoomAuf(e.clientX, e.clientY, 1 + e.deltaY * .001); }, { passive: true });
   function gyroAn() { return; // v1.4: Neigen abgeschaltet (Nutzerwunsch)
 
     const an = () => addEventListener('deviceorientation', e => { if (e.beta == null) return; if (gyro.bx == null) { gyro.bx = e.gamma; gyro.by = e.beta; } gyro.x = THREE.MathUtils.clamp((e.gamma - gyro.bx) / 30, -1, 1); gyro.y = THREE.MathUtils.clamp((e.beta - gyro.by) / 30, -1, 1); });
@@ -326,10 +345,11 @@ export function kapitel(cfg) {
 
   // ---------- Hinweise: 3 Stufen je offenem Ziel, Faden = zuletzt berührter Bereich ----------
   let hinweisZiel = null, hinweisStufe = 0;
+  setInterval(() => { if (TIPPBOX.an && hinweisZiel && !Object.values(cfg.offeneZiele(S)).includes(hinweisZiel)) TIPPBOX.aus(); }, 500);
   function hinweis() {
     const z = cfg.offeneZiele(S); const ziel_ = z[faden] || Object.values(z).find(x => x); if (!ziel_) return;
     if (hinweisZiel !== ziel_) { hinweisZiel = ziel_; hinweisStufe = 0; }
-    const h = cfg.hinweise[ziel_]; melde('Hinweis ' + (Math.min(hinweisStufe, 2) + 1) + '/3 · ' + h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('K' + cfg.nr + ' Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
+    const h = cfg.hinweise[ziel_]; TIPPBOX.zeigen('Tipp ' + (Math.min(hinweisStufe, 2) + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('K' + cfg.nr + ' Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
   }
 
   // ---------- Ende ----------

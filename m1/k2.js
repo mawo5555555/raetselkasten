@@ -1,8 +1,8 @@
 // Kapitel 2 „Der Spieluhren-Salon“ – Orchestrion: Ton-/Walzenrätsel. Jede Ton-Information ist auch sichtbar (Zinke schwingt + leuchtet, Stifte, Notenbild am Kammstock).
 import { kapitel, THREE, mergeGeometries, canvasTex, RM } from './kern.js';
 
-const VERSION = 'K2 v1.8';
-const AENDERUNGEN = ['K2 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K2 v1.7 (07.12.2026): KI-Texturen (Gemini: Nussbaum, Mahagoni-Tisch, Messing, Samt, Parkett, Teppich), Salon-Kulisse als Bild.', 'K2 v1.6 (07.12.2026): dunkler Grund unter dem Kamm, Leistung Walze/Deckel.', 'K2 v1.5 (07.12.2026): Kamm aus blankem Federstahl, weniger Schattenwerfer, iPhone schärfer.', 'K2 v1.4 (07.12.2026): Kleinteile ohne Echtzeitschatten (weniger Draw Calls), Auflösung bis 40 % auf dem iPhone.', 'K2 v1.3 (06.12.2026): Flacker-Prüfung, Auflösungsregelung ohne Pendeln.', 'K2 v1.2 (06.12.2026): Leistung: Tisch ohne Echtzeitschatten, kleine Teile werfen keinen Schatten; Hochformat mit engerem Bildwinkel.', 'K2 v1.1 (06.12.2026): Schnitzerei (Akanthus-Füllungen, Pilaster-Ranken, Eckschuhe), Deckel-Intarsie mit Lyra, feiner Stahlkamm (32 Zähne), Bohrraster auf der Walze, Salontisch mit kannelierten Beinen + Parkett, Kamera näher.', 'K2 v1.0 (06.12.2026): Kapitel 2 „Spieluhren-Salon“ spielbar: Orchestrion (Blender, AO-Bake), Walze mit setzbaren Stiften, Stahlkamm mit 8 schwingenden Zinken, Stimmgabel mit sichtbarer Schwebung, Tastenschloss, Tempo-Regler, Sperrklinke, Deckel, Notenblatt, Vogel im Geheimfach; Kulisse Ballsaal (Poly Haven, CC0), Musik Satie Gnossienne 3 (PD).'];
+const VERSION = 'K2 v1.9';
+const AENDERUNGEN = ['K2 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Spuren für verstimmte Zinke und Tastenschloss.', 'K2 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K2 v1.7 (07.12.2026): KI-Texturen (Gemini: Nussbaum, Mahagoni-Tisch, Messing, Samt, Parkett, Teppich), Salon-Kulisse als Bild.', 'K2 v1.6 (07.12.2026): dunkler Grund unter dem Kamm, Leistung Walze/Deckel.', 'K2 v1.5 (07.12.2026): Kamm aus blankem Federstahl, weniger Schattenwerfer, iPhone schärfer.', 'K2 v1.4 (07.12.2026): Kleinteile ohne Echtzeitschatten (weniger Draw Calls), Auflösung bis 40 % auf dem iPhone.', 'K2 v1.3 (06.12.2026): Flacker-Prüfung, Auflösungsregelung ohne Pendeln.', 'K2 v1.2 (06.12.2026): Leistung: Tisch ohne Echtzeitschatten, kleine Teile werfen keinen Schatten; Hochformat mit engerem Bildwinkel.', 'K2 v1.1 (06.12.2026): Schnitzerei (Akanthus-Füllungen, Pilaster-Ranken, Eckschuhe), Deckel-Intarsie mit Lyra, feiner Stahlkamm (32 Zähne), Bohrraster auf der Walze, Salontisch mit kannelierten Beinen + Parkett, Kamera näher.', 'K2 v1.0 (06.12.2026): Kapitel 2 „Spieluhren-Salon“ spielbar: Orchestrion (Blender, AO-Bake), Walze mit setzbaren Stiften, Stahlkamm mit 8 schwingenden Zinken, Stimmgabel mit sichtbarer Schwebung, Tastenschloss, Tempo-Regler, Sperrklinke, Deckel, Notenblatt, Vogel im Geheimfach; Kulisse Ballsaal (Poly Haven, CC0), Musik Satie Gnossienne 3 (PD).'];
 
 // Tonleiter des Kamms (C-Dur, 8 Zinken) – Kammtöne = echte Glockenaufnahme, per Abspielrate gestimmt
 const HALB = [0, 2, 4, 5, 7, 9, 11, 12], BASIS = .62;
@@ -26,7 +26,7 @@ const HINWEISE = {
   probelauf: ['Die Walze in 1889 trägt noch eine alte, kurze Spur.', 'Aufziehen, Zeitrad auf 1889, dann den Starthebel links antippen. Achte auf die Zinken, die aufleuchten.', 'Der Vogelruf zupft vier Zinken: 6, 3, 8, 4 (von links gezählt). Starthebel in 1889.'],
   tasten: ['Die Schublade hat ein Tastenschloss.', 'Jede Taste zupft eine Zinke. Spiel den Vogelruf nach – Ton oder Leuchten der Zinke genügt.', 'Vogelruf = Zinken 6, 3, 8, 4 → Tasten 4, 1, 2, 3 (von links).'],
   noten: ['In der Schublade liegt ein Notenblatt.', 'Antippen und mit dem Zeitrad lesen: Die Tinte ist 1889 frisch.', 'Notenblatt antippen, Zeitrad nach oben.'],
-  stimmen: ['Eine Zinke klingt schief.', 'Tippe die Stimmgabel an: Die sechste Zinke schwingt mit und pulsiert (Schwebung). Je langsamer das Pulsieren, desto reiner. Das Bleigewicht lässt sich nur 1889 verschieben.', 'Zeitrad auf 1889, das kleine Bleigewicht unter Zinke 6 antippen, bis Gabel und Zinke ruhig gleich schwingen (Position 5 von 7).'],
+  stimmen: ['Eine Zinke klingt schief.', 'Tippe die Stimmgabel an: Die sechste Zinke schwingt mit und pulsiert (Schwebung). Je langsamer das Pulsieren, desto reiner. Das Bleigewicht lässt sich nur 1889 verschieben.', 'Zeitrad auf 1889 und das kleine Bleigewicht unter Zinke 6 verschieben, dann heute an der Gabel prüfen, bis nichts mehr pulsiert (Position 5 von 7).'],
   stifte: ['Ilses Melodie muss auf die Walze.', 'Die Notenköpfe am Kammstock zeigen, welche Zinke welcher Note gehört. Stifte setzen geht nur 1889; die unterste Reihe (Ziffer 1) spielt zuerst.', 'In 1889 je Spalte 1–8 einen Stift über diese Zinken setzen: 3, 5, 8, 6, 4, 2, 5, 1.'],
   abspielen: ['Alles ist bereit.', 'Ilses Fach gibt es nur heute. Spiel ihre Melodie in der Gegenwart.', 'Zeitrad nach unten (heute), Starthebel antippen.'],
   vogel: ['Etwas ist aufgesprungen.', 'Rechts unten am Orchestrion.', 'Tippe den Vogel an.'],
@@ -307,11 +307,17 @@ async function handle(n, o, p, c) {
     if (S.blei === BLEI_OK) c.geloest('stimmen'); return;
   }
   if (n === 'gabel') {   // Stimmgabel + Zinke 6 zugleich → Schwebung hör- und sichtbar
-    gabelA = 1; gabelT = performance.now(); c.ton('glocke', .4, rate(5)); zupf(c, 5, .4); return;
+    gabelA = 1; gabelT = performance.now(); c.ton('glocke', .4, rate(5)); zupf(c, 5, .4);
+    if (S.blei !== BLEI_OK && c.vz < .5) c.melde('Die Gabel gibt den reinen Ton. Die sechste Zinke antwortet – und eiert dabei.');
+    else if (S.blei === BLEI_OK) c.melde('Gabel und sechste Zinke schwingen ruhig im selben Ton.');
+    return;
   }
-  if (/^zinke/.test(n)) { zupf(c, +n.slice(5)); return; }
+  if (/^zinke/.test(n)) { const k = +n.slice(5); zupf(c, k);
+    if (k === 5 && S.blei !== BLEI_OK && c.vz < .5) c.melde('Die sechste Zinke klingt schief. Darunter klebt ein kleines Bleigewicht – und daneben liegt eine Stimmgabel.');
+    return; }
   if (n === 'vogel' && S.fach) { c.ton('glocke_lang', .8); c.ende(ENDE); return; }
   if (n === 'fachdecke' || n === 'H_fach') { c.ton('klopf', .3, 1.5); c.melde(S.zeit > .5 ? 'Glattes Furnier.' : 'Ein schmales Fach, ohne Griff. Es klingt hohl.'); return; }
+  if (/_lade$/.test(n) && !S.lade) { c.ton('schloss', .35, 1.8); c.zucke(lade, .003); c.melde('Verschlossen, ohne Schlüsselloch. Neben den vier Tasten ist ein kleiner Vogel eingeritzt: Das Schloss will seinen Ruf hören.'); return; }
   c.ton('klopf', .25, 1.4);
 }
 async function fachAuf(c) {

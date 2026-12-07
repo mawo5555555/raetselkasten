@@ -60,6 +60,9 @@ button:disabled{opacity:.3}
 #brief .alt,#brief .frisch{white-space:pre-wrap}#brief .frisch{position:absolute;inset:34px 30px;color:#1d1206}#brief .alt{color:#6a5232;opacity:.55}
 #brief small{color:#c9b38a}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+#menue{position:fixed;z-index:7;left:calc(env(safe-area-inset-left) + 14px);top:calc(env(safe-area-inset-top) + 14px);width:48px;height:48px;padding:12px;border-radius:50%;color:#c9b38a;background:rgba(20,23,29,.62);border:1px solid #ffffff1c;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;transition:transform .25s cubic-bezier(.2,1.4,.3,1)}#menue:active{transform:scale(.9)}#menue svg{width:100%;height:100%}
+#hilfe::after{content:'Tipp';position:absolute;left:50%;top:calc(100% + 3px);transform:translateX(-50%);font:italic 11px Georgia,serif;color:#c9b38a;pointer-events:none}#hilfe{overflow:visible}
+#knaufring{position:fixed;left:0;top:0;z-index:4;width:160px;height:160px;pointer-events:none;opacity:0;scale:.85;transition:opacity .35s,scale .45s cubic-bezier(.2,1.4,.3,1)}#knaufring.an{opacity:1;scale:1}#knaufring svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 6px #000c)}#knaufring text{font:italic 15px Georgia,serif;fill:#c9b38a99;text-anchor:middle;transition:fill .2s}#knaufring text.akt{fill:#ffe6a8;font-weight:bold}#knaufring .kr{fill:none;stroke:#e8c77a44;stroke-width:1.5;stroke-dasharray:2 6}#knaufring .zg{fill:#ffd88a;transition:transform .12s ease-out}#knaufring .rasten{position:absolute;left:50%;top:100%;transform:translateX(-50%);display:flex;gap:8px;padding:5px 10px;border-radius:12px;background:rgba(20,23,29,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid #ffffff17}#knaufring .rasten i{width:9px;height:9px;border-radius:50%;border:1px solid #e8c77a88;transition:background .3s,box-shadow .3s}#knaufring .rasten i.voll{background:#ffd88a;box-shadow:0 0 8px #ffbf5a}#knaufring.raste .kr{animation:rasteBlitz .6s ease-out}#knaufring.zurueck svg{animation:wackel .4s}@keyframes rasteBlitz{0%{stroke:#ffe6a8;stroke-width:5}100%{stroke:#e8c77a44;stroke-width:1.5}}@keyframes wackel{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 </style>
 <script>['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));document.addEventListener('dblclick',e=>e.preventDefault(),{passive:false});</script>
 </head>
@@ -71,9 +74,11 @@ button:disabled{opacity:.3}
   <div id="lade">lade Turmuhr …</div>
   <button id="start" disabled>Beginnen</button>
   <div id="kapwahl" class="an"><a href="index.html">← Prolog</a></div>
-  <small>Ziehen = drehen · Zwei Finger / Mausrad = zoomen · Tippen = benutzen<br>Kopfhörer empfohlen</small>
+  <small>Ziehen = umsehen · Zwei Finger / Mausrad = zoomen · Tippen = benutzen<br>Knäufe im Kreis wischen · Glühbirne unten links = Tipp · Haus oben links = Menü<br>Kopfhörer empfohlen</small>
 </div>
 <div id="meldung"></div>
+<a id="menue" href="index.html#kapitel" aria-label="Hauptmenü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
+
 <div id="inv" class="leer"></div>
 <div id="zeit" aria-label="Zeitrad"><b style="top:-4px">1889</b><b style="bottom:-4px">heute</b><i></i></div>
 <button id="hilfe" aria-label="Hinweis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>
