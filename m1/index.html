@@ -9,12 +9,12 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="Uhrmacher">
-<title>Das Vermächtnis des Uhrmachers – Prolog</title>
+<meta name="apple-mobile-web-app-title" content="Ilses Uhr">
+<title>Ilses Uhr – Prolog</title>
 <style>
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 html,body{height:100%;background:#050506;color:#e9dcc0;font-family:Georgia,serif;overflow:hidden;touch-action:none}
-canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
 #titel{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;background:radial-gradient(ellipse at center,#1a120add,#000);transition:opacity 1.6s}
 #titel.weg{opacity:0;pointer-events:none}
 h1{font-weight:400;font-size:clamp(28px,7vw,58px);color:#e8c77a;letter-spacing:.05em;text-shadow:0 0 34px #e8a84a66}
@@ -57,11 +57,12 @@ button:disabled{opacity:.3}
 #logbuch{position:fixed;z-index:12;top:calc(env(safe-area-inset-top) + 26px);right:10px;width:min(420px,90vw);max-height:60vh;overflow:auto;white-space:pre-wrap;font:10px/1.5 ui-monospace,monospace;color:#d8c49a;padding:12px;border-radius:14px;background:rgba(20,23,29,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #ffffff1c;display:none;user-select:text;-webkit-user-select:text;touch-action:pan-y}#logbuch.an{display:block}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
 </style>
+<script>['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));document.addEventListener('dblclick',e=>e.preventDefault(),{passive:false});</script>
 </head>
 <body>
 <canvas id="c"></canvas>
 <div id="titel">
-  <h1>Das Vermächtnis<span>des Uhrmachers</span></h1>
+  <h1>Ilses Uhr<span>Das Vermächtnis des Uhrmachers</span></h1>
   <p>Prolog</p>
   <div id="lade">lade Kassette …</div>
   <button id="start" disabled>Beginnen</button>

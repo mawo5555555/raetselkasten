@@ -266,7 +266,8 @@ export function kapitel(cfg) {
   canvas.addEventListener('pointerup', e => { zeiger.delete(e.pointerId); if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); });
   canvas.addEventListener('pointercancel', e => zeiger.delete(e.pointerId));
   canvas.addEventListener('wheel', e => { blick.zDist = THREE.MathUtils.clamp(blick.zDist * (1 + e.deltaY * .001), KA.min, KA.max); }, { passive: true });
-  function gyroAn() {
+  function gyroAn() { return; // v1.4: Neigen abgeschaltet (Nutzerwunsch)
+
     const an = () => addEventListener('deviceorientation', e => { if (e.beta == null) return; if (gyro.bx == null) { gyro.bx = e.gamma; gyro.by = e.beta; } gyro.x = THREE.MathUtils.clamp((e.gamma - gyro.bx) / 30, -1, 1); gyro.y = THREE.MathUtils.clamp((e.beta - gyro.by) / 30, -1, 1); });
     if (typeof DeviceOrientationEvent !== 'undefined' && DeviceOrientationEvent.requestPermission) DeviceOrientationEvent.requestPermission().then(r => r === 'granted' && an()).catch(() => { }); else an();
   }
