@@ -19,7 +19,7 @@ const CACHE = 'uhrmacher-' + V;
 const A = '../assets/';
 const SAETZE = ['black_walnut_veneer_01', 'dark_wood', 'brown_leather', 'crepe_satin', 'metal_plate', 'walnut_veneer'];
 const DATEIEN = [
-  './', 'index.html', 'probe.js', 'k1.html', 'k1.js', 'manifest.json',
+  './', 'index.html', 'probe.js', 'k1.html', 'k1.js', 'einfuehrung.js', 'manifest.json',
   'lib/three.module.min.js', 'lib/GLTFLoader.js', 'lib/RGBELoader.js', 'lib/BufferGeometryUtils.js',
   'kassette3.glb', 'turmuhr.glb', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
   A + 'hdri/lythwood_lounge_1k.hdr', A + 'hdri/kulisse_notariat.hdr', A + 'hdri/kulisse_werkstatt.hdr',

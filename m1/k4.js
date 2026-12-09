@@ -1,8 +1,8 @@
 // Finale „Die Werkstatt, heute“ – Ilses Taschenuhr: Zeitfeder, Zeiger, Repetition (Ton + Hämmer sichtbar), Unruh, Entscheidung, 3 Enden.
 import { kapitel, THREE, canvasTex, RM, mergeGeometries, ueberdrehZahl } from './kern.js';
 
-const VERSION = 'K4 v1.9';
-const AENDERUNGEN = ['K4 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K4 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K4 v1.7 (07.12.2026): KI-Texturen (Gemini), Werkstatt-Kulisse als Bild, Parkett.', 'K4 v1.5 (07.12.2026): iPhone schärfer (weniger MSAA, Auflösung ≥55 %).', 'K4 v1.4 (07.12.2026): ruhigere Kamera im Leerlauf (Flackern).', 'K4 v1.3 (06.12.2026): Gold satter (18 kt Gelbgold), Flacker-Prüfung.', 'K4 v1.2 (06.12.2026): Guilloche als weichgezeichnete Normalenkarte mit Mipmaps/Anisotropie (kein Moiré mehr), Hochformat mit engerem Bildwinkel.', 'K4 v1.1 (06.12.2026): Emaille-Zifferblatt mit Guilloche-Mitte, kleiner Sekunde und Fenstern für Unruh/Hämmer, gebläute Breguet-Zeiger, Rotgold gedämpft, Deckel mit Guilloche + Monogramm IK, Breguet-Spirale, Steine in Chatons, Nussbaumständer mit Samtkissen, Werkbank + Parkett, Werkstatt-Kulisse.', 'K4 v1.0 (06.12.2026): Finale „Werkstatt heute“ spielbar: Ilses Taschenuhr (Blender, AO-Bake) mit Sprungdeckel, Skelett-Zifferring, Repetition mit zwei Hämmern und Tonfedern, Unruh; Entscheidung mit 3 Enden (abhängig vom Überdrehen in allen Kapiteln); Kulisse Werkstatt (Poly Haven, CC0), Musik Bach BWV 1001 Adagio (CC0).'];
+const VERSION = 'K4 v2.1';
+const AENDERUNGEN = ['K4 v2.1 (09.12.2026): Nach dem Ende und Neuladen erscheinen die Entscheidungs-Knöpfe nicht mehr über dem Startknopf; ein gewähltes Ende kann nicht überschrieben werden.', 'K4 v2.0 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K4 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K4 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K4 v1.7 (07.12.2026): KI-Texturen (Gemini), Werkstatt-Kulisse als Bild, Parkett.', 'K4 v1.5 (07.12.2026): iPhone schärfer (weniger MSAA, Auflösung ≥55 %).', 'K4 v1.4 (07.12.2026): ruhigere Kamera im Leerlauf (Flackern).', 'K4 v1.3 (06.12.2026): Gold satter (18 kt Gelbgold), Flacker-Prüfung.', 'K4 v1.2 (06.12.2026): Guilloche als weichgezeichnete Normalenkarte mit Mipmaps/Anisotropie (kein Moiré mehr), Hochformat mit engerem Bildwinkel.', 'K4 v1.1 (06.12.2026): Emaille-Zifferblatt mit Guilloche-Mitte, kleiner Sekunde und Fenstern für Unruh/Hämmer, gebläute Breguet-Zeiger, Rotgold gedämpft, Deckel mit Guilloche + Monogramm IK, Breguet-Spirale, Steine in Chatons, Nussbaumständer mit Samtkissen, Werkbank + Parkett, Werkstatt-Kulisse.', 'K4 v1.0 (06.12.2026): Finale „Werkstatt heute“ spielbar: Ilses Taschenuhr (Blender, AO-Bake) mit Sprungdeckel, Skelett-Zifferring, Repetition mit zwei Hämmern und Tonfedern, Unruh; Entscheidung mit 3 Enden (abhängig vom Überdrehen in allen Kapiteln); Kulisse Werkstatt (Poly Haven, CC0), Musik Bach BWV 1001 Adagio (CC0).'];
 const ZIEL = 15;   // 3:45 in Viertelstunden
 const S0 = { deckel: false, zeiger: 0, haar: false, gehoert: false, laeuft: false, wahl: null };
 const HINWEISE = {
@@ -104,7 +104,7 @@ function aufbauen(c) {
     m.rotation.y = Math.PI; m.position.set(1.03, 0, .175 - teil * .001); m.name = 'gravur'; deckel.add(m); gravur.push(m);
   }
   if (S.deckel) deckel.rotation.y = -2.0;
-  if (S.laeuft) setTimeout(() => wahlZeigen(c), 1500);
+  if (S.laeuft && !S.wahl) { const nachStart = () => { if (c.S.wahl) return; if (!document.querySelector('#titel')?.classList.contains('weg')) return setTimeout(nachStart, 500); setTimeout(() => { if (!c.S.wahl) wahlZeigen(c); }, 1500); }; nachStart(); }   // erst nach dem Startknopf, nie über ihm
 }
 function stellen(h, m, q, anim, c) {
   const zm = -(q % 4) / 4 * Math.PI * 2, zh = -(q / 48) * Math.PI * 2;
@@ -154,7 +154,7 @@ async function pruefe(c) {
   S.laeuft = true; c.speichern(); c.log('K4 Uhr läuft'); c.setzeZeit(0);
   c.ton('glocke_lang', .5, 1); c.funkenStart(new THREE.Vector3(.4, .95, .2));
   c.geloest('laeuft', 'Die Unruh schwingt. Ilses Uhr geht.'); c.schau([0, 1.3, 0], 6, 0, .1);
-  await c.warte(3.5); wahlZeigen(c);
+  await c.warte(3.5); if (!c.S.wahl) wahlZeigen(c);
 }
 function wahlZeigen(c) {
   const w = document.querySelector('#wahl'); w.innerHTML = '<em>Die Feder in Ilses Uhr ist nicht ganz aufgezogen. Zieh sie ganz auf, und vielleicht kommt sie zurück – wenn die Feder es aushält. Oder halte die Unruh an, und der Mechanismus kommt zur Ruhe.</em>';
@@ -163,7 +163,7 @@ function wahlZeigen(c) {
   b1.onclick = () => entscheiden(c, 'aufziehen'); b2.onclick = () => entscheiden(c, 'anhalten'); w.append(b1, b2); w.classList.add('an');
 }
 async function entscheiden(c, was) {
-  const S = c.S; document.querySelector('#wahl').classList.remove('an'); const ue = ueberdrehZahl();
+  const S = c.S; document.querySelector('#wahl').classList.remove('an'); if (S.wahl) return; const ue = ueberdrehZahl();
   const ende = was === 'anhalten' ? 'stille' : ue <= 2 ? 'heimkehr' : 'augenblick'; S.wahl = ende; localStorage.setItem('uhrmacher_ende', ende); c.speichern(); c.log('Ende ' + ende + ' (überdreht ' + ue + ')');
   if (was === 'aufziehen') { for (let i = 0; i < 6; i++) { c.ton('ratsche', .6, 1 + i * .1); await c.tween(.25, t => krone.rotation.y += .5 * t); }
     if (ende === 'augenblick') { c.ton('knarren', 1, .5); c.ton('feder', 1, .5); } else c.ton('glocke_lang', .8, 1.12); }

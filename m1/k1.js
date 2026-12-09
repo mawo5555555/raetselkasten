@@ -3,7 +3,7 @@ import { GLTFLoader } from './lib/GLTFLoader.js';
 import { RGBELoader } from './lib/RGBELoader.js';
 import { mergeGeometries } from './lib/BufferGeometryUtils.js';
 
-const VERSION = 'M2 v1.5';
+const VERSION = 'M2 v1.6';
 const $ = s => document.querySelector(s);
 $('#ver').textContent = VERSION;
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,7 +12,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const LOG = JSON.parse(localStorage.getItem('uhrmacher_log') || '[]');
 function log(t) { LOG.push(new Date().toISOString().slice(11, 19) + ' ' + t); while (LOG.length > 300) LOG.shift(); localStorage.setItem('uhrmacher_log', JSON.stringify(LOG)); }
 addEventListener('error', e => log('FEHLER ' + e.message));
-const AENDERUNGEN = ['M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Spur zum Federschloss (Ziffernring, heute 3/5/7 blank gegriffen; Zettel des Vaters in 1889), Knauf per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus-Schnitzfarbe + Höhenfeld, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff Prolog und Kapitel 1.', 'M2 v0.9.9 (07.12.2026): Tischschnitzerei als echtes Relief, Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Tisch neu geschnitzt (Akanthus-Fries mit Normalen-/AO-Karte, Karnies- und Perlstabprofile, geschweifte Schürze, Eck-Rosetten, fein gedrechselte Beine), Glocke als gealterte Bronze.', 'M2 v0.9.7 (07.12.2026): kein Flimmern mehr (Lichtkegel, Kamera-Wiegen), Überdrehen der Kurbel wird gezählt, Handy schneller.', 'M2 v0.9.6 (06.12.2026): Tisch mit sichtbaren gedrechselten Beinen und Schnitzzarge, Dielenboden mit Perserteppich, Startansicht weiter weg; weniger Draw-Calls.', 'M2 v0.9.5 (06.12.2026): Kulisse heller: Werkstatt-Foto als Basis, eigene Regale in jeder Blickrichtung davor; Glasbrechung ruhiger und billiger, Glocke matter bronzen, Handy schneller (kleinere Schattenkarte).', 'M2 v0.9.4 (06.12.2026): eigene Werkstatt-Kulisse (Werkbank, Regale mit Uhrenteilen, Fenster, Balken; 1889 sonnig, heute abgedeckt und dämmrig), Pendelglas mit leichter Brechung (heute verstaubt mit Sprung), Glocke aus echter Bronze, heute deutlicher gealtert: Rost am Stahl, Grünspan, Spinnweben, Messingschild abgeschraubt.', 'M2 v0.9.3 (06.12.2026): Messing satter und dunkler, Glanz über Spiegelung statt Leuchtschleier (Bloom nur noch für echte Lichtquellen), Inschrift am Glockenstuhl als gravierte Vergoldung, Werkstatt-Kulisse ruhiger, Staub heute weniger grau.', 'M2 v0.9.2 (06.12.2026): Leuchtschleier um Messing reduziert (Bloom), Lampenflackern entfernt, Auflösung wechselt nur noch selten.', 'M2 v0.9.1 (06.12.2026): Kontaktschatten, warmes Licht im Werk und Pendelfenster, Glas mit Spiegelung (heute verstaubt), glänzende Emaille, schwere Tür-/Schubladen-/Klappenbewegung, Pendel läuft ohne Sprung an, Staub mit Wischspuren und Holzrisse heute, dynamische Auflösung.', 'M2 v0.9 (06.12.2026): Turmuhr-Zwickel als feine Akanthus-Schnitzerei (Höhenfeld, Lappen, Rippen, Adern, eingerollte Spitzen); Zeitwechsel weich überblendet; heute Staub auf Oberflächen und in Fugen, Grünspan im Messing, stumpfer Lack.', 'M2 v0.8.2 (06.12.2026): Turmuhr: achteckige Glockenhaube mit Gesims, Messinggraten, Gauben mit Zifferblatt, Laterne, Messingspitze und Wetterfahne; geschnitzte Zwickel mit Volute, Akanthus, Ahorn-Ader und Messing-Palmette; gerändelter Messingknauf mit Patina, gedrechselte Kurbel mit Holzgriff, gefalteter Brief mit Tinte und Siegelrest; Holz mit Farb-/Glanzvariation je Bauteil.', 'M2 v0.8.1 (06.12.2026): Turmuhr neu gebaut: gerade Nussbaum-Maserung (PBR), Profilleisten, Füllungen, Kanneluren, Messingbeschläge, Räderwerk mit Trieben und Steigrad, Glockenstuhl mit Docken, geschweifte Haube, Emaille-Zifferblatt mit Ornament-Zeigern, detaillierte Messingfigur, Patina/Kantenabrieb; eigene Glocken- und Pendeltöne (PD).', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
+const AENDERUNGEN = ['M2 v1.6 (08.12.2026): Kapitel 1 Federschloss neu bedienbar: Knauf antippen öffnet große Drehscheibe, Knöpfe „zurück“/„wie die Uhr“ oder Kreiswischen, eingegebene Zahlen stehen sichtbar darunter, dann „Schublade ziehen“; falsch = von vorn. Tipps klarer. Zettel des Vaters in beiden Zeiten sichtbar, Text bleibt auf der Schloss-Scheibe. Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Spur zum Federschloss (Ziffernring, heute 3/5/7 blank gegriffen; Zettel des Vaters in 1889), Knauf per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus-Schnitzfarbe + Höhenfeld, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff Prolog und Kapitel 1.', 'M2 v0.9.9 (07.12.2026): Tischschnitzerei als echtes Relief, Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Tisch neu geschnitzt (Akanthus-Fries mit Normalen-/AO-Karte, Karnies- und Perlstabprofile, geschweifte Schürze, Eck-Rosetten, fein gedrechselte Beine), Glocke als gealterte Bronze.', 'M2 v0.9.7 (07.12.2026): kein Flimmern mehr (Lichtkegel, Kamera-Wiegen), Überdrehen der Kurbel wird gezählt, Handy schneller.', 'M2 v0.9.6 (06.12.2026): Tisch mit sichtbaren gedrechselten Beinen und Schnitzzarge, Dielenboden mit Perserteppich, Startansicht weiter weg; weniger Draw-Calls.', 'M2 v0.9.5 (06.12.2026): Kulisse heller: Werkstatt-Foto als Basis, eigene Regale in jeder Blickrichtung davor; Glasbrechung ruhiger und billiger, Glocke matter bronzen, Handy schneller (kleinere Schattenkarte).', 'M2 v0.9.4 (06.12.2026): eigene Werkstatt-Kulisse (Werkbank, Regale mit Uhrenteilen, Fenster, Balken; 1889 sonnig, heute abgedeckt und dämmrig), Pendelglas mit leichter Brechung (heute verstaubt mit Sprung), Glocke aus echter Bronze, heute deutlicher gealtert: Rost am Stahl, Grünspan, Spinnweben, Messingschild abgeschraubt.', 'M2 v0.9.3 (06.12.2026): Messing satter und dunkler, Glanz über Spiegelung statt Leuchtschleier (Bloom nur noch für echte Lichtquellen), Inschrift am Glockenstuhl als gravierte Vergoldung, Werkstatt-Kulisse ruhiger, Staub heute weniger grau.', 'M2 v0.9.2 (06.12.2026): Leuchtschleier um Messing reduziert (Bloom), Lampenflackern entfernt, Auflösung wechselt nur noch selten.', 'M2 v0.9.1 (06.12.2026): Kontaktschatten, warmes Licht im Werk und Pendelfenster, Glas mit Spiegelung (heute verstaubt), glänzende Emaille, schwere Tür-/Schubladen-/Klappenbewegung, Pendel läuft ohne Sprung an, Staub mit Wischspuren und Holzrisse heute, dynamische Auflösung.', 'M2 v0.9 (06.12.2026): Turmuhr-Zwickel als feine Akanthus-Schnitzerei (Höhenfeld, Lappen, Rippen, Adern, eingerollte Spitzen); Zeitwechsel weich überblendet; heute Staub auf Oberflächen und in Fugen, Grünspan im Messing, stumpfer Lack.', 'M2 v0.8.2 (06.12.2026): Turmuhr: achteckige Glockenhaube mit Gesims, Messinggraten, Gauben mit Zifferblatt, Laterne, Messingspitze und Wetterfahne; geschnitzte Zwickel mit Volute, Akanthus, Ahorn-Ader und Messing-Palmette; gerändelter Messingknauf mit Patina, gedrechselte Kurbel mit Holzgriff, gefalteter Brief mit Tinte und Siegelrest; Holz mit Farb-/Glanzvariation je Bauteil.', 'M2 v0.8.1 (06.12.2026): Turmuhr neu gebaut: gerade Nussbaum-Maserung (PBR), Profilleisten, Füllungen, Kanneluren, Messingbeschläge, Räderwerk mit Trieben und Steigrad, Glockenstuhl mit Docken, geschweifte Haube, Emaille-Zifferblatt mit Ornament-Zeigern, detaillierte Messingfigur, Patina/Kantenabrieb; eigene Glocken- und Pendeltöne (PD).', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
 if (localStorage.getItem('uhrmacher_ver') !== VERSION) { log('Neue Version ' + VERSION + ': ' + AENDERUNGEN[0]); localStorage.setItem('uhrmacher_ver', VERSION); }
 // Logbuch ansehen: Versionsmarke antippen
 $('#ver').addEventListener('click', () => { const b = $('#logbuch'); b.classList.toggle('an'); b.textContent = AENDERUNGEN.join('\n') + '\n\n— Logbuch —\n' + LOG.slice(-80).reverse().join('\n'); });
@@ -375,33 +375,33 @@ const glanz = new THREE.DirectionalLight(0xfff0d8, .14); glanz.position.set(-4, 
 const blick = { yaw: -0.4, pitch: 0.2, dist: 19, zYaw: -0.4, zPitch: 0.14, zDist: 19, vy: 0, vp: 0 };
 const ziel = new THREE.Vector3(0, 1.6, 0);
 let gyro = { x: 0, y: 0, bx: null, by: null };
-const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0;
+const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0, nachPinch = false, letzteBew = 0, drehRef = 0;
 
 // v1.5: Zoom zielt auf die Finger/den Mauszeiger, zwei Finger verschieben den Ausschnitt
-const HEIM = ziel.clone(); let mitte0 = null;
+const HEIM = ziel.clone(), zielZ = ziel.clone(); let mitte0 = null;
 function verschiebe(px, py) {
   const w = 2 * blick.zDist * 1 * Math.tan(camera.fov * Math.PI / 360) / innerHeight / camera.zoom, m = camera.matrixWorld.elements;
-  ziel.x += (m[0] * px - m[4] * py) * w; ziel.y += (m[1] * px - m[5] * py) * w; ziel.z += (m[2] * px - m[6] * py) * w;
-  ziel.x = THREE.MathUtils.clamp(ziel.x, -2.2, 2.2); ziel.y = THREE.MathUtils.clamp(ziel.y, -.6, 3.8); ziel.z = THREE.MathUtils.clamp(ziel.z, -1.6, 1.6);
+  zielZ.x += (m[0] * px - m[4] * py) * w; zielZ.y += (m[1] * px - m[5] * py) * w; zielZ.z += (m[2] * px - m[6] * py) * w;
+  zielZ.x = THREE.MathUtils.clamp(zielZ.x, -2.2, 2.2); zielZ.y = THREE.MathUtils.clamp(zielZ.y, -.6, 3.8); zielZ.z = THREE.MathUtils.clamp(zielZ.z, -1.6, 1.6);
 }
 function zoomAuf(mx, my, faktor) {
   const d0 = blick.zDist, d1 = THREE.MathUtils.clamp(d0 * faktor, 4.2, 24);
   if (d1 < d0) verschiebe((mx - innerWidth / 2) * (1 - d1 / d0), (my - innerHeight / 2) * (1 - d1 / d0));
-  else if (d1 > d0) ziel.lerp(HEIM, Math.min(1, (d1 - d0) / (24 * .8 - d0 > .1 ? 24 * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
+  else if (d1 > d0) zielZ.lerp(HEIM, Math.min(1, (d1 - d0) / (24 * .8 - d0 > .1 ? 24 * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
   blick.zDist = d1;
 }
-canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY, t: performance.now() }; ziehen = false;
+canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY, t: performance.now() }; ziehen = false; if (zeiger.size === 1) nachPinch = false;
   if (zeiger.size === 1) knaufGreifen(e.clientX, e.clientY); else knaufLoslassen();
   if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); mitte0 = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; } });
 canvas.addEventListener('pointermove', e => {
   if (!zeiger.has(e.pointerId)) return; const alt = zeiger.get(e.pointerId); const dx = e.clientX - alt.x, dy = e.clientY - alt.y;
   zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
+  if (zeiger.size === 2) { nachPinch = true; blick.vy = blick.vp = 0; const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
   if (knaufZug) { knaufZiehen(e.clientX, e.clientY); return; }
   if (Math.hypot(e.clientX - startXY.x, e.clientY - startXY.y) > 8) ziehen = true;
-  if (ziehen) { blick.vy = -dx * .006; blick.vp = dy * .004; blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); }
+  if (ziehen && !nachPinch) { drehRef = drehRef || blick.zDist; const f = THREE.MathUtils.clamp(blick.zDist / drehRef, .35, 1); const ry = -dx * .006 * f, rp = dy * .004 * f; blick.zYaw += ry; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + rp, -.1, 1.3); blick.vy = ry * .4; blick.vp = rp * .4; letzteBew = performance.now(); }
 });
-const hoch = e => { zeiger.delete(e.pointerId); const kz = knaufZug; knaufLoslassen(); if (kz && kz.n > 0) return; if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); };
+const hoch = e => { zeiger.delete(e.pointerId); if (performance.now() - letzteBew > 90) blick.vy = blick.vp = 0; const kz = knaufZug; knaufLoslassen(); if (kz && kz.n > 0) return; if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); };
 canvas.addEventListener('pointerup', hoch); canvas.addEventListener('pointercancel', e => { zeiger.delete(e.pointerId); knaufLoslassen(); });
 canvas.addEventListener('wheel', e => { zoomAuf(e.clientX, e.clientY, 1 + e.deltaY * .001); }, { passive: true });
 function gyroAn() { return; // v1.4: Neigen abgeschaltet (Nutzerwunsch)
@@ -443,7 +443,7 @@ function funkenStart() {
 const ueberdreht = wo => { const n = +(localStorage.getItem('uhrmacher_ueberdreht') || 0) + 1; localStorage.setItem('uhrmacher_ueberdreht', String(n)); log('Überdreht (' + wo + '), gesamt ' + n); return n; };
 const teile = {};
 const SPEICHER = 'uhrmacher_k1_v1';
-const S0 = { arret: false, kerbe: 0, pendel: false, tuer: false, rad: false, rast: 0, dreh: 0, fach: false, inv: [], kurbelDrin: false, zeiger: 4, brief: false, offen: false, fertig: false, zeit: 0, hinweis: 0, spielzeit: 0, geloest: [] };
+const S0 = { arret: false, kerbe: 0, pendel: false, tuer: false, rad: false, rast: 0, dreh: 0, eingabe: [], fach: false, inv: [], kurbelDrin: false, zeiger: 4, brief: false, offen: false, fertig: false, zeit: 0, hinweis: 0, spielzeit: 0, geloest: [] };
 const S = Object.assign({}, S0, JSON.parse(localStorage.getItem(SPEICHER) || localStorage.getItem(SPEICHER + '_b') || '{}'));
 const speichern = () => { localStorage.setItem(SPEICHER, JSON.stringify(S)); localStorage.setItem(SPEICHER + '_b', JSON.stringify(S)); };
 const geloest = (k, txt) => { if (!S.geloest.includes(k)) { S.geloest.push(k); log('Gelöst ' + k + ' nach ' + Math.round(S.spielzeit) + ' s'); } if (txt) melde(txt); };
@@ -750,8 +750,8 @@ function aufbauen() {
       g.strokeStyle = 'rgba(140,110,60,.25)'; for (let y = 70; y < h; y += 46) { g.beginPath(); g.moveTo(20, y); g.lineTo(w - 20, y); g.stroke(); }
       g.fillStyle = '#2a1a0a'; g.font = 'italic 34px Georgia'; ['Für Ilse, falls ich fort bin:', 'Wie die Uhr – zurück – wie die Uhr.', 'Erst die kleinste Zahl,', 'dann die größte, dann die übrige.', 'Welche, wissen Deine Finger.', '                         — Vater'].forEach((t, i) => g.fillText(t, 26, 58 + i * 46));
       g.fillStyle = '#7a1c12'; g.beginPath(); g.arc(w / 2, 16, 9, 0, 7); g.fill(); });
-    zettel = new THREE.Mesh(new THREE.PlaneGeometry(.25, .195), new THREE.MeshStandardMaterial({ map: zt, emissiveMap: zt, emissive: 0xffffff, emissiveIntensity: .45, roughness: .9, transparent: true, opacity: 0 }));
-    zettel.position.set(-.29, .37, .8745); zettel.rotation.z = .07; zettel.name = 'zettel'; zettel.visible = false; lade.add(zettel); }
+    zettel = new THREE.Mesh(new THREE.PlaneGeometry(.25, .195), new THREE.MeshStandardMaterial({ map: zt, emissiveMap: zt, emissive: 0xffffff, emissiveIntensity: .45, roughness: .9, transparent: true, opacity: 1, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
+    zettel.position.set(-.29, .37, .877); zettel.rotation.z = .07; zettel.name = 'zettel'; zettel.renderOrder = 3; lade.add(zettel); }
   { const gs = []; for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2; const q = new THREE.BoxGeometry(.005, .014, .004); q.rotateZ(-a); q.translate(Math.sin(a) * .088, .37 + Math.cos(a) * .088, .874); gs.push(q); }
     lade.add(new THREE.Mesh(mergeGeometries(gs), new THREE.MeshStandardMaterial({ color: 0x2a1c0c }))); }   // v0.9.4: 10 Rastmarken = 1 Draw-Call
   knauf.rotation.z = -S.dreh / 10 * Math.PI * 2;
@@ -982,55 +982,122 @@ const ray = new THREE.Raycaster(); const maus = new THREE.Vector2();
 let busy = false, letzteAktion = performance.now(), faden = 'pendel';
 const FADEN = n => /pendel|gewicht|hebel|inschrift|glocke/i.test(n) ? 'pendel' : /tuer|rad/i.test(n) ? 'werk' : /knauf|federchen|lade|brief|ziffern|zettel/i.test(n) ? 'schloss' : /blatt|loch|kurbel|figur/.test(n) ? 'finale' : faden;
 
-// ---------- Federschloss: Knauf drehen (v1.5: Kreiswischen + Zahlenring) ----------
-// Strichmarke oben = 0, im Uhrzeigersinn 1–9. Rechts = im Uhrzeigersinn (+1), links = gegen (−1).
+// ---------- Federschloss v1.6: große Drehscheibe (Nahansicht) wie ein Tresor ----------
+// Bedienung: Knauf antippen → Scheibe öffnet sich. Drehen per Kreiswischen ODER Knöpfe „zurück ↺“ / „wie die Uhr ↻“.
+// Jede Zahl wird übernommen, sobald man die Drehrichtung wechselt; die Eingabe steht sichtbar unter der Scheibe.
+// Nach drei Zahlen „Schublade ziehen“. Falsch → klappert, Eingabe leer, von vorn. Strichmarke oben = 0, wie die Uhr = +1.
+let knaufZug = null; const knaufMitte = () => ({ x: 0, y: 0 });
+function knaufGreifen() { } function knaufLoslassen() { } function knaufZiehen() { } function ringFolgen() { } function ringZeigen() { schlossZeigen(); } function ringAus() { }
+if (!Array.isArray(S.eingabe)) S.eingabe = [];
+let schlossRichtung = 0;   // Richtung der laufenden (noch nicht übernommenen) Zahl
+const PFEIL = d => d > 0 ? '↻' : '↺';
 async function knaufSchritt(dir) {
   if (S.fach) return;
+  if (schlossRichtung && dir !== schlossRichtung) {   // Richtungswechsel: Zahl übernehmen
+    if (S.eingabe.length < 3) { S.eingabe.push([schlossRichtung, S.dreh]); ton('schloss', .4, 2.2); zucke(federchen, .008, 'y'); }
+    S.rast = S.eingabe.length;
+  }
+  schlossRichtung = dir;
   S.dreh = (S.dreh + dir + 10) % 10; const r0 = knauf.rotation.z, r1 = -S.dreh / 10 * Math.PI * 2;
-  let d = r1 - r0; d = Math.atan2(Math.sin(d), Math.cos(d)); ringZeigen();
-  await tween(.12, t => knauf.rotation.z = r0 + d * t);
-  const [rd, rz] = SCHLOSS[S.rast];
-  if (S.rast > 0 && dir !== rd && dir === SCHLOSS[S.rast - 1][0]) { S.rast = 0; ton('klopf', .4, .7); tween(.5, t => federchen.scale.y = 1 - .3 * Math.sin(t * Math.PI)); ringZeigen('zurück'); log('Knauf zurückgesetzt bei ' + S.dreh); return; }
-  if (dir === rd && S.dreh === rz) {   // Raste: hellerer Klick + Feder zuckt
-    S.rast++; ton('schloss', .55, 2.2); ton('ratsche', .5, 2.0, .05); zucke(federchen, .012, 'y'); zucke(knauf, .004); ringZeigen('raste'); log('Raste ' + S.rast + ' bei ' + S.dreh);
-    if (S.rast === 3) { knaufLoslassen(); await warte(.5); ton('schloss', 1, .9); ton('schublade', 1, 1, .2); await tween(1.1, t => lade.position.z = .4 * t, schwer); S.fach = true; blick.zPitch = .55; ringZeigen(); geloest('schloss', 'Die dritte Raste. Die Schublade springt auf.'); }
-  } else ton('ratsche', .28, 1.55 + S.dreh * .02);
+  let d = r1 - r0; d = Math.atan2(Math.sin(d), Math.cos(d)); schlossZeigen();
+  ton('ratsche', .28, 1.55 + S.dreh * .02);
+  await tween(.1, t => knauf.rotation.z = r0 + d * t);
 }
-let knaufZug = null, knaufKette = Promise.resolve();
-function knaufMitte() { const v = new THREE.Vector3(); knauf.getWorldPosition(v); v.project(camera); return { x: (v.x + 1) / 2 * innerWidth, y: (1 - v.y) / 2 * innerHeight }; }
+async function schlossZiehen() {
+  if (S.fach) return;
+  const e = S.eingabe.slice(); if (schlossRichtung && e.length < 3) e.push([schlossRichtung, S.dreh]);
+  const ok = e.length === 3 && e.every(([r, z], i) => r === SCHLOSS[i][0] && z === SCHLOSS[i][1]);
+  log('Schublade ziehen: ' + e.map(([r, z]) => PFEIL(r) + z).join(' ') + (ok ? ' → offen' : ' → zu'));
+  if (!ok) {
+    ton('klopf', .5, .8); ton('schublade', .35, 1.6); tween(.4, t => lade.position.z = .012 * Math.sin(t * Math.PI * 3));
+    S.eingabe = []; S.rast = 0; schlossRichtung = 0; speichern();
+    schlossMeldung(e.length < 3 ? 'Die Schublade rührt sich nicht. Es braucht drei Zahlen.' : 'Die Schublade rührt sich nicht. Eingabe gelöscht – von vorn.', true); schlossZeigen(); return;
+  }
+  S.eingabe = e; S.rast = 3; schlossZeigen(); schlossMeldung('Klack – die Feder gibt nach.');
+  ton('schloss', 1, .9); await warte(.6); schlossZu(); ton('schublade', 1, 1, .2);
+  await tween(1.1, t => lade.position.z = .4 * t, schwer); S.fach = true; blick.zPitch = .55; speichern(); geloest('schloss', 'Die Schublade springt auf.');
+}
+// --- Oberfläche ---
+const SCHLOSS_CSS = `#schloss{position:fixed;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;background:rgba(6,5,4,.35);opacity:0;pointer-events:none;transition:opacity .35s}
+#schloss.an{opacity:1;pointer-events:auto}
+#schloss .karte{position:relative;width:min(340px,88vw);padding:18px 18px 16px;border-radius:30px;background:rgba(20,23,29,.74);-webkit-backdrop-filter:blur(22px) saturate(1.3);backdrop-filter:blur(22px) saturate(1.3);border:1px solid #ffffff1c;box-shadow:0 20px 60px #000a;text-align:center;transform:translateY(24px) scale(.94);transition:transform .5s cubic-bezier(.2,1.35,.3,1)}
+#schloss.an .karte{transform:none}
+#schloss h3{margin:0 0 2px;font:italic 19px Georgia,serif;color:#e8c77a;letter-spacing:.04em}
+#schloss .regel{margin:0 0 6px;font:14px/1.4 Georgia,serif;text-transform:none;letter-spacing:0;line-height:1.35;color:#c9b38acc}
+#schloss svg{width:min(250px,64vw);height:auto;touch-action:none;display:block;margin:0 auto;cursor:grab}
+#schloss .zf{font:bold 20px Georgia,serif;fill:#3a2a10;text-anchor:middle;dominant-baseline:central}
+#schloss .zf.matt{fill:#5a4520}
+#schloss .blank{fill:#fff0bc}
+#schloss .zg{transition:transform .12s ease-out}
+#schloss .zt{margin:4px 0 0;font:italic 13px/1.35 Georgia,serif;color:#e9dcb8;text-transform:none;letter-spacing:0;padding:8px 10px;border-radius:12px;background:#e9dcb812;display:none}#schloss .zt.an{display:block}
+#schloss .eing{display:flex;justify-content:center;gap:8px;margin:8px 0 10px}
+#schloss .eing span{min-width:58px;padding:6px 8px;border-radius:14px;border:1px solid #e8c77a44;color:#f3dfae;font:17px Georgia,serif;background:#ffffff08}
+#schloss .eing span.leer{color:#c9b38a55}
+#schloss .eing span.lfd{border-color:#e8c77acc;box-shadow:0 0 12px #e8c77a44}
+#schloss .knoepfe{display:flex;gap:10px;justify-content:center}
+#schloss .knoepfe button{padding:12px 6px;flex:1;font-size:15px;letter-spacing:.02em;border-radius:22px}
+#schloss .ziehen{margin-top:10px;width:100%;padding:13px;font-size:16px;background:rgba(120,85,25,.55)}
+#schloss .klein{display:flex;justify-content:space-between;margin-top:8px}
+#schloss .klein button{padding:6px 14px;font-size:13px;border-color:#ffffff22;background:transparent;color:#c9b38a}
+#schloss .meld{min-height:18px;margin-top:6px;font:italic 13px Georgia,serif;color:#f3dfae}
+#schloss .meld.falsch{color:#ffb39a}
+#schloss .x{position:absolute;right:12px;top:10px;width:36px;height:36px;padding:0;border-radius:50%;font-size:20px;line-height:1}
+@media (prefers-reduced-motion:reduce){#schloss .karte,#schloss .zg{transition:none}}`;
+const schlossEl = document.createElement('div'); schlossEl.id = 'schloss';
+{ const st = document.createElement('style'); st.textContent = SCHLOSS_CSS; document.head.appendChild(st);
+  let z = ''; for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2, x = Math.sin(a) * 96, y = -Math.cos(a) * 96;
+    z += `<circle class="bk" data-i="${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15" fill="none"/><text class="zf" data-i="${i}" x="${x.toFixed(1)}" y="${y.toFixed(1)}">${i}</text>`; }
+  let rif = ''; for (let i = 0; i < 48; i++) { const a = i / 48 * 360; rif += `<rect x="-1.5" y="-64" width="3" height="8" rx="1" fill="#5a4318" transform="rotate(${a})"/>`; }
+  schlossEl.innerHTML = `<div class="karte"><button class="x" aria-label="Schließen">×</button><h3>Federschloss</h3>
+<p class="regel">Drei Zahlen einstellen. Eine Zahl zählt, sobald Du die Richtung wechselst.</p>
+<svg viewBox="-125 -125 250 250"><defs><radialGradient id="slP" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#f2d58e"/><stop offset="1" stop-color="#8a6a30"/></radialGradient>
+<radialGradient id="slK" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#e6c88a"/><stop offset=".7" stop-color="#9c7a3c"/><stop offset="1" stop-color="#5a4318"/></radialGradient></defs>
+<circle r="120" fill="url(#slP)" stroke="#3a2808" stroke-width="3"/><circle r="72" fill="none" stroke="#3a2808" stroke-width="1.5"/>${z}
+<g class="zg"><circle r="66" fill="url(#slK)" stroke="#3a2808" stroke-width="2"/>${rif}<circle r="40" fill="url(#slK)" stroke="#5a4318" stroke-width="1.5"/><rect x="-4" y="-66" width="8" height="34" rx="2" fill="#1a1008"/></g></svg>
+<p class="zt"></p><div class="eing"><span></span><span></span><span></span></div>
+<div class="knoepfe"><button data-d="-1">↺ zurück</button><button data-d="1">wie die Uhr ↻</button></div>
+<button class="ziehen">Schublade ziehen</button>
+<div class="klein"><button class="loesch">Eingabe löschen</button><button class="hilfe">Wie geht das?</button></div>
+<div class="meld" role="status"></div></div>`;
+  document.body.appendChild(schlossEl);
+  const karte = schlossEl.querySelector('.karte'), svg = schlossEl.querySelector('svg');
+  schlossEl.addEventListener('pointerdown', e => { if (e.target === schlossEl) schlossZu(); });
+  karte.addEventListener('pointerdown', e => e.stopPropagation());
+  schlossEl.querySelector('.x').onclick = schlossZu;
+  schlossEl.querySelectorAll('.knoepfe button').forEach(b => b.onclick = () => { knaufKette = knaufKette.then(() => knaufSchritt(+b.dataset.d)).then(speichern); });
+  schlossEl.querySelector('.ziehen').onclick = () => { knaufKette = knaufKette.then(schlossZiehen); };
+  schlossEl.querySelector('.loesch').onclick = () => { S.eingabe = []; S.rast = 0; schlossRichtung = 0; speichern(); schlossZeigen(); schlossMeldung('Eingabe gelöscht.'); };
+  schlossEl.querySelector('.hilfe').onclick = () => schlossMeldung('Wie bei einem Tresor: drehen, bis die Zahl oben an der Marke steht, dann andersherum drehen – damit ist sie gemerkt. Drei Zahlen, dann ziehen. Welche Zahlen und Richtungen, verrät das Haus selbst.');
+  // Kreiswischen auf der Scheibe: 36° Fingerweg = 1 Schritt
+  let zug = null;
+  svg.addEventListener('pointerdown', e => { const r = svg.getBoundingClientRect(); zug = { cx: r.left + r.width / 2, cy: r.top + r.height / 2, a: null, acc: 0 }; svg.setPointerCapture(e.pointerId); });
+  svg.addEventListener('pointermove', e => { if (!zug) return; const dx = e.clientX - zug.cx, dy = e.clientY - zug.cy; if (Math.hypot(dx, dy) < 18) { zug.a = null; return; }
+    const a = Math.atan2(dy, dx); if (zug.a !== null) { let d = a - zug.a; d = Math.atan2(Math.sin(d), Math.cos(d)); zug.acc += d; } zug.a = a;
+    while (Math.abs(zug.acc) >= Math.PI / 5) { const dir = zug.acc > 0 ? 1 : -1; zug.acc -= dir * Math.PI / 5; knaufKette = knaufKette.then(() => knaufSchritt(dir)).then(speichern); } });
+  const los = () => { zug = null; }; svg.addEventListener('pointerup', los); svg.addEventListener('pointercancel', los);
+}
 function treffer(x, y) {
   maus.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);
   return ray.intersectObjects(scene.children, true).find(h => { if (!h.object.isMesh || h.object.isPoints) return false; let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v && h.object.visible && !(h.object.material?.opacity === 0); });
 }
-function knaufGreifen(x, y) {
-  if (!knauf || S.fach || busy || zustand !== 'spiel' || $('#brief').classList.contains('an')) return;
-  const h = treffer(x, y); if (!h || h.object.name !== 'knauf') return;
-  const m = knaufMitte(); knaufZug = { cx: m.x, cy: m.y, a: Math.atan2(y - m.y, x - m.x), acc: 0, n: 0 };
-  faden = 'schloss'; letzteAktion = performance.now(); ringZeigen();
-  if (!localStorage.getItem('uhrmacher_knauf_tipp')) { localStorage.setItem('uhrmacher_knauf_tipp', '1'); melde('Am Knauf im Kreis wischen dreht ihn Schritt für Schritt. Rechts herum oder links herum.'); }
+let knaufKette = Promise.resolve(), schlossMeldT;
+function schlossMeldung(t, falsch) { const m = schlossEl.querySelector('.meld'); m.textContent = t; m.classList.toggle('falsch', !!falsch); clearTimeout(schlossMeldT); schlossMeldT = setTimeout(() => m.textContent = '', Math.max(4000, t.length * 70)); }
+function schlossZeigen() {
+  { const z = schlossEl.querySelector('.zt'); z.classList.toggle('an', !!S.zettel); z.textContent = 'Zettel des Vaters: „Wie die Uhr – zurück – wie die Uhr. Erst die kleinste Zahl, dann die größte, dann die übrige.“'; }
+  const heute = S.zeit < .5;
+  schlossEl.querySelector('.zg').style.transform = 'rotate(' + S.dreh * 36 + 'deg)';
+  schlossEl.querySelectorAll('.bk').forEach(c => c.setAttribute('class', 'bk' + (heute && [3, 5, 7].includes(+c.dataset.i) ? ' blank' : '')));
+  schlossEl.querySelectorAll('.zf').forEach(t => t.setAttribute('class', 'zf' + (heute && ![3, 5, 7].includes(+t.dataset.i) ? ' matt' : '')));
+  const sp = schlossEl.querySelectorAll('.eing span'), e = S.eingabe.slice(); const lfd = schlossRichtung && e.length < 3 ? e.length : -1;
+  if (lfd >= 0) e.push([schlossRichtung, S.dreh]);
+  sp.forEach((s, i) => { s.textContent = e[i] ? PFEIL(e[i][0]) + ' ' + e[i][1] : '–'; s.className = (e[i] ? '' : 'leer') + (i === lfd ? ' lfd' : ''); });
 }
-function knaufZiehen(x, y) {
-  const z = knaufZug; const r = Math.hypot(x - z.cx, y - z.cy); if (r < 14) return;   // zu nah an der Mitte: Winkel springt
-  const a = Math.atan2(y - z.cy, x - z.cx); let d = a - z.a; d = Math.atan2(Math.sin(d), Math.cos(d)); z.a = a; z.acc += d; ziehen = true;
-  const SCHRITT = Math.PI / 5;   // 36° Fingerweg = 1 Schritt, wie der Knauf selbst
-  while (Math.abs(z.acc) >= SCHRITT) { const dir = z.acc > 0 ? 1 : -1; z.acc -= dir * SCHRITT; z.n++; knaufKette = knaufKette.then(() => knaufSchritt(dir)).then(() => speichern()); }
-  letzteAktion = performance.now();
+function schlossAuf() {
+  if (S.fach || schlossEl.classList.contains('an')) return;
+  $('#meldung').classList.remove('an'); faden = 'schloss'; letzteAktion = performance.now(); schlossZeigen(); schlossEl.classList.add('an');
+  if (!localStorage.getItem('uhrmacher_schloss16')) { localStorage.setItem('uhrmacher_schloss16', '1'); schlossMeldung('Drehen: im Kreis wischen oder die Knöpfe nutzen.'); }
 }
-function knaufLoslassen() { if (!knaufZug) return; knaufZug = null; ringAus(); }
-// Zahlenring über dem Knauf: 0–9, Marke = aktuelle Stellung, drei Punkte = erreichte Rasten
-const ring = document.createElement('div'); ring.id = 'knaufring';
-ring.innerHTML = '<svg viewBox="-80 -80 160 160">' + Array.from({ length: 10 }, (_, i) => { const w = i / 10 * Math.PI * 2, x = Math.sin(w) * 62, y = -Math.cos(w) * 62; return '<text x="' + x.toFixed(1) + '" y="' + (y + 4).toFixed(1) + '" data-i="' + i + '">' + i + '</text>'; }).join('') + '<circle class="kr" r="50"/><g class="zg"><path d="M0 -50 L-6 -40 L6 -40 Z"/></g></svg><div class="rasten"><i></i><i></i><i></i></div>';
-document.body.appendChild(ring);
-let ringT;
-function ringZeigen(art) {
-  if (!knauf) return; ring.classList.add('an'); clearTimeout(ringT); if (!knaufZug) ringT = setTimeout(ringAus, 1800);
-  ring.querySelector('.zg').style.transform = 'rotate(' + S.dreh * 36 + 'deg)';
-  ring.querySelectorAll('text').forEach(t => t.classList.toggle('akt', +t.dataset.i === S.dreh));
-  ring.querySelectorAll('.rasten i').forEach((p, i) => p.classList.toggle('voll', i < S.rast));
-  if (art) { ring.classList.remove('raste', 'zurueck'); void ring.offsetWidth; ring.classList.add(art === 'raste' ? 'raste' : 'zurueck'); }
-}
-function ringAus() { clearTimeout(ringT); ringT = setTimeout(() => ring.classList.remove('an'), knaufZug ? 0 : 900); }
-function ringFolgen() { if (!ring.classList.contains('an') || !knauf) return; const m = knaufMitte(); ring.style.transform = 'translate(' + (m.x - 80) + 'px,' + (m.y - 80) + 'px)'; }
+function schlossZu() { schlossEl.classList.remove('an'); }
 
 async function tippen(x, y) {
   if (!pendel || busy || zustand === 'ende') return;
@@ -1065,7 +1132,7 @@ async function handle(n, o, punkt) {
     return;
   }
   if (n === 'ziffern') { melde(S.zeit > .7 ? 'Frisch gravierte Ziffern um den Knauf, keine abgegriffen.' : 'Um den Knauf stehen Ziffern. Die 3, die 5 und die 7 sind blank gegriffen, als hätte jemand sie tausendmal gedreht.', 7000); return; }
-  if (n === 'zettel') { melde('„Für Ilse, falls ich fort bin: Wie die Uhr – zurück – wie die Uhr. Erst die kleinste Zahl, dann die größte, dann die übrige. Welche, wissen Deine Finger. — Vater“', 12000); return; }
+  if (n === 'zettel') { if (!S.zettel) { S.zettel = true; speichern(); } melde('„Für Ilse, falls ich fort bin: Wie die Uhr – zurück – wie die Uhr. Erst die kleinste Zahl, dann die größte, dann die übrige. Welche, wissen Deine Finger. — Vater“', 12000); return; }
   if (n === 'inschrift') { melde(S.zeit > .25 && S.zeit < .75 ? 'Zwischen den Zeiten fügt sich die Schrift zusammen.' : 'Eine Inschrift. Es fehlen Buchstaben.'); return; }
   if (n === 'M_glocke') { ton('glocke_turm', .6, 1); glockeSchlag = .6; return; }
   // --- Faden B: Werk ---
@@ -1088,7 +1155,7 @@ async function handle(n, o, punkt) {
   // --- Faden C: Federschloss ---
   if (n === 'knauf') {
     if (S.fach) { ton('ratsche', .2, 1.5); return; }
-    const k = new THREE.Vector3(); knauf.getWorldPosition(k); await knaufSchritt(punkt.x >= k.x ? 1 : -1); return;
+    schlossAuf(); return;
   }
   if (n === 'kurbel' && kurbel.parent === lade) { ton('schluessel', .6, 1.4); kurbel.visible = false; S.inv.push('kurbel'); invZeigen(); geloest('kurbel', 'Eine Aufzugkurbel, abgegriffen.'); return; }
   if (n === 'brief') { briefAuf(); return; }
@@ -1112,7 +1179,7 @@ async function handle(n, o, punkt) {
 async function pruefeFinale() {
   if (S.offen || !(S.pendel && S.rad && S.kurbelDrin && S.zeiger === ZIEL_ZEIT)) return;
   S.offen = true; speichern(); log('Finale');
-  blick.zYaw = 0; blick.zPitch = .15; blick.zDist = 9; ziel.set(0, 2.3, 0);
+  blick.zYaw = 0; blick.zPitch = .15; blick.zDist = 9; zielZ.set(0, 2.3, 0);
   await warte(.8); for (let i = 0; i < 3; i++) { ton('glocke_turm', .95, 1, 0); glockeSchlag = 1; await warte(1.3); }
   ton('glocke_turm', .7, 1.26); glockeSchlag = 1; await warte(1.2);
   ton('schloss', .9, .7); await tween(2.2, t => blattPivot.rotation.y = -1.9 * t, schwer);
@@ -1157,7 +1224,7 @@ const HINWEISE = {
   stoss: ['Das Gewicht sitzt richtig.', 'Ein Pendel muss man anstoßen.', 'Tippe auf die Pendelstange.'],
   tuer: ['Das Werk liegt rechts hinter einer Tür.', 'Heute klemmt sie. Was Du drüben öffnest, bleibt offen.', 'Zeitrad nach oben (1889), dann die rechte Seitentür antippen.'],
   rad: ['Im Werk fehlt ein ganzes Rad.', 'In 1889 liegt auf der Messingschale am Sockel noch ein Rad. Mitnehmen kannst Du es nicht.', 'In 1889 mit offener Seitentür das Rad auf der Schale antippen – es wird drüben eingesetzt.'],
-  schloss: ['Die Schublade hat ein Federschloss. Sieh Dir die Ziffern um den Knauf genau an, heute und 1889.', 'Heute sind drei Ziffern blank gegriffen. In 1889 steckt ein Zettel des Vaters an der Schublade: Er verrät Richtung und Reihenfolge. Drehen: am Knauf im Kreis wischen.', 'Rechts herum auf 3 (Raste 1), dann links herum auf 7 (Raste 2), dann rechts herum auf 5 (Raste 3). Wer zwischendurch zurückdreht, fängt von vorn an.'],
+  schloss: ['Die Schublade hat ein Zahlenschloss. Tippe auf den Messingknauf, dann siehst Du die Scheibe groß. Sieh Dir die Ziffern heute und 1889 an.', 'Heute sind 3, 5 und 7 blank gegriffen. Links neben dem Knauf steckt ein Zettel des Vaters (in 1889 gut lesbar): „Wie die Uhr – zurück – wie die Uhr. Erst die kleinste Zahl, dann die größte, dann die übrige.“', 'Knauf antippen: „wie die Uhr“ bis 3, dann „zurück“ bis 7, dann „wie die Uhr“ bis 5. Unter der Scheibe muss ↻ 3 · ↺ 7 · ↻ 5 stehen. Dann „Schublade ziehen“.'],
   kurbel: ['In der Schublade liegt etwas.', 'Nimm die Kurbel, lies den Brief.', 'Kurbel antippen, Brief antippen (mit Zeitrad oben ist die Tinte frisch).'],
   einsetzen: ['Die Kurbel passt irgendwo am Turm.', 'Im Zifferblatt ist ein kleines Loch.', 'Kurbel unten wählen, dann das Loch im Zifferblatt antippen.'],
   zeiger: ['Ilse nennt eine Uhrzeit.', 'Lies Ilses Brief in 1889: Die Tinte ist dann frisch.', 'Kurbel drehen, bis die Zeiger auf drei Viertel vier stehen (3:45). Werk muss laufen: Rad drin, Pendel im Takt.'],
@@ -1193,9 +1260,9 @@ function schleife() {
   let dt = Math.min(uhr.getDelta(), .05); const zt = uhr.elapsedTime, jetzt = performance.now();
   if (window.__probe?.dtFest) dt = window.__probe.dtFest;
   for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
-  if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); blick.vy *= .92; blick.vp *= .9; }
+  if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); blick.vy *= .86; blick.vp *= .84; }
   const k = 1 - Math.pow(.001, dt);
-  blick.yaw += (blick.zYaw - blick.yaw) * k; blick.pitch += (blick.zPitch - blick.pitch) * k; blick.dist += (blick.zDist - blick.dist) * k;
+  blick.yaw += (blick.zYaw - blick.yaw) * k; blick.pitch += (blick.zPitch - blick.pitch) * k; blick.dist += (blick.zDist - blick.dist) * k; ziel.lerp(zielZ, k);
   const gy = RM ? 0 : gyro.x * .18, gp = RM ? 0 : gyro.y * .1;
   const yaw = blick.yaw + gy, pitch = blick.pitch + gp;
   camera.position.set(ziel.x + Math.sin(yaw) * Math.cos(pitch) * blick.dist, ziel.y + Math.sin(pitch) * blick.dist, ziel.z + Math.cos(yaw) * Math.cos(pitch) * blick.dist);
@@ -1222,7 +1289,7 @@ function schleife() {
     vz += (S.zeit - vz) * (RM ? 1 : Math.min(1, k * .4)); ALT_U.value = 1 - vz; const v = vz; pEnde.m.uniforms.verg.value = v; sepia += (sepiaZiel - sepia) * k * .3; pEnde.m.uniforms.sepia.value = sepia * .8;
     for (const m of zeitMats) { m.color.copy(m.userData.c0).lerp(NEU, v * .4); m.roughness = m.userData.r0 * (1 - v * .5); }
     glas.material.opacity = .26 - v * .16; glas.material.roughness = .42 - v * .38; glas.material.clearcoat = .1 + v * .5; blatt.material.clearcoatRoughness = .25 - v * .21; blattAltMat.opacity = 1 - THREE.MathUtils.smoothstep(v, .3, .9);
-    if (zettel) { const zo = THREE.MathUtils.smoothstep(v, .55, .9); zettel.material.opacity = zo; zettel.visible = zo > .01 && !S.fach; ziffer1889.material.opacity = zo; zifferHeute.material.opacity = 1 - zo; }
+    if (zettel) { const zo = THREE.MathUtils.smoothstep(v, .55, .9); zettel.material.opacity = 1; zettel.material.color.setScalar(.62 + .38 * zo); zettel.material.emissiveIntensity = .25 + .2 * zo; zettel.visible = !S.fach; ziffer1889.material.opacity = zo; zifferHeute.material.opacity = 1 - zo; }
     inschrift[0].material.opacity = THREE.MathUtils.smoothstep(v, .2, .55); inschrift[0].visible = inschrift[0].material.opacity > .01; inschrift[1].visible = v < .8; if (S.offen) inschrift[0].visible = inschrift[1].visible = false; inschrift[1].material.opacity = 1 - THREE.MathUtils.smoothstep(v, .45, .8);   // v1.5: stand versehentlich im Kommentar
     ablageMat.opacity = THREE.MathUtils.smoothstep(v, .4, .75); radAblage.visible = !S.rad && ablageMat.opacity > .01;
     zeitDetailsStellen(v); glasBrechung(v);
@@ -1254,5 +1321,5 @@ $('#musik').onclick = e => { e.stopPropagation(); musikAus = !musikAus; localSto
 $('#hilfe').onclick = e => { e.stopPropagation(); $('#hilfe').classList.remove('puls'); hinweis(); };
 $('#neu').onclick = () => { localStorage.removeItem(SPEICHER); localStorage.removeItem(SPEICHER + '_b'); location.reload(); };
 $('#weiter').onclick = () => { location.href = 'k2.html'; };
-window.__probe = { teile, LOG, tippen, S, handle, setzeZeit, blick, ziel, get knauf() { return knauf; }, knaufMitte, get kurbel() { return kurbel; }, pruefeFinale };
+window.__probe = { teile, LOG, tippen, S, schlossAuf, get zettel() { return zettel; }, camera, handle, setzeZeit, blick, ziel, get knauf() { return knauf; }, knaufMitte, get kurbel() { return kurbel; }, pruefeFinale };
 if (new URLSearchParams(location.search).has('dbg')) Object.defineProperty(window.__probe, 'dbg', { get: () => ({ glas, glasStaub, weben, renderer, scene, pEnde }) });   // nur mit ?dbg

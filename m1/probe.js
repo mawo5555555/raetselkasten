@@ -3,7 +3,7 @@ import { GLTFLoader } from './lib/GLTFLoader.js';
 import { RGBELoader } from './lib/RGBELoader.js';
 import { mergeGeometries } from './lib/BufferGeometryUtils.js';
 
-const VERSION = 'M2 v1.5';
+const VERSION = 'M2 v1.6';
 const $ = s => document.querySelector(s);
 $('#ver').textContent = VERSION;
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,7 +12,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const LOG = JSON.parse(localStorage.getItem('uhrmacher_log') || '[]');
 function log(t) { LOG.push(new Date().toISOString().slice(11, 19) + ' ' + t); while (LOG.length > 300) LOG.shift(); localStorage.setItem('uhrmacher_log', JSON.stringify(LOG)); }
 addEventListener('error', e => log('FEHLER ' + e.message));
-const AENDERUNGEN = ['M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Federschloss per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff.', 'M2 v0.9.9 (07.12.2026): Prolog beginnt nah an der Kassette und fährt langsam zurück; Tischschnitzerei als echtes Relief; Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Prolog: Tisch neu geschnitzt (Akanthus-Fries, Profile, gedrechselte Beine) und ganz im Bild, dynamische Auflösung für flüssige 30 fps.', 'M2 v0.9.7 (07.12.2026): Prolog ohne Flimmern, Tisch mit Beinen ganz im Bild, Überdrehen der Feder wird gezählt.', 'M2 v0.9.6 (06.12.2026): Prolog: Tisch mit gedrechselten Beinen und Schnitzzarge, Dielenboden mit Teppich, Kamera etwas weiter weg.', 'M2 v0.9.5 (06.12.2026): Kapitel 1: hellere Werkstatt-Kulisse, ruhigere Glasbrechung, Bronzeglocke, schneller auf dem Handy.', 'M2 v0.9.4 (06.12.2026): Prolog: kein greller Glanz mehr an der oberen Messingkante der Kassette. Kapitel 1: eigene Werkstatt-Kulisse, Glas mit Brechung, Bronzeglocke, deutlichere Alterung heute.', 'M2 v0.9.3 (06.12.2026): Prolog: kein Leuchtschleier mehr am Messing (Bloom nur für echte Lichtquellen), Messing satter; Kassette passt im Hochformat ganz ins Bild.', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
+const AENDERUNGEN = ['M2 v1.6 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Federschloss per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff.', 'M2 v0.9.9 (07.12.2026): Prolog beginnt nah an der Kassette und fährt langsam zurück; Tischschnitzerei als echtes Relief; Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Prolog: Tisch neu geschnitzt (Akanthus-Fries, Profile, gedrechselte Beine) und ganz im Bild, dynamische Auflösung für flüssige 30 fps.', 'M2 v0.9.7 (07.12.2026): Prolog ohne Flimmern, Tisch mit Beinen ganz im Bild, Überdrehen der Feder wird gezählt.', 'M2 v0.9.6 (06.12.2026): Prolog: Tisch mit gedrechselten Beinen und Schnitzzarge, Dielenboden mit Teppich, Kamera etwas weiter weg.', 'M2 v0.9.5 (06.12.2026): Kapitel 1: hellere Werkstatt-Kulisse, ruhigere Glasbrechung, Bronzeglocke, schneller auf dem Handy.', 'M2 v0.9.4 (06.12.2026): Prolog: kein greller Glanz mehr an der oberen Messingkante der Kassette. Kapitel 1: eigene Werkstatt-Kulisse, Glas mit Brechung, Bronzeglocke, deutlichere Alterung heute.', 'M2 v0.9.3 (06.12.2026): Prolog: kein Leuchtschleier mehr am Messing (Bloom nur für echte Lichtquellen), Messing satter; Kassette passt im Hochformat ganz ins Bild.', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
 if (localStorage.getItem('uhrmacher_ver') !== VERSION) { log('Neue Version ' + VERSION + ': ' + AENDERUNGEN[0]); localStorage.setItem('uhrmacher_ver', VERSION); }
 // Logbuch ansehen: Versionsmarke antippen
 $('#ver').addEventListener('click', () => { const b = $('#logbuch'); b.classList.toggle('an'); b.textContent = AENDERUNGEN.join('\n') + '\n\n— Logbuch —\n' + LOG.slice(-80).reverse().join('\n'); });
@@ -433,31 +433,31 @@ const blick = { yaw: -0.5, pitch: 0.34, dist: 8.8, zYaw: -0.5, zPitch: 0.3, zDis
 const ziel = new THREE.Vector3(0, .85, 0);
 let fahrt = null;   // v0.9.9: Kamerafahrt beim Start – nah an der Kassette, dann langsamer Rückzug, Tisch mit Beinen bleibt sichtbar
 let gyro = { x: 0, y: 0, bx: null, by: null };
-const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0;
+const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0, nachPinch = false, letzteBew = 0, drehRef = 0;
 
 // v1.5: Zoom zielt auf die Finger/den Mauszeiger, zwei Finger verschieben den Ausschnitt
-const HEIM = ziel.clone(); let mitte0 = null;
+const HEIM = ziel.clone(), zielZ = ziel.clone(); let mitte0 = null;
 function verschiebe(px, py) {
   const w = 2 * blick.zDist * HOCH * Math.tan(camera.fov * Math.PI / 360) / innerHeight / camera.zoom, m = camera.matrixWorld.elements;
-  ziel.x += (m[0] * px - m[4] * py) * w; ziel.y += (m[1] * px - m[5] * py) * w; ziel.z += (m[2] * px - m[6] * py) * w;
-  ziel.x = THREE.MathUtils.clamp(ziel.x, -2.2, 2.2); ziel.y = THREE.MathUtils.clamp(ziel.y, -.6, 3.8); ziel.z = THREE.MathUtils.clamp(ziel.z, -1.6, 1.6);
+  zielZ.x += (m[0] * px - m[4] * py) * w; zielZ.y += (m[1] * px - m[5] * py) * w; zielZ.z += (m[2] * px - m[6] * py) * w;
+  zielZ.x = THREE.MathUtils.clamp(zielZ.x, -2.2, 2.2); zielZ.y = THREE.MathUtils.clamp(zielZ.y, -.6, 3.8); zielZ.z = THREE.MathUtils.clamp(zielZ.z, -1.6, 1.6);
 }
 function zoomAuf(mx, my, faktor) {
   fahrt = null; const d0 = blick.zDist, d1 = THREE.MathUtils.clamp(d0 * faktor, 3.2, 20);
   if (d1 < d0) verschiebe((mx - innerWidth / 2) * (1 - d1 / d0), (my - innerHeight / 2) * (1 - d1 / d0));
-  else if (d1 > d0) ziel.lerp(HEIM, Math.min(1, (d1 - d0) / (20 * .8 - d0 > .1 ? 20 * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
+  else if (d1 > d0) zielZ.lerp(HEIM, Math.min(1, (d1 - d0) / (20 * .8 - d0 > .1 ? 20 * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
   blick.zDist = d1;
 }
-canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY, t: performance.now() }; ziehen = false;
+canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY, t: performance.now() }; ziehen = false; if (zeiger.size === 1) nachPinch = false;
   if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); mitte0 = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; } });
 canvas.addEventListener('pointermove', e => {
   if (!zeiger.has(e.pointerId)) return; const alt = zeiger.get(e.pointerId); const dx = e.clientX - alt.x, dy = e.clientY - alt.y;
   zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
+  if (zeiger.size === 2) { nachPinch = true; blick.vy = blick.vp = 0; const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
   if (Math.hypot(e.clientX - startXY.x, e.clientY - startXY.y) > 8) ziehen = true;
-  if (ziehen) { blick.vy = -dx * .006; blick.vp = dy * .004; blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, .05, 1.35); }
+  if (ziehen && !nachPinch) { drehRef = drehRef || blick.zDist; const f = THREE.MathUtils.clamp(blick.zDist / drehRef, .35, 1); const ry = -dx * .006 * f, rp = dy * .004 * f; blick.zYaw += ry; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + rp, .05, 1.35); blick.vy = ry * .4; blick.vp = rp * .4; letzteBew = performance.now(); }
 });
-const hoch = e => { zeiger.delete(e.pointerId); if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); };
+const hoch = e => { zeiger.delete(e.pointerId); if (performance.now() - letzteBew > 90) blick.vy = blick.vp = 0; if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); };
 canvas.addEventListener('pointerup', hoch); canvas.addEventListener('pointercancel', e => zeiger.delete(e.pointerId));
 canvas.addEventListener('wheel', e => { zoomAuf(e.clientX, e.clientY, 1 + e.deltaY * .001); }, { passive: true });
 function gyroAn() { return; // v1.4: Neigen abgeschaltet (Nutzerwunsch)
@@ -710,7 +710,7 @@ async function handle(n, o) {
   if (n === 'M_zahnrad' && S.schritt >= 6) { S.schritt = 7; zustand = 'ende'; ton('glocke_lang', .8); ende(); return; }
   ton('klopf', .25, 1.4);
 }
-function zoomBrief() { blick.zPitch = 1.3; blick.zDist = 6; blick.zYaw = 0; ziel.set(.67, 1.1, .22); melde('Ein Brief, mit Tinte, die nach Eisen riecht.'); setTimeout(() => ziel.set(0, 1.0, 0), 9000); }
+function zoomBrief() { blick.zPitch = 1.3; blick.zDist = 6; blick.zYaw = 0; zielZ.set(.67, 1.1, .22); melde('Ein Brief, mit Tinte, die nach Eisen riecht.'); setTimeout(() => ziel.set(0, 1.0, 0), 9000); }
 async function ende() {
   localStorage.setItem('uhrmacher_prolog_fertig', '1'); log('Prolog beendet in ' + Math.round(S.spielzeit) + ' s, Hinweise ' + S.hinweis); sepiaZiel = 1; speichern();
   const min = Math.max(1, Math.round(S.spielzeit / 60));
@@ -789,9 +789,9 @@ function schleife() {
   if (window.__probe?.dtFest) dt = window.__probe.dtFest; // nur Test: Kamera sofort einrasten (langsamer Software-Renderer)
   for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
   // Trägheit
-  if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, .05, 1.35); blick.vy *= .92; blick.vp *= .9; }
+  if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, .05, 1.35); blick.vy *= .86; blick.vp *= .84; }
   const k = 1 - Math.pow(.001, dt);
-  blick.yaw += (blick.zYaw - blick.yaw) * k; blick.pitch += (blick.zPitch - blick.pitch) * k; blick.dist += (blick.zDist - blick.dist) * k;
+  blick.yaw += (blick.zYaw - blick.yaw) * k; blick.pitch += (blick.zPitch - blick.pitch) * k; blick.dist += (blick.zDist - blick.dist) * k; ziel.lerp(zielZ, k);
   if (fahrt) { const f = RM ? 1 : Math.min(1, dt * .32); blick.zDist += (fahrt.d - blick.zDist) * f; ziel.y += (fahrt.y - ziel.y) * f; if (Math.abs(fahrt.d - blick.zDist) < .02) fahrt = null; }
   const gy = RM ? 0 : gyro.x * .18, gp = RM ? 0 : gyro.y * .1;
   const yaw = blick.yaw + gy, pitch = blick.pitch + gp;

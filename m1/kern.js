@@ -259,7 +259,7 @@ export function kapitel(cfg) {
   const blick = { yaw: KA.yaw, pitch: KA.pitch, dist: KA.dist, zYaw: KA.yaw, zPitch: KA.pitch, zDist: KA.dist, vy: 0, vp: 0 };
   const ziel = new THREE.Vector3(...KA.ziel), zielZ = ziel.clone();
   const gyro = { x: 0, y: 0, bx: null, by: null };
-  const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0;
+  const zeiger = new Map(); let ziehen = false, startXY = null, pinch0 = 0, nachPinch = false, letzteBew = 0, drehRef = 0;
 
 // v1.5: Zoom zielt auf die Finger/den Mauszeiger, zwei Finger verschieben den Ausschnitt
 const HEIM = zielZ.clone(); let mitte0 = null;
@@ -274,15 +274,15 @@ function zoomAuf(mx, my, faktor) {
   else if (d1 > d0) zielZ.lerp(HEIM, Math.min(1, (d1 - d0) / (KA.max * .8 - d0 > .1 ? KA.max * .8 - d0 : .1)));   // beim Herauszoomen zurück zur Mitte
   blick.zDist = d1;
 }
-  canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY }; ziehen = false;
+  canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY }); startXY = { x: e.clientX, y: e.clientY }; ziehen = false; if (zeiger.size === 1) nachPinch = false;
     if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); mitte0 = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; } });
   canvas.addEventListener('pointermove', e => {
     if (!zeiger.has(e.pointerId)) return; const alt = zeiger.get(e.pointerId); const dx = e.clientX - alt.x, dy = e.clientY - alt.y; zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (zeiger.size === 2) { const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
+    if (zeiger.size === 2) { nachPinch = true; blick.vy = blick.vp = 0; const [a, b] = [...zeiger.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2; if (mitte0) verschiebe(mitte0.x - mx, mitte0.y - my); zoomAuf(mx, my, pinch0 / d); pinch0 = d; mitte0 = { x: mx, y: my }; ziehen = true; return; }
     if (Math.hypot(e.clientX - startXY.x, e.clientY - startXY.y) > 8) ziehen = true;
-    if (ziehen) { blick.vy = -dx * .006; blick.vp = dy * .004; blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); }
+    if (ziehen && !nachPinch) { drehRef = drehRef || blick.zDist; const f = THREE.MathUtils.clamp(blick.zDist / drehRef, .35, 1); const ry = -dx * .006 * f, rp = dy * .004 * f; blick.zYaw += ry; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + rp, -.1, 1.3); blick.vy = ry * .4; blick.vp = rp * .4; letzteBew = performance.now(); }
   });
-  canvas.addEventListener('pointerup', e => { zeiger.delete(e.pointerId); if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); });
+  canvas.addEventListener('pointerup', e => { zeiger.delete(e.pointerId); if (performance.now() - letzteBew > 90) blick.vy = blick.vp = 0; if (!ziehen && startXY && zeiger.size === 0) tippen(e.clientX, e.clientY); });
   canvas.addEventListener('pointercancel', e => zeiger.delete(e.pointerId));
   canvas.addEventListener('wheel', e => { zoomAuf(e.clientX, e.clientY, 1 + e.deltaY * .001); }, { passive: true });
   function gyroAn() { return; // v1.4: Neigen abgeschaltet (Nutzerwunsch)
@@ -404,7 +404,7 @@ function zoomAuf(mx, my, faktor) {
     requestAnimationFrame(schleife);
     const dt = Math.min(uhr.getDelta(), .05), zt = uhr.elapsedTime, jetzt = performance.now();
     for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
-    if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); blick.vy *= .92; blick.vp *= .9; }
+    if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); blick.vy *= .86; blick.vp *= .84; }
     const k = 1 - Math.pow(.001, dt);
     blick.yaw += (blick.zYaw - blick.yaw) * k; blick.pitch += (blick.zPitch - blick.pitch) * k; blick.dist += (blick.zDist - blick.dist) * k; ziel.lerp(zielZ, k);
     const yaw = blick.yaw + (RM ? 0 : gyro.x * .18 + Math.sin(zt * .13) * (cfg.wanken ?? .003)), pitch = blick.pitch + (RM ? 0 : gyro.y * .1);
