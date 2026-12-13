@@ -3,7 +3,7 @@ import { GLTFLoader } from './lib/GLTFLoader.js';
 import { RGBELoader } from './lib/RGBELoader.js';
 import { mergeGeometries } from './lib/BufferGeometryUtils.js';
 
-const VERSION = 'M2 v1.6';
+const VERSION = 'M2 v1.7.3';
 const $ = s => document.querySelector(s);
 $('#ver').textContent = VERSION;
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,7 +12,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const LOG = JSON.parse(localStorage.getItem('uhrmacher_log') || '[]');
 function log(t) { LOG.push(new Date().toISOString().slice(11, 19) + ' ' + t); while (LOG.length > 300) LOG.shift(); localStorage.setItem('uhrmacher_log', JSON.stringify(LOG)); }
 addEventListener('error', e => log('FEHLER ' + e.message));
-const AENDERUNGEN = ['M2 v1.6 (08.12.2026): Kapitel 1 Federschloss neu bedienbar: Knauf antippen öffnet große Drehscheibe, Knöpfe „zurück“/„wie die Uhr“ oder Kreiswischen, eingegebene Zahlen stehen sichtbar darunter, dann „Schublade ziehen“; falsch = von vorn. Tipps klarer. Zettel des Vaters in beiden Zeiten sichtbar, Text bleibt auf der Schloss-Scheibe. Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Spur zum Federschloss (Ziffernring, heute 3/5/7 blank gegriffen; Zettel des Vaters in 1889), Knauf per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus-Schnitzfarbe + Höhenfeld, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff Prolog und Kapitel 1.', 'M2 v0.9.9 (07.12.2026): Tischschnitzerei als echtes Relief, Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Tisch neu geschnitzt (Akanthus-Fries mit Normalen-/AO-Karte, Karnies- und Perlstabprofile, geschweifte Schürze, Eck-Rosetten, fein gedrechselte Beine), Glocke als gealterte Bronze.', 'M2 v0.9.7 (07.12.2026): kein Flimmern mehr (Lichtkegel, Kamera-Wiegen), Überdrehen der Kurbel wird gezählt, Handy schneller.', 'M2 v0.9.6 (06.12.2026): Tisch mit sichtbaren gedrechselten Beinen und Schnitzzarge, Dielenboden mit Perserteppich, Startansicht weiter weg; weniger Draw-Calls.', 'M2 v0.9.5 (06.12.2026): Kulisse heller: Werkstatt-Foto als Basis, eigene Regale in jeder Blickrichtung davor; Glasbrechung ruhiger und billiger, Glocke matter bronzen, Handy schneller (kleinere Schattenkarte).', 'M2 v0.9.4 (06.12.2026): eigene Werkstatt-Kulisse (Werkbank, Regale mit Uhrenteilen, Fenster, Balken; 1889 sonnig, heute abgedeckt und dämmrig), Pendelglas mit leichter Brechung (heute verstaubt mit Sprung), Glocke aus echter Bronze, heute deutlicher gealtert: Rost am Stahl, Grünspan, Spinnweben, Messingschild abgeschraubt.', 'M2 v0.9.3 (06.12.2026): Messing satter und dunkler, Glanz über Spiegelung statt Leuchtschleier (Bloom nur noch für echte Lichtquellen), Inschrift am Glockenstuhl als gravierte Vergoldung, Werkstatt-Kulisse ruhiger, Staub heute weniger grau.', 'M2 v0.9.2 (06.12.2026): Leuchtschleier um Messing reduziert (Bloom), Lampenflackern entfernt, Auflösung wechselt nur noch selten.', 'M2 v0.9.1 (06.12.2026): Kontaktschatten, warmes Licht im Werk und Pendelfenster, Glas mit Spiegelung (heute verstaubt), glänzende Emaille, schwere Tür-/Schubladen-/Klappenbewegung, Pendel läuft ohne Sprung an, Staub mit Wischspuren und Holzrisse heute, dynamische Auflösung.', 'M2 v0.9 (06.12.2026): Turmuhr-Zwickel als feine Akanthus-Schnitzerei (Höhenfeld, Lappen, Rippen, Adern, eingerollte Spitzen); Zeitwechsel weich überblendet; heute Staub auf Oberflächen und in Fugen, Grünspan im Messing, stumpfer Lack.', 'M2 v0.8.2 (06.12.2026): Turmuhr: achteckige Glockenhaube mit Gesims, Messinggraten, Gauben mit Zifferblatt, Laterne, Messingspitze und Wetterfahne; geschnitzte Zwickel mit Volute, Akanthus, Ahorn-Ader und Messing-Palmette; gerändelter Messingknauf mit Patina, gedrechselte Kurbel mit Holzgriff, gefalteter Brief mit Tinte und Siegelrest; Holz mit Farb-/Glanzvariation je Bauteil.', 'M2 v0.8.1 (06.12.2026): Turmuhr neu gebaut: gerade Nussbaum-Maserung (PBR), Profilleisten, Füllungen, Kanneluren, Messingbeschläge, Räderwerk mit Trieben und Steigrad, Glockenstuhl mit Docken, geschweifte Haube, Emaille-Zifferblatt mit Ornament-Zeigern, detaillierte Messingfigur, Patina/Kantenabrieb; eigene Glocken- und Pendeltöne (PD).', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
+const AENDERUNGEN = ['M2 v1.7.3 (12.12.2026): Im Hochformat liegt das Bild etwas weiter links, damit nichts Wichtiges unter dem Zeitrad verschwindet; Zeitrad fängt keine Tipps neben sich mehr ab.', 'M2 v1.7.2 (11.12.2026): Klopfen gibt auch ohne Ton eine Textrückmeldung, kleine Teile in Kapitel 1 leichter zu treffen, ausgeblendete Einführungskarte schluckt keine Tipps mehr.', 'M2 v1.7.1 (09.12.2026): deutlichere Rückmeldungen – falsche Einstellung an Rätseln wird gemeldet, eingesetzte Teile zeigt die Kamera.', 'M2 v1.7 (09.12.2026): Bedienung nach Spieldesign-Leitfaden: jeder Tipp zeigt einen Ring (auch ins Leere), kleine Teile lassen sich leichter treffen, Knöpfe mind. 44 px, Tipp-Knopf leuchtet schon nach 25 s Stillstand, dritter Tipp als „Lösung“ gekennzeichnet, Einführung verdeckt das Menü nicht mehr, Lade-Wächter statt ewigem „lade …“.', 'M2 v1.6 (08.12.2026): Kapitel 1 Federschloss neu bedienbar: Knauf antippen öffnet große Drehscheibe, Knöpfe „zurück“/„wie die Uhr“ oder Kreiswischen, eingegebene Zahlen stehen sichtbar darunter, dann „Schublade ziehen“; falsch = von vorn. Tipps klarer. Zettel des Vaters in beiden Zeiten sichtbar, Text bleibt auf der Schloss-Scheibe. Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Spur zum Federschloss (Ziffernring, heute 3/5/7 blank gegriffen; Zettel des Vaters in 1889), Knauf per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus-Schnitzfarbe + Höhenfeld, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff Prolog und Kapitel 1.', 'M2 v0.9.9 (07.12.2026): Tischschnitzerei als echtes Relief, Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Tisch neu geschnitzt (Akanthus-Fries mit Normalen-/AO-Karte, Karnies- und Perlstabprofile, geschweifte Schürze, Eck-Rosetten, fein gedrechselte Beine), Glocke als gealterte Bronze.', 'M2 v0.9.7 (07.12.2026): kein Flimmern mehr (Lichtkegel, Kamera-Wiegen), Überdrehen der Kurbel wird gezählt, Handy schneller.', 'M2 v0.9.6 (06.12.2026): Tisch mit sichtbaren gedrechselten Beinen und Schnitzzarge, Dielenboden mit Perserteppich, Startansicht weiter weg; weniger Draw-Calls.', 'M2 v0.9.5 (06.12.2026): Kulisse heller: Werkstatt-Foto als Basis, eigene Regale in jeder Blickrichtung davor; Glasbrechung ruhiger und billiger, Glocke matter bronzen, Handy schneller (kleinere Schattenkarte).', 'M2 v0.9.4 (06.12.2026): eigene Werkstatt-Kulisse (Werkbank, Regale mit Uhrenteilen, Fenster, Balken; 1889 sonnig, heute abgedeckt und dämmrig), Pendelglas mit leichter Brechung (heute verstaubt mit Sprung), Glocke aus echter Bronze, heute deutlicher gealtert: Rost am Stahl, Grünspan, Spinnweben, Messingschild abgeschraubt.', 'M2 v0.9.3 (06.12.2026): Messing satter und dunkler, Glanz über Spiegelung statt Leuchtschleier (Bloom nur noch für echte Lichtquellen), Inschrift am Glockenstuhl als gravierte Vergoldung, Werkstatt-Kulisse ruhiger, Staub heute weniger grau.', 'M2 v0.9.2 (06.12.2026): Leuchtschleier um Messing reduziert (Bloom), Lampenflackern entfernt, Auflösung wechselt nur noch selten.', 'M2 v0.9.1 (06.12.2026): Kontaktschatten, warmes Licht im Werk und Pendelfenster, Glas mit Spiegelung (heute verstaubt), glänzende Emaille, schwere Tür-/Schubladen-/Klappenbewegung, Pendel läuft ohne Sprung an, Staub mit Wischspuren und Holzrisse heute, dynamische Auflösung.', 'M2 v0.9 (06.12.2026): Turmuhr-Zwickel als feine Akanthus-Schnitzerei (Höhenfeld, Lappen, Rippen, Adern, eingerollte Spitzen); Zeitwechsel weich überblendet; heute Staub auf Oberflächen und in Fugen, Grünspan im Messing, stumpfer Lack.', 'M2 v0.8.2 (06.12.2026): Turmuhr: achteckige Glockenhaube mit Gesims, Messinggraten, Gauben mit Zifferblatt, Laterne, Messingspitze und Wetterfahne; geschnitzte Zwickel mit Volute, Akanthus, Ahorn-Ader und Messing-Palmette; gerändelter Messingknauf mit Patina, gedrechselte Kurbel mit Holzgriff, gefalteter Brief mit Tinte und Siegelrest; Holz mit Farb-/Glanzvariation je Bauteil.', 'M2 v0.8.1 (06.12.2026): Turmuhr neu gebaut: gerade Nussbaum-Maserung (PBR), Profilleisten, Füllungen, Kanneluren, Messingbeschläge, Räderwerk mit Trieben und Steigrad, Glockenstuhl mit Docken, geschweifte Haube, Emaille-Zifferblatt mit Ornament-Zeigern, detaillierte Messingfigur, Patina/Kantenabrieb; eigene Glocken- und Pendeltöne (PD).', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
 if (localStorage.getItem('uhrmacher_ver') !== VERSION) { log('Neue Version ' + VERSION + ': ' + AENDERUNGEN[0]); localStorage.setItem('uhrmacher_ver', VERSION); }
 // Logbuch ansehen: Versionsmarke antippen
 $('#ver').addEventListener('click', () => { const b = $('#logbuch'); b.classList.toggle('an'); b.textContent = AENDERUNGEN.join('\n') + '\n\n— Logbuch —\n' + LOG.slice(-80).reverse().join('\n'); });
@@ -39,7 +39,7 @@ function kulissenBild(ks, alt) {   // v1.1: Werkstatt Königsberg 1889 als gebog
   const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: kt, side: THREE.BackSide, color: alt ? 0x3c3e44 : 0x9a8268, fog: false })); m.position.y = 3.4; ks.add(m); return true; }
 scene.background = new THREE.Color(0x020203);
 scene.fog = new THREE.FogExp2(0x020203, 0.055);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.2, 100);
 
 // ---------- Umgebung für Spiegelungen (warme Lampe, kühles Fenster) ----------
 function baueUmgebung() {
@@ -165,7 +165,7 @@ let skal = 1, langsam = 0, schnell = 0;   // dynamische Auflösung (0,55–1), a
 function groesse() {
   const w = innerWidth, h = innerHeight, DPR = DPR0 * skal;
   renderer.setPixelRatio(DPR); renderer.setSize(w, h, false);
-  camera.aspect = w / h; camera.fov = w < h ? 36 : 25; camera.updateProjectionMatrix();
+  camera.aspect = w / h; camera.fov = w < h ? 36 : 25; if (w < h) camera.setViewOffset(w, h, 40, 0, w, h); else camera.clearViewOffset(); camera.updateProjectionMatrix();   // 12.12.: Bild weg vom Zeitrad
   rtMain?.dispose(); rtA?.dispose(); rtB?.dispose();
   rtMain = new THREE.WebGLRenderTarget(w * DPR, h * DPR, { ...rtOpt, samples: 4 });
   const bw = Math.max(1, (w * DPR) >> 2), bh = Math.max(1, (h * DPR) >> 2);
@@ -363,7 +363,7 @@ scene.add(new THREE.HemisphereLight(0x302820, 0x050403, .12));
 const fuell = new THREE.DirectionalLight(0xffd8b0, .22); fuell.position.set(5, 2.5, 7); scene.add(fuell);
 // Kontaktschatten: weicher dunkler Fleck direkt unter dem Sockel
 { const t = canvasTex(256, 256, (g, w, h) => { const r = g.createRadialGradient(w / 2, h / 2, w * .18, w / 2, h / 2, w * .5); r.addColorStop(0, 'rgba(0,0,0,.85)'); r.addColorStop(.55, 'rgba(0,0,0,.45)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, w, h); });
-  const ks = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 2.7), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, opacity: .8 }));
+  const ks = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 2.7), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8, opacity: .8 }));
   ks.rotation.x = -Math.PI / 2; ks.position.y = .004; ks.renderOrder = 1; ks.raycast = () => { }; scene.add(ks); }
 // Warmes Licht im Inneren (Pendelfenster, Räderwerk): Tiefe statt schwarzer Höhle, ohne Schatten (billig)
 const innenL = new THREE.PointLight(0xffa860, .06, 1.9, 2); innenL.position.set(-.15, 2.0, .25); scene.add(innenL);
@@ -1064,7 +1064,12 @@ const schlossEl = document.createElement('div'); schlossEl.id = 'schloss';
   schlossEl.addEventListener('pointerdown', e => { if (e.target === schlossEl) schlossZu(); });
   karte.addEventListener('pointerdown', e => e.stopPropagation());
   schlossEl.querySelector('.x').onclick = schlossZu;
-  schlossEl.querySelectorAll('.knoepfe button').forEach(b => b.onclick = () => { knaufKette = knaufKette.then(() => knaufSchritt(+b.dataset.d)).then(speichern); });
+  schlossEl.querySelectorAll('.knoepfe button').forEach(b => {   // v1.7: Tippen = ein Schritt, Gedrückthalten = weiterdrehen
+    const schritt = () => { knaufKette = knaufKette.then(() => knaufSchritt(+b.dataset.d)).then(speichern); };
+    let haltT = null, wiederT = null, gehalten = false; const stop = () => { clearTimeout(haltT); clearInterval(wiederT); haltT = wiederT = null; };
+    b.addEventListener('pointerdown', () => { gehalten = false; stop(); haltT = setTimeout(() => { gehalten = true; schritt(); wiederT = setInterval(schritt, 380); }, 450); });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, stop));
+    b.onclick = () => { if (gehalten) { gehalten = false; return; } schritt(); }; });
   schlossEl.querySelector('.ziehen').onclick = () => { knaufKette = knaufKette.then(schlossZiehen); };
   schlossEl.querySelector('.loesch').onclick = () => { S.eingabe = []; S.rast = 0; schlossRichtung = 0; speichern(); schlossZeigen(); schlossMeldung('Eingabe gelöscht.'); };
   schlossEl.querySelector('.hilfe').onclick = () => schlossMeldung('Wie bei einem Tresor: drehen, bis die Zahl oben an der Marke steht, dann andersherum drehen – damit ist sie gemerkt. Drei Zahlen, dann ziehen. Welche Zahlen und Richtungen, verrät das Haus selbst.');
@@ -1099,10 +1104,13 @@ function schlossAuf() {
 }
 function schlossZu() { schlossEl.classList.remove('an'); }
 
+const NAH = [[0,0],[12,0],[-12,0],[0,12],[0,-12],[20,0],[-20,0],[0,20],[0,-20],[15,15],[-15,15],[15,-15],[-15,-15]];
 async function tippen(x, y) {
   if (!pendel || busy || zustand === 'ende') return;
   if ($('#brief').classList.contains('an')) { briefZu(); return; }
-  const hit = treffer(x, y);
+  let hit; const wichtig = [...(S.fach ? [kurbel, brief].filter(o => o && o.visible && o.parent === lade) : []), ...(S.tuer && !S.rad && radAblage && radAblage.visible ? [radAblage] : [])];   // v1.7.2: auch Ersatzrad   // kleine Teile in der Schublade zuerst (Trefffläche ~44 px)
+  if (wichtig.length) for (const [dx, dy] of NAH) { maus.set((x + dx) / innerWidth * 2 - 1, -((y + dy) / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera); hit = ray.intersectObjects(wichtig, true)[0]; if (hit) break; }
+  if (!hit) for (const [dx, dy] of NAH) { hit = treffer(x + dx, y + dy); if (hit) break; }
   if (!hit) { gewaehlt = null; invZeigen(); return; }
   const n = hit.object.name; log('Tipp ' + n); letzteAktion = performance.now(); faden = FADEN(n);
   busy = true; try { await handle(n, hit.object, hit.point); } finally { busy = false; }
@@ -1149,7 +1157,8 @@ async function handle(n, o, punkt) {
     ton('schluessel', .7, 1.1); const p0 = radAblage.position.clone(), q0 = radAblage.quaternion.clone(), p1 = radHeil.position.clone();
     await tween(1.6, t => { radAblage.position.lerpVectors(p0, p1, t).y += Math.sin(t * Math.PI) * .5; radAblage.quaternion.slerpQuaternions(q0, radHeil.quaternion, t); });
     ton('ratsche', .9, 1); ton('schloss', .5, 1.3, .1); S.rad = true; radHeil.visible = true; radBruch.visible = false; radAblage.visible = false; radAblage.position.copy(p0); radAblage.quaternion.copy(q0);
-    geloest('rad', 'Das Rad sitzt. In dieser Zeit und in Deiner.'); await pruefeFinale(); return;
+    blick.zYaw = .9; blick.zDist = Math.min(blick.zDist, 5); zucke(radHeil, .004);   // v1.7.1: Blick aufs Werk, damit man das eingesetzte Rad sieht
+    geloest('rad', 'Das Rad wandert ins Werk und sitzt – die Schale ist leer. Es bleibt eingesetzt, in dieser Zeit und in Deiner.'); await pruefeFinale(); return;
   }
   if (/^M_rad|^E_innen/.test(n) && S.tuer) { ton('klopf', .25, 1.7); return; }
   // --- Faden C: Federschloss ---
@@ -1246,7 +1255,7 @@ setInterval(() => { if (TIPPBOX.an && hinweisZiel && !Object.values(offeneZiele(
 function hinweis() {
   const z = offeneZiele(); const ziel_ = z[faden] || z.finale || z.pendel || z.werk || z.schloss; if (!ziel_) return;
   if (hinweisZiel !== ziel_) { hinweisZiel = ziel_; hinweisStufe = 0; }
-  const h = HINWEISE[ziel_]; TIPPBOX.zeigen('Tipp ' + (Math.min(hinweisStufe, 2) + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
+  const h = HINWEISE[ziel_]; TIPPBOX.zeigen(hinweisStufe >= 2 ? 'Tipp 3 von 3 · Lösung' : 'Tipp ' + (hinweisStufe + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
 }
 let meldT; function melde(t, dauer = Math.max(4600, t.length * 75)) { const m = $('#meldung'); m.textContent = t; m.classList.add('an'); clearTimeout(meldT); meldT = setTimeout(() => m.classList.remove('an'), dauer); }
 
@@ -1257,6 +1266,7 @@ const uhr = new THREE.Clock(); let fpsN = 0, fpsT = 0, tickHalb = 0;
 let letzteZeit = 0; const uhr2 = j => { const d = letzteZeit ? Math.min(.25, (j - letzteZeit) / 1000) : 0; letzteZeit = j; return d; };
 function schleife() {
   requestAnimationFrame(schleife);
+  if (window.__ruhe) return;   // nur Testwerkzeug (Software-Rendering ~1 fps): Bild kurz anhalten, damit ein Tipp sofort ankommt
   let dt = Math.min(uhr.getDelta(), .05); const zt = uhr.elapsedTime, jetzt = performance.now();
   if (window.__probe?.dtFest) dt = window.__probe.dtFest;
   for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
@@ -1294,7 +1304,7 @@ function schleife() {
     ablageMat.opacity = THREE.MathUtils.smoothstep(v, .4, .75); radAblage.visible = !S.rad && ablageMat.opacity > .01;
     zeitDetailsStellen(v); glasBrechung(v);
   }
-  if (performance.now() - letzteAktion > 90000 && !S.fertig) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
+  if (performance.now() - letzteAktion > 25000 && !S.fertig) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
   renderer.setRenderTarget(rtMain); renderer.render(scene, camera);
   if (window.__probe) window.__probe.calls = renderer.info.render.calls, window.__probe.tris = renderer.info.render.triangles;
   pHell.m.uniforms.t.value = rtMain.texture; renderer.setRenderTarget(rtA); renderer.render(pHell.s, quadCam);

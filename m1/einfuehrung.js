@@ -11,19 +11,19 @@
       { id: 'zoomrein', titel: 'Näher heran', text: 'Zwei Finger auf den Bildschirm legen und auseinanderziehen. Am Mac: Mausrad.', hand: 'spreiz' },
       { id: 'zoomraus', titel: 'Wieder zurück', text: 'Zwei Finger zusammenziehen – die Ansicht fährt zurück zur Mitte.', hand: 'kneif' },
       { id: 'schieben', titel: 'Verschieben', text: 'Nah dran: zwei Finger gemeinsam in eine Richtung schieben.', hand: 'schieb' },
-      { id: 'tippen', titel: 'Benutzen', text: 'Antippen öffnet, nimmt oder dreht. Glühbirne unten links = Tipp, Haus oben links = Menü, Rad rechts = Zeit (1889 ↔ heute).', hand: 'tipp', knopf: 'Los geht’s' }
+      { id: 'tippen', titel: 'Benutzen', text: 'Antippen öffnet, nimmt oder dreht. Glühbirne unten links = Tipp, Haus oben links = Menü, Rad rechts = Zeit (1889 ↔ heute), sobald es gebraucht wird.', hand: 'tipp', knopf: 'Los geht’s' }
     ]
   }, window.EINF || {});
 
   const css = `#einf{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:0;transition:opacity .4s}
-#einf.an{opacity:1}
-#einf .k{pointer-events:auto;position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 18px);transform:translate(-50%,-14px);width:min(380px,90vw);padding:14px 18px 12px;border-radius:24px;background:rgba(20,23,29,.8);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid #ffffff1c;box-shadow:0 14px 44px #000a;color:#f3dfae;text-align:center;transition:transform .5s cubic-bezier(.2,1.35,.3,1)}
+#einf.an{opacity:1}#einf:not(.an) .k{pointer-events:none}
+#einf .k{pointer-events:auto;position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 74px);transform:translate(-50%,-14px);width:min(380px,90vw);padding:14px 18px 12px;border-radius:24px;background:rgba(20,23,29,.8);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid #ffffff1c;box-shadow:0 14px 44px #000a;color:#f3dfae;text-align:center;transition:transform .5s cubic-bezier(.2,1.35,.3,1)}
 #einf.an .k{transform:translate(-50%,0)}
 #einf h4{margin:0 0 4px;font:italic 19px Georgia,serif;color:#e8c77a;letter-spacing:.03em;text-transform:none}
 #einf p{margin:0;font:15px/1.4 Georgia,serif;text-transform:none;letter-spacing:0}
 #einf .pkt{display:flex;gap:6px;justify-content:center;margin:10px 0 6px}#einf .pkt i{width:7px;height:7px;border-radius:50%;background:#e8c77a33;transition:background .3s,transform .3s}#einf .pkt i.v{background:#e8c77a}#einf .pkt i.a{transform:scale(1.5);background:#ffe6a8}
 #einf .z{display:flex;justify-content:space-between;align-items:center;gap:8px}
-#einf button{font:13px Georgia,serif;color:#c9b38a;background:transparent;border:1px solid #ffffff22;border-radius:16px;padding:7px 14px;letter-spacing:0;cursor:pointer}
+#einf button{font:14px Georgia,serif;color:#c9b38a;background:transparent;border:1px solid #ffffff22;border-radius:22px;padding:7px 16px;min-height:44px;min-width:44px;letter-spacing:0;cursor:pointer}
 #einf button.haupt{color:#1a1206;background:#e8c77a;border-color:#e8c77a;font-size:15px;padding:9px 20px}
 #einf .ok{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:24px;background:rgba(40,60,30,.85);font:italic 20px Georgia,serif;color:#e8ffd0;opacity:0;transition:opacity .25s;pointer-events:none}#einf .ok.an{opacity:1}
 #einf .hand{position:absolute;left:50%;top:56%;width:0;height:0}
@@ -62,7 +62,7 @@
     el.querySelector('h4').textContent = s.titel; el.querySelector('p').textContent = s.text;
     el.querySelector('.hand').innerHTML = (RM ? HAND_RM : HAENDE)[s.hand] || '';
     el.querySelectorAll('.pkt i').forEach((p, k) => { p.className = k < i ? 'v' : k === i ? 'a' : ''; });
-    const w = el.querySelector('.weiter'); w.textContent = s.knopf || 'Weiter'; w.classList.toggle('haupt', !!s.knopf);
+    const w = el.querySelector('.weiter'); w.textContent = s.knopf || 'Weiter'; w.classList.toggle('haupt', true);
     window.__einf = { schritt: s.id, nr: i };
   }
   function geschafft() {
@@ -100,4 +100,31 @@
     const k = document.querySelector(CFG.startKnopf);
     if (k) k.addEventListener('click', () => { if (!localStorage.getItem(CFG.schluessel)) setTimeout(zeigen, 1400); });
   });
+
+  // ---------- Hilfsschicht (v2, 09.12.2026, Leitfaden-Prüfung) ----------
+  // 1) Tipp-Ring: jeder Tipp auf die Szene zeigt sofort einen Ring (auch ins Leere: „angekommen, aber nichts da“).
+  // 2) Treffflächen: Knöpfe mind. 44 px.  3) Lade-Wächter: kein ewiges „lade …“.
+  const css2 = `.tring{position:fixed;z-index:4;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2px solid #ffe6a8cc;box-shadow:0 0 14px #ffe6a866;pointer-events:none;animation:tring .55s ease-out forwards}
+@keyframes tring{0%{transform:scale(.35);opacity:1}100%{transform:scale(1.25);opacity:0}}
+@media (prefers-reduced-motion:reduce){.tring{animation:tringRM .5s linear forwards}@keyframes tringRM{0%{opacity:.9}100%{opacity:0}}}
+#kapwahl a{min-height:44px;line-height:24px}#neu,#weiter{min-height:44px}#ver{padding:12px 4px 12px 14px!important;top:env(safe-area-inset-top)!important}
+#zeit::before{content:'';position:absolute;inset:-30px -2px}#zeit b{pointer-events:auto!important;padding:14px 4px;cursor:pointer}
+#schloss .knoepfe button,#schloss .klein button,#schloss .ziehen,#schloss .x{min-height:44px;min-width:44px}
+#ladefehler{margin-top:8px;font:13px Georgia,serif;color:#e8c77a;text-align:center;max-width:86vw}#ladefehler button{margin-top:10px;font-size:15px;padding:10px 26px;min-height:44px}`;
+  const st2 = document.createElement('style'); st2.textContent = css2; (document.head || document.documentElement).appendChild(st2);
+  const tp = new Map();
+  let mehr = false;
+  addEventListener('pointerdown', e => { if (e.target.tagName === 'CANVAS') { if (!tp.size) mehr = false; tp.set(e.pointerId, { x: e.clientX, y: e.clientY, t: e.timeStamp }); if (tp.size > 1) mehr = true; } }, true);
+  addEventListener('pointerup', e => { const z = tp.get(e.pointerId); tp.delete(e.pointerId); if (!z || e.target.tagName !== 'CANVAS' || tp.size || mehr) return;
+    if (Math.hypot(e.clientX - z.x, e.clientY - z.y) > 12 || e.timeStamp - z.t > 700) return;
+    const r = document.createElement('div'); r.className = 'tring'; r.style.left = e.clientX + 'px'; r.style.top = e.clientY + 'px'; document.body.appendChild(r); setTimeout(() => r.remove(), 700); }, true);
+  addEventListener('pointercancel', e => tp.delete(e.pointerId), true);
+  let ladeGrund = '';
+  const ladeFehler = grund => { const k = document.querySelector('#start'), t = document.querySelector('#titel');
+    if (!k || !k.disabled || !t || t.classList.contains('weg') || document.querySelector('#ladefehler')) return;
+    const d = document.createElement('div'); d.id = 'ladefehler'; d.innerHTML = 'Das Laden hängt' + (grund ? ' (' + String(grund).slice(0, 90).replace(/</g, '') + ')' : '') + '.<br><button>Neu laden</button>';
+    d.querySelector('button').onclick = () => location.reload(); k.after(d); try { window.LOG?.('Lade-Wächter: ' + grund); } catch (e) { } };
+  addEventListener('error', e => { if (e.message) { ladeGrund = e.message; setTimeout(() => ladeFehler(ladeGrund), 1500); } });
+  addEventListener('unhandledrejection', e => { ladeGrund = e.reason?.message || String(e.reason || 'Fehler'); setTimeout(() => ladeFehler(ladeGrund), 1500); });
+  addEventListener('load', () => setTimeout(() => ladeFehler(ladeGrund || 'dauert über 40 s'), 40000));
 })();

@@ -1,8 +1,8 @@
 // Kapitel 3 „Das Automatenkabinett in Wien“ – Schreibender Automat: Programmieren mit Nockenscheiben.
 import { kapitel, THREE, canvasTex, RM, mergeGeometries } from './kern.js';
 
-const VERSION = 'K3 v2.3';
-const AENDERUNGEN = ['K3 v2.3 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K3 v2.2 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K3 v2.1 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K3 v2.0 (07.12.2026): Perückenrand an den Wangen als weicher Bogen, Scheitelhöcker entfernt, Hals im Kinnton der Fototextur, Halsschrauben entfernt.', 'K3 v1.9 (07.12.2026): Hals tailliert und fließend in den Kiefer, Schatten unter dem Kinn; Perücke mit Wandstärke, runder Kante, höherem Toupet und Schläfenrollen.', 'K3 v1.8 (07.12.2026): Gesicht nahtlos überblendet, Hals im Porzellanton, braune Augen tiefer, Perücke mit Strähnen-Normalkarte.', 'K3 v1.7 (07.12.2026): Porzellangesicht nach KI-Vorlage (Gemini) projiziert, KI-Texturen (Nussbaum, Brokat, Parkett, Teppich), Kabinett-Kulisse als Bild.', 'K3 v1.6 (07.12.2026): modellierte Lippen, Wangenröte, Biskuit mit Eigenwärme, kein Schattenstreifen am Haaransatz.', 'K3 v1.5 (07.12.2026): Gesicht modelliert (weicher Nasenrücken, Nasenflügel, Philtrum), Hals mit Übergang, sauberer Haaransatz, iPhone schärfer.', 'K3 v1.4 (07.12.2026): Brauen deutlich gemalt (feinerer Kopf), weiche Perücke mit runden Locken.', 'K3 v1.3 (06.12.2026): Weste aus Seidenbrokat mit Goldranken, kräftigere Brauen.', 'K3 v1.2 (06.12.2026): Figur weicher: Perückenkante unter der Haut, Jabot als fallender Spitzenstoff, schlanke Manschetten, linke Hand liegt auf dem Pult, Brauen/Lidstrich, Oberlider mit Wimpernkante, leichtes Lächeln, wärmerer Biskuitton.', 'K3 v1.1 (06.12.2026): neue Figur (modelliertes Biskuitgesicht mit Bemalung, Glasaugen, Perücke mit Locken und Zopfschleife, Samtrock mit Falten, Jabot, Spitzenmanschetten, Messing-Gelenkringe, gegliederte Finger), Pult-Schnitzerei, Kabinett-Tisch + Parkett, Dreiviertel-Startansicht.', 'K3 v1.0 (06.12.2026): Kapitel 3 „Automatenkabinett Wien“ spielbar: Schreibautomat (Blender, AO-Bake) mit Porzellankopf und schreibendem Arm (berechnete Gelenke), vier Nockenscheiben mit Buchstaben, Fühlhebel, Tintenfass, Rückwand, Musterblatt; Kulisse Museum (Poly Haven, CC0), Musik Beethoven „Für Elise“ (PD).'];
+const VERSION = 'K3 v2.5';
+const AENDERUNGEN = ['K3 v2.5 (12.12.2026): Die Meldung zu den Nockenscheiben bleibt länger stehen. Der Lösungs-Tipp zur Rückwand dreht die Kamera nach hinten. Hält man den Schlüssel an die falsche Stelle, dreht die Kamera zum Schlüsselloch und ein Ring markiert es. Der Schlüssel unter der angehobenen Unterlage lässt sich jetzt nehmen (Papier und Unterlage fangen den Tipp nicht mehr ab); beim Drehen der Scheiben steht das ganze gelesene Wort in der Meldung; der Hebel vorn rechts lässt sich leichter treffen; ein gewählter Schlüssel sagt, wo er nicht passt; Aufziehen meldet den Federstand. Im Hochformat liegt nichts Wichtiges mehr unter dem Zeitrad. Der Lösungs-Tipp (3 von 3) fährt zum gesuchten Teil und markiert es mit einem Leuchtring.', 'K3 v2.4 (09.12.2026): Bedienung nach Spieldesign-Leitfaden: jeder Tipp zeigt einen Ring (auch ins Leere), kleine Teile lassen sich leichter treffen, Knöpfe mind. 44 px, Tipp-Knopf leuchtet schon nach 25 s Stillstand, dritter Tipp als „Lösung“ gekennzeichnet, Einführung verdeckt das Menü nicht mehr, Lade-Wächter statt ewigem „lade …“.', 'K3 v2.3 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K3 v2.2 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K3 v2.1 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K3 v2.0 (07.12.2026): Perückenrand an den Wangen als weicher Bogen, Scheitelhöcker entfernt, Hals im Kinnton der Fototextur, Halsschrauben entfernt.', 'K3 v1.9 (07.12.2026): Hals tailliert und fließend in den Kiefer, Schatten unter dem Kinn; Perücke mit Wandstärke, runder Kante, höherem Toupet und Schläfenrollen.', 'K3 v1.8 (07.12.2026): Gesicht nahtlos überblendet, Hals im Porzellanton, braune Augen tiefer, Perücke mit Strähnen-Normalkarte.', 'K3 v1.7 (07.12.2026): Porzellangesicht nach KI-Vorlage (Gemini) projiziert, KI-Texturen (Nussbaum, Brokat, Parkett, Teppich), Kabinett-Kulisse als Bild.', 'K3 v1.6 (07.12.2026): modellierte Lippen, Wangenröte, Biskuit mit Eigenwärme, kein Schattenstreifen am Haaransatz.', 'K3 v1.5 (07.12.2026): Gesicht modelliert (weicher Nasenrücken, Nasenflügel, Philtrum), Hals mit Übergang, sauberer Haaransatz, iPhone schärfer.', 'K3 v1.4 (07.12.2026): Brauen deutlich gemalt (feinerer Kopf), weiche Perücke mit runden Locken.', 'K3 v1.3 (06.12.2026): Weste aus Seidenbrokat mit Goldranken, kräftigere Brauen.', 'K3 v1.2 (06.12.2026): Figur weicher: Perückenkante unter der Haut, Jabot als fallender Spitzenstoff, schlanke Manschetten, linke Hand liegt auf dem Pult, Brauen/Lidstrich, Oberlider mit Wimpernkante, leichtes Lächeln, wärmerer Biskuitton.', 'K3 v1.1 (06.12.2026): neue Figur (modelliertes Biskuitgesicht mit Bemalung, Glasaugen, Perücke mit Locken und Zopfschleife, Samtrock mit Falten, Jabot, Spitzenmanschetten, Messing-Gelenkringe, gegliederte Finger), Pult-Schnitzerei, Kabinett-Tisch + Parkett, Dreiviertel-Startansicht.', 'K3 v1.0 (06.12.2026): Kapitel 3 „Automatenkabinett Wien“ spielbar: Schreibautomat (Blender, AO-Bake) mit Porzellankopf und schreibendem Arm (berechnete Gelenke), vier Nockenscheiben mit Buchstaben, Fühlhebel, Tintenfass, Rückwand, Musterblatt; Kulisse Museum (Poly Haven, CC0), Musik Beethoven „Für Elise“ (PD).'];
 
 // Nockenscheiben: 8 Buchstaben je Scheibe; geschrieben wird, was der Fühlhebel GEGENÜBER der Marke liest (Index + 4)
 const NOCKEN = [['A', 'L', 'O', 'R', 'E', 'S', 'T', 'N'], ['M', 'E', 'I', 'U', 'H', 'K', 'D', 'W'], ['R', 'O', 'B', 'A', 'Z', 'F', 'G', 'P'], ['N', 'C', 'T', 'V', 'I', 'Y', 'X', 'L']];
@@ -13,9 +13,9 @@ const TINTE_X = [.12, 0, -.12], TINTE_OK = 2;
 const S0 = { rueck: false, unterlage: false, schluessel: false, steckt: false, feder: 0, versiegelt: false, tpos: 0, muster: false, probe: false, nocken: [0, 0, 0, 0], lade: false, ueber: 0 };
 
 const HINWEISE = {
-  rueck: ['Hinten am Automaten ist eine Tür.', 'Heute hat sie sich verzogen. 1889 ging sie leicht.', 'Zeitrad nach oben (1889), Automat umdrehen, Rückwand antippen. Sie bleibt offen.'],
+  rueck: ['Hinten am Automaten ist eine Tür.', 'Heute hat sie sich verzogen. 1889 ging sie leicht.', 'Zeitrad ganz nach oben (1889), dann die Rückwand antippen – die Kamera dreht dorthin, der Ring zeigt sie. Klemmt sie noch, steht das Rad nicht weit genug oben.'],
   schluessel: ['Der Automat braucht einen Aufzugsschlüssel.', 'Unter der Lederunterlage liegt heute etwas.', 'Zeitrad nach unten, Unterlage antippen, dann den Schlüssel nehmen.'],
-  aufziehen: ['Rechts am Pult ist ein Schlüsselloch.', 'Schlüssel unten wählen, dann das Loch rechts antippen. Danach aufziehen.', 'Schlüssel einsetzen und viermal drehen. Nicht weiter – Überdrehen merkt sich die Feder.'],
+  aufziehen: ['Rechts am Pult ist ein Schlüsselloch.', 'Schlüssel unten wählen, dann das Loch rechts antippen. Danach aufziehen.', 'Schlüssel unten wählen, dann das Loch an der rechten Seite des Pults antippen (die Kamera dreht dorthin, der Ring zeigt es), dann den steckenden Schlüssel viermal antippen. Nicht weiter – Überdrehen merkt sich die Feder.'],
   tinte: ['Die Tinte heute ist zu Schorf eingetrocknet.', 'In 1889 steht das Tintenfass offen. Was Du drüben verschließt, bleibt verschlossen.', 'Zeitrad nach oben (1889), den Glasdeckel des Tintenfasses antippen.'],
   tpos: ['Die Feder muss die Tinte erreichen.', 'Heute sieht man auf dem Pult einen alten Tintenring. Dort stand das Fass.', 'Zeitrad nach unten. Tintenfass antippen, bis es auf dem dunklen Ring steht (ganz links).'],
   muster: ['Ilse hat dem Automaten ein Wort aufgeschrieben.', 'Das Musterblatt rechts vorn: Jede Zeit zeigt nur eine Hälfte der Buchstaben.', 'Musterblatt antippen, Zeitrad in die Mitte: „LEBT“.'],
@@ -38,6 +38,13 @@ const SH = new THREE.Vector3(), L1 = .3, L2 = .465;
 
 function aufbauen(c) {
   T = c.teile; const S = c.S;
+  { const o = T.M_hebel; if (o && o.geometry) {   // 12.12.: Hebel leichter zu treffen (unsichtbare Hülle für den Vorrang-Strahl)
+    o.geometry.computeBoundingBox(); const bb = o.geometry.boundingBox, gr = bb.getSize(new THREE.Vector3()), m = bb.getCenter(new THREE.Vector3());
+    const h = new THREE.Mesh(new THREE.BoxGeometry(Math.max(gr.x, .05) * 1.6, Math.max(gr.y, .05) * 1.6, Math.max(gr.z, .05) * 1.6), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false }));
+    h.position.copy(m); h.name = o.name; o.add(h); } }
+  { const r = new THREE.Mesh(new THREE.CylinderGeometry(.045, .045, .008, 24), c.messing()); r.rotation.z = Math.PI / 2; r.position.set(1.064, .62, -.15); r.name = 'E_aufzugloch'; c.scene.add(r);   // 13.12.: sichtbares Schlüsselloch rechts am Pult (Rosette) + große unsichtbare Trefferfläche
+    const l = new THREE.Mesh(new THREE.BoxGeometry(.04, .01, .014), new THREE.MeshBasicMaterial({ color: 0x050403 })); l.position.y = -.003; l.name = 'E_aufzugloch'; r.add(l);
+    const h = new THREE.Mesh(new THREE.BoxGeometry(.06, .16, .16), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })); h.position.set(1.075, .62, -.15); h.name = 'E_aufzugloch'; c.scene.add(h); T.E_aufzugloch = h; }
   rueck = T.H_rueck; rueck.attach(T.M_rknopf);
   unterlage = new THREE.Group(); unterlage.position.copy(T.L_unterlage.position); c.scene.add(unterlage); unterlage.attach(T.L_unterlage); unterlage.attach(T.M_unterlage);
   // Tintenfass auf der Schiene: Schale, Glas, Tintenspiegel, Deckel wandern gemeinsam
@@ -47,7 +54,7 @@ function aufbauen(c) {
   tFlaeche = new THREE.Mesh(new THREE.CircleGeometry(.058, 32), new THREE.MeshPhysicalMaterial({ color: 0x050308, roughness: .05, clearcoat: 1, clearcoatRoughness: .02 }));
   tFlaeche.rotation.x = -Math.PI / 2; tFlaeche.position.y = .06; tFlaeche.name = 'tinte'; tinte.add(tFlaeche);
   // Alter Tintenring auf dem Pult (nur heute sichtbar) an der richtigen Stelle
-  fleck = new THREE.Mesh(new THREE.PlaneGeometry(.22, .22), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, map: canvasTex(256, 256, (g) => {
+  fleck = new THREE.Mesh(new THREE.PlaneGeometry(.22, .22), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8, map: canvasTex(256, 256, (g) => {
     const r = g.createRadialGradient(128, 128, 60, 128, 128, 120); r.addColorStop(0, 'rgba(10,6,20,0)'); r.addColorStop(.55, 'rgba(10,6,20,.55)'); r.addColorStop(.75, 'rgba(10,6,20,.8)'); r.addColorStop(1, 'rgba(10,6,20,0)'); g.fillStyle = r; g.fillRect(0, 0, 256, 256);
     for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(128 + Math.cos(i) * 110, 128 + Math.sin(i * 2) * 100, 6 + i * 2, 0, 7); g.fillStyle = 'rgba(10,6,20,.5)'; g.fill(); } }) }));
   fleck.rotation.x = -Math.PI / 2; fleck.position.set(TINTE_X[TINTE_OK], 1.0035, .15); fleck.name = 'fleck'; fleck.raycast = () => { }; c.scene.add(fleck);
@@ -56,7 +63,7 @@ function aufbauen(c) {
   // Papier mit Schreibfläche (Canvas wird beschrieben)
   const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 640; papierCtx = cv.getContext('2d'); papierTex = new THREE.CanvasTexture(cv); papierTex.colorSpace = THREE.SRGBColorSpace; papierLeeren();
   papier = new THREE.Mesh(new THREE.PlaneGeometry(.44, .275), new THREE.MeshPhysicalMaterial({ map: papierTex, roughness: .9, sheen: .3, sheenColor: 0xfff0d8, color: 0xb8ab94 }));
-  papier.rotation.x = -Math.PI / 2; papier.position.set(-.4, 1.0145, .04); papier.name = 'papier'; papier.receiveShadow = true; c.scene.add(papier);
+  papier.rotation.x = -Math.PI / 2; papier.position.set(-.4, 1.0145, .04); papier.name = 'papier'; papier.receiveShadow = true; c.scene.add(papier); unterlage.attach(papier);   // v2.5: Papier liegt auf der Unterlage und hebt sich mit ihr
   // Musterblatt rechts vorn
   muster = new THREE.Mesh(new THREE.PlaneGeometry(.26, .18), new THREE.MeshPhysicalMaterial({ roughness: .9, color: 0xa89878, map: canvasTex(512, 360, (g, w, h) => { g.fillStyle = '#e2d2ae'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(60,40,20,.5)'; g.lineWidth = 3;
     g.beginPath(); g.moveTo(20, h / 2); for (let x = 20; x < w - 20; x += 12) g.lineTo(x, h / 2 + Math.sin(x) * 6); g.stroke(); for (let i = 0; i < 4000; i++) { g.fillStyle = `rgba(90,60,20,${Math.random() * .06})`; g.fillRect(Math.random() * w, Math.random() * h, 2, 2); } }) }));
@@ -115,7 +122,7 @@ function baueSchluessel(c) {
   const vk = new THREE.Mesh(new THREE.BoxGeometry(.014, .02, .014), m); vk.position.y = -.01; g.add(vk);
   g.traverse(o => { if (o.isMesh) { o.name = 'schluessel'; o.castShadow = true; } }); return g;
 }
-function schluesselEinsetzen() { schluessel.visible = true; schluessel.position.set(1.02, .62, -.15); schluessel.rotation.set(0, 0, -Math.PI / 2); schluesselLoch = true; }
+function schluesselEinsetzen() { schluessel.visible = true; schluessel.position.set(1.07, .62, -.15); schluessel.rotation.set(0, 0, -Math.PI / 2); schluesselLoch = true; }
 function baueFeder(c) {   // Gänsekiel mit Stahlspitze; Spitze = Ende der Rechenkette (L2)
   const g = new THREE.Group(); const sp = new THREE.Mesh(new THREE.ConeGeometry(.005, .03, 8), c.stahl()); sp.position.y = -.15; sp.rotation.x = Math.PI; g.add(sp);
   const kiel = new THREE.Mesh(new THREE.CylinderGeometry(.003, .004, .2, 8), new THREE.MeshStandardMaterial({ color: 0xe8e0d0, roughness: .6 })); kiel.position.y = -.04; g.add(kiel);
@@ -190,16 +197,19 @@ function buchstabe(u0, L, t, nass) {   // Buchstabe wird mit dem Schreibfortschr
 
 async function handle(n, o, p, c) {
   const S = c.S;
+  if (c.gewaehlt === 'schluessel' && !(n === 'M_aufzug' || n === 'E_aufzugloch' || (n === 'M_beschlag' && p.x > .98))) { c.ton('klopf', .2, 2); c.zeigeAuf('E_aufzugloch', 2.6, .95, .2); c.melde('Hier passt er nicht. Das Schlüsselloch sitzt an der rechten Seite des Pults – dort, wo der Ring leuchtet. Tippe es an.'); return; }   // 13.12.: Kamera dreht zur verdeckten rechten Seite   // 12.12.: Rückmeldung statt Stille
   if (n === 'H_rueck' || n === 'M_rknopf') {
     if (S.rueck) { c.ton('knarren', .2, 1.4); return; }
-    if (!c.pastOK()) { c.ton('knarren', .4, 1.5); c.zucke(rueck, .004, 'x'); c.melde('Die Rückwand klemmt. Das Holz hat sich verzogen.'); return; }
+    if (!c.pastOK()) { c.ton('knarren', .4, 1.5); c.zucke(rueck, .004, 'x'); c.melde('Die Rückwand klemmt. Das Holz hat sich verzogen – heute geht sie nicht auf.'); return; }
     c.ton('knarren', 1, 1); await c.tween(1.9, t => rueck.rotation.y = -1.7 * t, c.schwer); S.rueck = true; c.schau([0, .65, -.3], 3.4, Math.PI, .35);
     c.geloest('rueck', 'Hinter der Rückwand: vier Nockenscheiben mit Buchstaben.'); return;
   }
+  if (n === 'papier') n = 'M_unterlage';   // v2.5: Papier deckt die Unterlage ab, Tipp darauf meint die Unterlage
+  if ((n === 'L_unterlage' || n === 'M_unterlage') && S.unterlage && !S.schluessel && c.S.zeit < .5) n = 'schluessel';   // v2.5: angehobene Unterlage verdeckt den Schlüssel nicht mehr
   if (n === 'L_unterlage' || n === 'M_unterlage') {
     if (S.unterlage) { await c.tween(.6, t => unterlage.rotation.x = -.5 * (1 - t)); S.unterlage = false; c.ton('holz', .3, 1.4); return; }
     c.ton('holz', .4, 1.2); await c.tween(.7, t => unterlage.rotation.x = -.5 * t, c.federn); S.unterlage = true;
-    c.melde(c.S.zeit < .5 && !S.schluessel ? 'Darunter liegt ein kleiner Schlüssel.' : 'Nur Staub und ein Stück Löschpapier.'); return;
+    c.melde(c.S.zeit < .5 && !S.schluessel ? 'Darunter liegt ein kleiner Schlüssel.' : S.schluessel ? 'Nur Staub und ein Stück Löschpapier.' : 'Nur Staub und ein Stück Löschpapier. Was hier heute liegt, kam erst später dazu.'); return;
   }
   if (n === 'schluessel' && !S.schluessel) {
     if (!S.unterlage || c.S.zeit > .5) return;
@@ -208,12 +218,12 @@ async function handle(n, o, p, c) {
   if (n === 'M_aufzug' || n === 'E_aufzugloch' || (n === 'schluessel' && S.steckt) || (n === 'M_beschlag' && p.x > .98)) {
     if (!S.steckt) {
       if (c.gewaehlt !== 'schluessel') { c.ton('klopf', .3, 1.6); c.melde(S.schluessel ? 'Ein Schlüsselloch. Schlüssel unten wählen.' : 'Ein Schlüsselloch mit Vierkant.'); return; }
-      S.inv = S.inv.filter(i => i !== 'schluessel'); c.gewaehlt = null; c.invZeigen(); S.steckt = true; schluesselEinsetzen(); c.ton('schluessel', 1, .9); c.geloest('einsetzen', 'Der Schlüssel sitzt.'); return;
+      S.inv = S.inv.filter(i => i !== 'schluessel'); c.gewaehlt = null; c.invZeigen(); S.steckt = true; schluesselEinsetzen(); c.ton('schluessel', 1, .9); c.geloest('einsetzen', 'Der Schlüssel sitzt im Loch. Tippe ihn an, um die Feder aufzuziehen.'); return;
     }
     if (S.feder >= 4) { if (S.ueber < 3) { S.ueber++; c.ueberdreht('K3 Schlüssel'); } c.ton('knarren', .7, .6); c.zucke(schluessel, .01, 'y'); c.melde('Die Feder knackt. Sie ist längst voll – zu weit gedreht.'); return; }
     c.ton('ratsche', .7, 1 + S.feder * .08); c.ton('ratsche', .5, 1.15 + S.feder * .08, .2);
     const r0 = schluessel.rotation.x; await c.tween(.6, t => schluessel.rotation.x = r0 + t * Math.PI); S.feder++;
-    if (S.feder === 4) c.geloest('aufziehen', 'Die Feder ist voll. Im Inneren tickt es leise.'); return;
+    if (S.feder === 4) c.geloest('aufziehen', 'Die Feder ist voll. Im Inneren tickt es leise.'); else c.melde('Die Feder spannt sich (' + S.feder + ' von 4).'); return;
   }
   if (n === 'M_tfdeckel' || ((n === 'tinte' || n === 'M_tinte') && !S.versiegelt && c.pastOK())) {
     if (S.versiegelt) { c.ton('klopf', .2, 2.2); return; }
@@ -230,7 +240,7 @@ async function handle(n, o, p, c) {
   if (n === 'M_hebel') {
     if (laeuft) return;
     c.ton('holz', .4, 1.6); const h = T.M_hebel; await c.tween(.3, t => h.rotation.z = -.5 * Math.sin(t * Math.PI));
-    if (S.feder < 4) { c.ton('feder', .4, .6); c.melde(S.feder ? 'Der Arm zuckt und sinkt zurück. Zu wenig Kraft.' : 'Nichts. Die Feder ist schlaff.'); return; }
+    if (S.feder < 4) { c.ton('feder', .4, .6); c.melde(S.feder ? 'Der Arm zuckt und sinkt zurück. Zu wenig Kraft – die Feder ist erst zu ' + S.feder + ' von 4 gespannt.' : 'Nichts. Die Feder ist schlaff.' + (S.steckt ? ' Der Schlüssel rechts am Pult zieht sie auf.' : ' Rechts am Pult ist ein Schlüsselloch.')); return; }
     const heute = S.zeit < .5, nass = heute ? S.versiegelt : true, w = wortAus(S);
     c.schau([-.3, 1.15, .1], 2.4, -.25, .55);
     await schreiben(c, w, nass);
@@ -247,7 +257,7 @@ async function handle(n, o, p, c) {
     S.nocken[k] = (S.nocken[k] + 1) % 8; c.ton('ratsche', .5, 1.4 + k * .1); const r0 = nocken[k].rotation.y;
     await c.tween(.3, t => nocken[k].rotation.y = r0 + Math.PI / 4 * t, c.federn);
     rollen[k].material.emissiveIntensity = 2.5; setTimeout(() => rollen[k].material.emissiveIntensity = 0, 500);
-    c.melde('Marke ' + NOCKEN[k][S.nocken[k]] + ' · Rolle liest ' + liest(S, k));
+    c.melde('Scheibe ' + (k + 1) + ' von unten: Marke ' + NOCKEN[k][S.nocken[k]] + ' · Rolle liest ' + liest(S, k) + ' – zusammen: „' + wortAus(S) + '“', 15000);   // v2.5: ganzes Wort zeigen
     if (wortAus(S) === WORT) c.geloest('nocken'); return;
   }
   if (n === 'uhr' && S.lade) { c.ton('glocke_lang', .7); c.ende(ENDE); return; }
@@ -279,7 +289,7 @@ kapitel({
   kulisse: { hdr: 'kulisse_kabinett', blur: .04, hell: .22, bild: 'kulisse_k3', bildHell: .42 }, teppich: [4.6, 3.4], kamera: { yaw: -.75, pitch: .14, dist: 4.4, ziel: [-.25, 1.15, 0], min: 1.6, max: 11 },
   licht: { ziel: [0, 1, 0], kontakt: [3, 2], boden: [8, 6, -3], innen: [[0, .6, -.3, .14, 1.1], [-.4, 1.5, .5, .05, 1.2]] },
   musik: 'musik_k3.m4a', toene: { schreiben: 'schreiben.wav' }, startMeldung: 'Wien, ein Automatenkabinett. Die Schreibpuppe hält die Feder seit 1889 still.',
-  hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, weiter: 'k4.html',
+  zeige: { rueck: ['H_rueck', 4, Math.PI - .4, .3], schluessel: ['L_unterlage', 3], aufziehen: ['E_aufzugloch', 2.6, .95, .2], tinte: ['M_tfdeckel', 3], tpos: ['fleck', 3], muster: ['muster', 3], probe: ['M_hebel', 3.2], nocken: ['nocke', 3], schreiben: ['M_hebel', 3.2], uhr: ['uhr', 3] }, hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, weiter: 'k4.html', wichtig: c => [...(c.S.unterlage && !c.S.schluessel && schluessel.visible ? [schluessel] : []), ...(T.M_hebel ? [T.M_hebel] : []), ...(c.S.schluessel && !c.S.steckt && T.E_aufzugloch ? [T.E_aufzugloch] : [])],
   icons: { schluessel: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="16" cy="16" r="8"/><path d="M22 22l16 16M32 32l4-4M36 36l4-4"/></svg>' },
   bilanzExtra: () => { const n = +(localStorage.getItem('uhrmacher_ueberdreht') || 0); return n ? n + '× überdreht' : 'nie überdreht'; },
   blattGelesen: (z, c) => { const b = document.querySelector('#blatt'); b.querySelector('.alt').style.opacity = 1 - THREE.MathUtils.smoothstep(z, .55, .9); b.querySelector('.frisch').style.opacity = THREE.MathUtils.smoothstep(z, .1, .45);

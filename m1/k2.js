@@ -1,8 +1,8 @@
 // Kapitel 2 „Der Spieluhren-Salon“ – Orchestrion: Ton-/Walzenrätsel. Jede Ton-Information ist auch sichtbar (Zinke schwingt + leuchtet, Stifte, Notenbild am Kammstock).
 import { kapitel, THREE, mergeGeometries, canvasTex, RM } from './kern.js';
 
-const VERSION = 'K2 v2.0';
-const AENDERUNGEN = ['K2 v2.0 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K2 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Spuren für verstimmte Zinke und Tastenschloss.', 'K2 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K2 v1.7 (07.12.2026): KI-Texturen (Gemini: Nussbaum, Mahagoni-Tisch, Messing, Samt, Parkett, Teppich), Salon-Kulisse als Bild.', 'K2 v1.6 (07.12.2026): dunkler Grund unter dem Kamm, Leistung Walze/Deckel.', 'K2 v1.5 (07.12.2026): Kamm aus blankem Federstahl, weniger Schattenwerfer, iPhone schärfer.', 'K2 v1.4 (07.12.2026): Kleinteile ohne Echtzeitschatten (weniger Draw Calls), Auflösung bis 40 % auf dem iPhone.', 'K2 v1.3 (06.12.2026): Flacker-Prüfung, Auflösungsregelung ohne Pendeln.', 'K2 v1.2 (06.12.2026): Leistung: Tisch ohne Echtzeitschatten, kleine Teile werfen keinen Schatten; Hochformat mit engerem Bildwinkel.', 'K2 v1.1 (06.12.2026): Schnitzerei (Akanthus-Füllungen, Pilaster-Ranken, Eckschuhe), Deckel-Intarsie mit Lyra, feiner Stahlkamm (32 Zähne), Bohrraster auf der Walze, Salontisch mit kannelierten Beinen + Parkett, Kamera näher.', 'K2 v1.0 (06.12.2026): Kapitel 2 „Spieluhren-Salon“ spielbar: Orchestrion (Blender, AO-Bake), Walze mit setzbaren Stiften, Stahlkamm mit 8 schwingenden Zinken, Stimmgabel mit sichtbarer Schwebung, Tastenschloss, Tempo-Regler, Sperrklinke, Deckel, Notenblatt, Vogel im Geheimfach; Kulisse Ballsaal (Poly Haven, CC0), Musik Satie Gnossienne 3 (PD).'];
+const VERSION = 'K2 v2.2';
+const AENDERUNGEN = ['K2 v2.2 (12.12.2026): Kurbel, Klinke, Starthebel, Tempo-Regler und Tasten lassen sich leichter treffen; jede Taste meldet, welche Zinke sie zupft und ob das Schloss einrastet; von weitem zoomt ein Tipp erst an die Tasten heran; Kurbel und Starthebel melden, wie weit die Feder gespannt ist; Bleigewicht und Stimmgabel leichter zu treffen; Tipps folgen dem Spielstand; die schiefe Zinke reagiert auch durch die Glasscheibe; der erste Tipp sagt, wo die Kurbel sitzt; in der Vergangenheit greift die Sperrklinke schon beim Antippen der Kurbel; der Lösungs-Tipp zeigt beim Tastenschloss jeweils die nächste Taste, ein Tipp knapp daneben zählt. Im Hochformat liegt nichts Wichtiges mehr unter dem Zeitrad. Der Lösungs-Tipp (3 von 3) fährt zum gesuchten Teil und markiert es mit einem Leuchtring.', 'K2 v2.1 (09.12.2026): Bedienung nach Spieldesign-Leitfaden: jeder Tipp zeigt einen Ring (auch ins Leere), kleine Teile lassen sich leichter treffen, Knöpfe mind. 44 px, Tipp-Knopf leuchtet schon nach 25 s Stillstand, dritter Tipp als „Lösung“ gekennzeichnet, Einführung verdeckt das Menü nicht mehr, Lade-Wächter statt ewigem „lade …“.', 'K2 v2.0 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K2 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Spuren für verstimmte Zinke und Tastenschloss.', 'K2 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K2 v1.7 (07.12.2026): KI-Texturen (Gemini: Nussbaum, Mahagoni-Tisch, Messing, Samt, Parkett, Teppich), Salon-Kulisse als Bild.', 'K2 v1.6 (07.12.2026): dunkler Grund unter dem Kamm, Leistung Walze/Deckel.', 'K2 v1.5 (07.12.2026): Kamm aus blankem Federstahl, weniger Schattenwerfer, iPhone schärfer.', 'K2 v1.4 (07.12.2026): Kleinteile ohne Echtzeitschatten (weniger Draw Calls), Auflösung bis 40 % auf dem iPhone.', 'K2 v1.3 (06.12.2026): Flacker-Prüfung, Auflösungsregelung ohne Pendeln.', 'K2 v1.2 (06.12.2026): Leistung: Tisch ohne Echtzeitschatten, kleine Teile werfen keinen Schatten; Hochformat mit engerem Bildwinkel.', 'K2 v1.1 (06.12.2026): Schnitzerei (Akanthus-Füllungen, Pilaster-Ranken, Eckschuhe), Deckel-Intarsie mit Lyra, feiner Stahlkamm (32 Zähne), Bohrraster auf der Walze, Salontisch mit kannelierten Beinen + Parkett, Kamera näher.', 'K2 v1.0 (06.12.2026): Kapitel 2 „Spieluhren-Salon“ spielbar: Orchestrion (Blender, AO-Bake), Walze mit setzbaren Stiften, Stahlkamm mit 8 schwingenden Zinken, Stimmgabel mit sichtbarer Schwebung, Tastenschloss, Tempo-Regler, Sperrklinke, Deckel, Notenblatt, Vogel im Geheimfach; Kulisse Ballsaal (Poly Haven, CC0), Musik Satie Gnossienne 3 (PD).'];
 
 // Tonleiter des Kamms (C-Dur, 8 Zinken) – Kammtöne = echte Glockenaufnahme, per Abspielrate gestimmt
 const HALB = [0, 2, 4, 5, 7, 9, 11, 12], BASIS = .62;
@@ -19,22 +19,22 @@ const S0 = { klinke: false, feder: 0, deckel: false, tempo: 2, tempoGelesen: fal
 const stifteOK = S => S.stifte.every((m, c) => m === (1 << MELODIE[c]));
 
 const HINWEISE = {
-  klinke: ['Die Kurbel dreht leer zurück. Etwas hält die Feder nicht.', 'Neben der Kurbel sitzt eine Sperrklinke. Heute ist sie abgebrochen – 1889 nicht.', 'Zeitrad nach oben (1889), dann die kleine Klinke über der Kurbel antippen. Sie greift dann auch heute.'],
+  klinke: ['Rechts am Gehäuse sitzt eine Kurbel. Sie dreht leer zurück – etwas hält die Feder nicht.', 'Neben der Kurbel sitzt eine Sperrklinke. Heute ist sie abgebrochen – 1889 nicht.', 'Zeitrad nach oben (1889). Die Kurbel sitzt an der rechten Seite des Gehäuses – dorthin drehen (wischen). Dann die Kurbel (oder die kleine Klinke darüber) antippen – in 1889 rastet die Klinke ein und greift dann auch heute.'],
   aufziehen: ['Das Werk braucht Kraft.', 'Kurbel rechts drehen, bis der Zeiger am Federhaus (links in der Nische) voll anzeigt.', 'Viermal die Kurbel antippen. Nicht weiter – Überdrehen merkt sich die Feder.'],
   deckel: ['Unter dem Deckel steht etwas geschrieben.', 'Heute ist der Deckel verzogen. 1889 war er es nicht.', 'Zeitrad nach oben (1889), Deckel antippen. Er bleibt auch heute offen.'],
   tempo: ['Wie schnell soll die Walze laufen?', 'Unter dem Deckel steht eine Tempoangabe – lesbar nur 1889.', '1889: „Andante“. Den Regler rechts neben der Nische in die Mitte stellen (antippen, bis er senkrecht steht).'],
   probelauf: ['Die Walze in 1889 trägt noch eine alte, kurze Spur.', 'Aufziehen, Zeitrad auf 1889, dann den Starthebel links antippen. Achte auf die Zinken, die aufleuchten.', 'Der Vogelruf zupft vier Zinken: 6, 3, 8, 4 (von links gezählt). Starthebel in 1889.'],
   tasten: ['Die Schublade hat ein Tastenschloss.', 'Jede Taste zupft eine Zinke. Spiel den Vogelruf nach – Ton oder Leuchten der Zinke genügt.', 'Vogelruf = Zinken 6, 3, 8, 4 → Tasten 4, 1, 2, 3 (von links).'],
   noten: ['In der Schublade liegt ein Notenblatt.', 'Antippen und mit dem Zeitrad lesen: Die Tinte ist 1889 frisch.', 'Notenblatt antippen, Zeitrad nach oben.'],
-  stimmen: ['Eine Zinke klingt schief.', 'Tippe die Stimmgabel an: Die sechste Zinke schwingt mit und pulsiert (Schwebung). Je langsamer das Pulsieren, desto reiner. Das Bleigewicht lässt sich nur 1889 verschieben.', 'Zeitrad auf 1889 und das kleine Bleigewicht unter Zinke 6 verschieben, dann heute an der Gabel prüfen, bis nichts mehr pulsiert (Position 5 von 7).'],
-  stifte: ['Ilses Melodie muss auf die Walze.', 'Die Notenköpfe am Kammstock zeigen, welche Zinke welcher Note gehört. Stifte setzen geht nur 1889; die unterste Reihe (Ziffer 1) spielt zuerst.', 'In 1889 je Spalte 1–8 einen Stift über diese Zinken setzen: 3, 5, 8, 6, 4, 2, 5, 1.'],
+  stimmen: ['Eine Zinke klingt schief.', 'Tippe die Stimmgabel an (sie liegt vorn rechts auf dem Samt): Die sechste Zinke schwingt mit und pulsiert (Schwebung). Je langsamer das Pulsieren, desto reiner. Das Bleigewicht lässt sich nur 1889 verschieben.', 'Zeitrad auf 1889, dann auf den Stahlkamm hinter der Glasscheibe tippen, wo der Leuchtring sitzt (sechste Zinke). Jedes Antippen schiebt das Bleigewicht eine Stellung weiter – bei Stellung 5 von 7 klingt sie rein.'],
+  stifte: ['Ilses Melodie muss auf die Walze.', 'Die Notenköpfe am Kammstock zeigen, welche Zinke welcher Note gehört. Stifte setzen geht nur 1889; die unterste Reihe (Ziffer 1) spielt zuerst.', 'In 1889 auf die Walze tippen: Jede Reihe 1–8 (die unterste zuerst) bekommt einen Stift über dieser Zinke: 3, 5, 8, 6, 4, 2, 5, 1. Nochmal antippen nimmt den Stift wieder heraus.'],
   abspielen: ['Alles ist bereit.', 'Ilses Fach gibt es nur heute. Spiel ihre Melodie in der Gegenwart.', 'Zeitrad nach unten (heute), Starthebel antippen.'],
   vogel: ['Etwas ist aufgesprungen.', 'Rechts unten am Orchestrion.', 'Tippe den Vogel an.'],
 };
 function offeneZiele(S) {
   const werk = !S.klinke ? 'klinke' : S.feder < 4 ? 'aufziehen' : null;
   const deckel = !S.deckel ? 'deckel' : S.tempo !== TEMPO_OK ? 'tempo' : null;
-  const kamm = !S.vogelruf ? 'probelauf' : !S.lade ? 'tasten' : !S.noten ? 'noten' : S.blei !== BLEI_OK ? 'stimmen' : null;
+  const kamm = S.lade ? (!S.noten ? 'noten' : S.blei !== BLEI_OK ? 'stimmen' : null) : S.vogelruf ? 'tasten' : werk ? null : 'probelauf';   // 12.12.: Tipps folgen dem Stand (Probelauf braucht erst das Werk; offene Lade überspringt Vogelruf)
   const walze = !stifteOK(S) ? 'stifte' : null;
   const finale = S.fach ? 'vogel' : (!werk && !deckel && !kamm && !walze) ? 'abspielen' : null;
   return { werk, deckel, kamm, walze, finale };
@@ -72,6 +72,11 @@ function aufbauen(c) {
   fachDecke = new THREE.Mesh(new THREE.PlaneGeometry(.36, .22), c.MATS.H()); fachDecke.material.transparent = true; fachDecke.position.set(.975, .45, .667); fachDecke.name = 'fachdecke'; c.scene.add(fachDecke);
   vogel = baueVogel(c); vogel.position.set(0, -.07, -.2); vogel.scale.setScalar(.85); fach.add(vogel);
   kurbel = T.M_kurbel; klinke = T.M_klinke; regler = T.M_regler; start = T.M_start; walze = T.M_walze; windfang = T.E_windfang;
+  [.13, .1, .07, .04].forEach((dx, k) => { const o = T['M_taste' + k]; if (o) { o.position.x += dx; o.scale.multiplyScalar(.8); o.material = o.material.clone(); o.material.aoMap = null; o.material.lightMap = null; o.material.needsUpdate = true; } });   // 13.12.: Taste 1 steckte in der Säule → vier Tasten enger, alle sichtbar
+  for (const o of [kurbel, klinke, start, regler, T.M_taste0, T.M_taste1, T.M_taste2, T.M_taste3]) if (o && o.geometry) {   // v2.2: unsichtbare, größere Trefferhülle (nur für den Vorrang-Strahl, kern übergeht Deckkraft 0)
+    o.geometry.computeBoundingBox(); const bb = o.geometry.boundingBox, gr = bb.getSize(new c.THREE.Vector3()), m = bb.getCenter(new c.THREE.Vector3());
+    const h = new c.THREE.Mesh(new c.THREE.BoxGeometry(Math.max(gr.x, .05) * 1.5, Math.max(gr.y, .05) * 1.5, Math.max(gr.z, .05) * 1.5), new c.THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false }));
+    h.position.copy(m); h.name = o.name; o.add(h); }
   // Kammzinken: je eine Gruppe mit Drehpunkt am Kammstock
   const zm = new THREE.MeshPhysicalMaterial({ color: 0x7d858e, metalness: .55, roughness: .28, envMapIntensity: .12, specularColor: 0xe8f0ff, specularIntensity: 1, clearcoat: .5, clearcoatRoughness: .12 });   // v1.5: blanker Federstahl, kühl (metalness < 1 → keine Zeitpatina-Tönung)
   // v1.4: alle 8 Zinken als ein InstancedMesh (1 statt 8 Zeichenoperationen); Gruppen bleiben als unsichtbare Drehpunkte
@@ -106,6 +111,10 @@ function aufbauen(c) {
     const zi = [-1, 1].map(s => { const z = new THREE.BoxGeometry(.18, .012, .012); z.translate(.05, 0, s * .025); return z; });
     const g = mergeGeometries([st, bo, ...zi].map(x => { x.deleteAttribute('uv'); return x.index ? x.toNonIndexed() : x; })); const me = new THREE.Mesh(g, c.stahl()); gabel.add(me); gabel.userData.mesh = me;
     gabel.traverse(o => { if (o.isMesh) { o.name = 'gabel'; o.castShadow = true; } }); }
+  for (const [o, f] of [[blei, 2.4], [gabel.userData.mesh, 1.4]]) if (o && o.geometry) {   // 12.12.: Bleigewicht und Gabel leichter zu treffen
+    o.geometry.computeBoundingBox(); const bb = o.geometry.boundingBox, gr = bb.getSize(new THREE.Vector3()), m = bb.getCenter(new THREE.Vector3());
+    const h = new THREE.Mesh(new THREE.BoxGeometry(Math.max(gr.x, .04) * f, Math.max(gr.y, .04) * f, Math.max(gr.z, .04) * f), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false }));
+    h.position.copy(m); h.name = o.name; o.add(h); }
   // Federhaus-Anzeige vorn links auf dem Nischenboden
   { const t = canvasTex(256, 256, (g, w) => { g.fillStyle = '#e9dcc0'; g.beginPath(); g.arc(128, 128, 124, 0, 7); g.fill(); g.strokeStyle = '#2a1a08'; g.lineWidth = 6; g.stroke();
       g.lineWidth = 4; for (let i = 0; i <= 4; i++) { const a = (-135 + i * 67.5) * Math.PI / 180; g.beginPath(); g.moveTo(128 + Math.sin(a) * 90, 128 - Math.cos(a) * 90); g.lineTo(128 + Math.sin(a) * 112, 128 - Math.cos(a) * 112); g.stroke(); }
@@ -242,10 +251,11 @@ async function handle(n, o, p, c) {
     if (S.klinke) { c.ton('klopf', .3, 1.8); return; }
     if (!c.pastOK()) { c.ton('klopf', .5, 1.2); c.zucke(klinke, .003); c.melde('Von der Sperrklinke ist heute nur ein Stumpf übrig.'); return; }
     c.ton('schloss', .6, 1.6); await c.tween(.4, t => klinke.rotation.x = .55 * (1 - t), c.federn); S.klinke = true;
-    c.geloest('klinke', 'Die Klinke fällt ins Sperrrad. Sie hält – damals und heute.'); return;
+    c.geloest('klinke', 'Die Klinke fällt ins Sperrrad. Sie hält – damals und heute. Jetzt kann die Kurbel die Feder spannen.'); return;
   }
   if (n === 'M_kurbel') {
-    if (!S.klinke) { c.ton('ratsche', .5, .7); await c.tween(.5, t => kurbel.rotation.x = -Math.sin(t * Math.PI) * 1.2); c.melde('Die Kurbel dreht sich – und schnurrt leer zurück.'); return; }
+    if (!S.klinke && c.pastOK()) return handle('M_klinke', klinke, p, c);   // 13.12.: 1889 rastet die Klinke beim Kurbeln selbst ein (die winzige Klinke war kaum zu treffen)
+    if (!S.klinke) { c.ton('ratsche', .5, .7); await c.tween(.5, t => kurbel.rotation.x = -Math.sin(t * Math.PI) * 1.2); c.melde('Die Kurbel dreht sich – und schnurrt leer zurück. Neben ihr steckt nur der Stumpf einer Sperrklinke.'); return; }
     if (S.feder >= 4) {
       if (S.ueber < 3) { S.ueber++; c.ueberdreht('K2 Kurbel'); }
       c.ton('knarren', .7, .6); c.ton('ratsche', .7, .5); c.zucke(kurbel, .01, 'y'); await c.tween(.3, t => nadel.rotation.z = -(4.3 + Math.sin(t * 30) * .1));
@@ -253,7 +263,7 @@ async function handle(n, o, p, c) {
     }
     c.ton('ratsche', .7, 1 + S.feder * .08); c.ton('ratsche', .5, 1.1 + S.feder * .08, .18);
     const r0 = kurbel.rotation.x; await c.tween(.6, t => kurbel.rotation.x = r0 - t * Math.PI * 2);
-    S.feder++; if (S.feder === 4) c.geloest('aufziehen', 'Der Zeiger steht auf voll.'); return;
+    S.feder++; if (S.feder === 4) c.geloest('aufziehen', 'Der Zeiger steht auf voll.'); else c.melde('Die Feder spannt sich (' + S.feder + ' von 4).'); return;
   }
   if (n === 'H_deckel' || n === 'A_deckel' || n === 'M_deckelgriff' || n === 'inschrift') {
     if (S.deckel) { c.melde(c.pastOK() ? 'Die Vergoldung ist frisch: „Für Ilse · Andante“.' : 'Die Schrift ist abgerieben.'); if (c.pastOK() && !S.tempoGelesen) { S.tempoGelesen = true; c.geloest('inschrift'); } return; }
@@ -266,12 +276,18 @@ async function handle(n, o, p, c) {
     await c.tween(.35, t => regler.rotation.z = r0 + (r1 - r0) * t, c.federn); c.melde(TEMPO[S.tempo]);
     if (S.tempo === TEMPO_OK && S.tempoGelesen) c.geloest('tempo'); return;
   }
+  if (!/^M_taste/.test(n) && !S.lade && T.M_taste0) {   // 13.12.: Tipp knapp neben die Tasten zählt für die nächste Taste
+    let best = null, bd = .07; for (let k = 0; k < 4; k++) { const d = p.distanceTo(T['M_taste' + k].getWorldPosition(new THREE.Vector3())); if (d < bd) { bd = d; best = k; } }
+    if (best !== null) return handle('M_taste' + best, T['M_taste' + best], p, c);
+  }
   if (/^M_taste/.test(n)) {
+    if (c.blick.zDist > 4) { const v = new THREE.Vector3(); T.M_taste1.getWorldPosition(v).add(T.M_taste2.getWorldPosition(new THREE.Vector3())).multiplyScalar(.5); c.schau([v.x, v.y, v.z], 2.6); c.melde('Vier kleine Tasten – von hier aus zu fein. Näher heran.'); return; }   // 12.12.: von weitem zoomt der erste Tipp an die Tasten
     const k = +n.slice(7), t0 = T[n]; const z0 = t0.position.z; c.ton('klopf', .2, 2.2);
     await c.tween(.12, t => t0.position.z = z0 - .01 * Math.sin(t * Math.PI)); zupf(c, TASTE_ZINKE[k]);
-    if (S.lade) return;
+    if (S.lade) { c.melde('Taste ' + (k + 1) + ' zupft Zinke ' + (TASTE_ZINKE[k] + 1) + '. Das Schloss ist schon offen.'); return; }
     S.tasten.push(k); const i = S.tasten.length - 1;
-    if (S.tasten[i] !== TASTEN_LOES[i]) { S.tasten = S.tasten[i] === TASTEN_LOES[0] ? [k] : []; return; }
+    if (S.tasten[i] !== TASTEN_LOES[i]) { S.tasten = S.tasten[i] === TASTEN_LOES[0] ? [k] : []; c.melde('Taste ' + (k + 1) + ' zupft Zinke ' + (TASTE_ZINKE[k] + 1) + '. Das Schloss klickt zurück' + (S.tasten.length ? ' – neu begonnen.' : '.')); return; }   // v2.2: Rückmeldung
+    if (S.tasten.length < 4) c.melde('Taste ' + (k + 1) + ' zupft Zinke ' + (TASTE_ZINKE[k] + 1) + '. Im Schloss rastet etwas ein (' + S.tasten.length + ' von 4).');
     if (S.tasten.length === 4) { await c.warte(.6); c.ton('schloss', .9, 1); c.ton('schublade', 1, 1, .2); await c.tween(1.1, t => lade.position.z = .65 + .4 * t, c.schwer); S.lade = true; c.schau([0, .5, .6], 4.5, 0, .45); c.geloest('tasten', 'Der Vogelruf öffnet die Schublade.'); }
     return;
   }
@@ -279,7 +295,7 @@ async function handle(n, o, p, c) {
   if (n === 'M_start') {
     if (laeuft) return;
     c.ton('holz', .4, 1.6); await c.tween(.3, t => start.rotation.z = -.5 * Math.sin(t * Math.PI));
-    if (S.feder < 4) { c.ton('feder', .4, .6); c.melde(S.feder ? 'Die Walze ruckt kurz und bleibt stehen. Zu wenig Kraft.' : 'Nichts. Die Feder ist schlaff.'); return; }
+    if (S.feder < 4) { c.ton('feder', .4, .6); c.melde(S.feder ? 'Die Walze ruckt kurz und bleibt stehen. Zu wenig Kraft – die Feder ist erst zu ' + S.feder + ' von 4 gespannt.' : 'Nichts. Die Feder ist schlaff.' + (S.klinke ? ' Die Kurbel spannt sie.' : ' Die Kurbel rechts spannt sie – wenn etwas sie hält.')); return; }
     const heute = c.S.zeit < .5; c.schau([0, .72, .45], 3.4, 0, .4);
     await walzeLaufen(c, heute);
     if (!heute && !S.vogelruf) { S.vogelruf = true; c.geloest('vogelruf', 'Vier Töne – ein alter Vogelruf. Heute fehlen diese Stifte.'); return; }
@@ -301,10 +317,11 @@ async function handle(n, o, p, c) {
     if (stifteOK(S)) c.geloest('stifte', 'Acht Stifte. Ilses Melodie steht auf der Walze.');
     return;
   }
+  if (S.noten && S.blei !== BLEI_OK && !/^(blei|gabel|zinke5|M_taste|M_start|M_regler|M_kurbel)/.test(n) && p.distanceTo(zinken[5].getWorldPosition(new THREE.Vector3())) < .26) return handle(c.pastOK() ? 'blei' : 'zinke5', blei, p, c);   // 13.12.: jeder Tipp auf Kamm/Glas nahe Zinke 6 zählt
   if (n === 'blei') {
     if (!c.pastOK()) { c.ton('klopf', .2, 2.4); c.melde('Das Bleigewicht sitzt heute fest im alten Wachs.'); return; }
     S.blei = (S.blei + 1) % 7; c.ton('schluessel', .3, 2.4); bleiStellen(S.blei); zupf(c, 5, .4);
-    if (S.blei === BLEI_OK) c.geloest('stimmen'); return;
+    if (S.blei === BLEI_OK) c.geloest('stimmen'); else c.melde('Das Bleigewicht unter Zinke 6 rutscht ein Stück (Stellung ' + (S.blei + 1) + ' von 7). Klingt sie jetzt reiner? Die Gabel verrät es.'); return;
   }
   if (n === 'gabel') {   // Stimmgabel + Zinke 6 zugleich → Schwebung hör- und sichtbar
     gabelA = 1; gabelT = performance.now(); c.ton('glocke', .4, rate(5)); zupf(c, 5, .4);
@@ -312,7 +329,9 @@ async function handle(n, o, p, c) {
     else if (S.blei === BLEI_OK) c.melde('Gabel und sechste Zinke schwingen ruhig im selben Ton.');
     return;
   }
-  if (/^zinke/.test(n)) { const k = +n.slice(5); zupf(c, k);
+  if (/^zinke/.test(n)) { const k = +n.slice(5);
+    if (k === 5 && S.blei !== BLEI_OK && c.pastOK()) return handle('blei', blei, p, c);   // 12.12.: 1889 verschiebt ein Tipp auf Zinke 6 das winzige Gewicht darunter
+    zupf(c, k);
     if (k === 5 && S.blei !== BLEI_OK && c.vz < .5) c.melde('Die sechste Zinke klingt schief. Darunter klebt ein kleines Bleigewicht – und daneben liegt eine Stimmgabel.');
     return; }
   if (n === 'vogel' && S.fach) { c.ton('glocke_lang', .8); c.ende(ENDE); return; }
@@ -370,7 +389,7 @@ kapitel({
   licht: { ziel: [0, .8, 0], kontakt: [3.4, 2.2], boden: [8, 6, -3], innen: [[0, 1.0, .45, .09, 1.3], [.9, .5, .9, .06, 1]] },
   musik: 'musik_k2.m4a', startMeldung: 'Ein Spieluhren-Salon. Das Orchestrion schweigt, seit Ilse fort ist.',
   schattenMin: 700,
-  hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, icons: ICONS, weiter: 'k3.html',
+  zeige: { klinke: ['M_kurbel', 3.4], aufziehen: ['M_kurbel', 3.4], deckel: ['M_deckelgriff', 4], tempo: ['M_regler', 3], probelauf: ['M_start', 3.4], tasten: S => ['M_taste' + TASTEN_LOES[Math.min(S.tasten.length, 3)], 2.4], noten: ['noten', 3], stimmen: ['blei', 2.4], stifte: ['M_walze', 3], abspielen: ['M_start', 3.4], vogel: ['vogel', 3] }, hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, icons: ICONS, weiter: 'k3.html', wichtig: c => [kurbel, ...(c.S.klinke ? [] : [klinke]), start, regler, T.M_taste0, T.M_taste1, T.M_taste2, T.M_taste3, ...(c.S.noten && c.S.blei !== BLEI_OK ? [blei, gabel] : [])],
   bilanzExtra: () => { const n = +(localStorage.getItem('uhrmacher_ueberdreht') || 0); return n ? n + '× überdreht' : 'nie überdreht'; },
   blattGelesen: (z, c) => { if (z > .9 && $blattOffen() && !c.S.noten) { c.S.noten = true; c.geloest('noten', 'Ilses Melodie, acht Noten.'); } },
   probe: { MELODIE, TASTEN_LOES, BLEI_OK, ALPHA, ZX, get walze() { return walze; } },

@@ -39,7 +39,7 @@ export const warte = s => new Promise(r => setTimeout(r, s * 1000 * (window.__pr
 export function zucke(o, amp = .006, achse = 'x') { const p0 = o.position.clone(); return tween(.35, t => o.position[achse] = p0[achse] + Math.sin(t * 30) * amp * (1 - t), x => x).then(() => o.position.copy(p0)); }
 
 // v1.5: Tipp-Kasten bleibt stehen, bis das Ziel gelöst ist, der nächste Tipp kommt oder er angetippt wird
-const TIPPBOX = (() => { const st = document.createElement('style'); st.textContent = '#tippbox{position:fixed;z-index:8;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translate(-50%,20px);max-width:min(560px,86vw);padding:12px 40px 12px 18px;border-radius:20px;background:rgba(20,23,29,.78);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid #e8c77a44;box-shadow:0 10px 40px #0009;color:#e9dcc0;font:15px/1.45 Georgia,serif;opacity:0;pointer-events:none;transition:opacity .45s,transform .55s cubic-bezier(.2,1.3,.3,1)}#tippbox.an{opacity:1;transform:translate(-50%,0);pointer-events:auto}#tippbox b{display:block;font:italic 12px Georgia,serif;color:#e8c77a;margin-bottom:3px;letter-spacing:.05em}#tippbox i{position:absolute;right:12px;top:9px;font-style:normal;color:#c9b38a99;font-size:18px}@media (prefers-reduced-motion:reduce){#tippbox{transition:opacity .2s}}'; document.head.appendChild(st);
+const TIPPBOX = (() => { const st = document.createElement('style'); st.textContent = '#tippbox{position:fixed;z-index:8;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translate(-50%,20px);max-width:min(560px,86vw);padding:12px 40px 12px 18px;border-radius:20px;background:rgba(20,23,29,.78);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid #e8c77a44;box-shadow:0 10px 40px #0009;color:#e9dcc0;font:15px/1.45 Georgia,serif;opacity:0;pointer-events:none;transition:opacity .45s,transform .55s cubic-bezier(.2,1.3,.3,1)}#tippbox.an{opacity:1;transform:translate(-50%,0);pointer-events:auto}#tippbox b{display:block;font:italic 12px Georgia,serif;color:#e8c77a;margin-bottom:3px;letter-spacing:.05em}#tippbox i{position:absolute;right:12px;top:9px;font-style:normal;color:#c9b38a99;font-size:18px}.zring{position:fixed;z-index:4;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:3px solid #ffe6a8;box-shadow:0 0 22px #ffe6a8aa,inset 0 0 12px #ffe6a855;pointer-events:none;animation:zring 1.3s ease-out infinite}@keyframes zring{0%{transform:scale(1.6);opacity:0}35%{opacity:1}100%{transform:scale(.7);opacity:0}}@media (prefers-reduced-motion:reduce){.zring{animation:none;opacity:.9}}#tippbox b::after{content:" · antippen schließt";color:#c9b38a88}@media (prefers-reduced-motion:reduce){#tippbox{transition:opacity .2s}}'; document.head.appendChild(st);
   const el = document.createElement('div'); el.id = 'tippbox'; el.setAttribute('role', 'status'); document.body.appendChild(el);
   el.addEventListener('pointerdown', e => e.stopPropagation()); el.addEventListener('click', e => { e.stopPropagation(); el.classList.remove('an'); });
   return { zeigen(kopf, text) { el.innerHTML = '<b></b><span></span><i>×</i>'; el.querySelector('b').textContent = kopf; el.querySelector('span').textContent = text; el.classList.remove('an'); void el.offsetWidth; el.classList.add('an'); }, aus() { el.classList.remove('an'); }, get an() { return el.classList.contains('an'); } }; })();
@@ -60,7 +60,7 @@ export function kapitel(cfg) {
   const DPR0 = Math.min(devicePixelRatio, 2);
   renderer.setPixelRatio(DPR0); renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
   const scene = new THREE.Scene(); scene.background = new THREE.Color(0x020203);
-  const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 100);
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.2, 100);
   new RGBELoader().load('../assets/hdri/lythwood_lounge_1k.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromEquirectangular(t).texture; pm.dispose(); log('HDRI geladen'); });
   const K = cfg.kulisse;
   if (!K.bild) new RGBELoader().load('../assets/hdri/' + K.hdr + '.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; scene.background = t; scene.backgroundBlurriness = K.blur; scene.backgroundIntensity = K.hell; scene.backgroundRotation?.set(0, K.dreh || 0, 0); log('Kulisse geladen'); });
@@ -88,7 +88,9 @@ export function kapitel(cfg) {
     const w = innerWidth, h = innerHeight, DPR = DPR0 * skal;
     renderer.setPixelRatio(DPR); renderer.setSize(w, h, false);
     camera.aspect = w / h; { const voll = w < h ? 2 * Math.atan(Math.tan(12.5 * Math.PI / 180) / camera.aspect) : 0; camera.fov = w < h ? 38 : 25;   // Hochformat: engerer Winkel, Kamera dafür weiter weg (gleiche Bildbreite, weniger Verzerrung)
-      HOCHF = w < h ? Math.tan(voll / 2) / Math.tan(38 * Math.PI / 360) : 1; } camera.updateProjectionMatrix();
+      HOCHF = w < h ? Math.tan(voll / 2) / Math.tan(38 * Math.PI / 360) * w / (w - 60) : 1; }   // 12.12.: Bildbreite passt in den Platz links vom Zeitrad
+    if (w < h) camera.setViewOffset(w, h, 40, 0, w, h); else camera.clearViewOffset();   // 12.12.: Hochformat-Bild 40 px nach links, damit rechts nichts unter dem Zeitrad liegt
+    camera.updateProjectionMatrix();
     rtMain?.dispose(); rtA?.dispose(); rtB?.dispose();
     rtMain = new THREE.WebGLRenderTarget(w * DPR, h * DPR, { ...rtOpt, samples: HOCHDPR ? 2 : 4 });
     const bw = Math.max(1, (w * DPR) >> 2), bh = Math.max(1, (h * DPR) >> 2);
@@ -250,9 +252,9 @@ export function kapitel(cfg) {
   const glanz = new THREE.DirectionalLight(0xfff0d8, .14); glanz.position.set(-4, 6, 5); scene.add(glanz);
   for (const [x, y, z, i, d] of (L.innen || [])) { const p = new THREE.PointLight(0xffb070, i, d, 2); p.position.set(x, y, z); scene.add(p); }
   if (L.kontakt) { const [w, h] = L.kontakt; const t = canvasTex(256, 256, (g, W, H) => { const r = g.createRadialGradient(W / 2, H / 2, W * .18, W / 2, H / 2, W * .5); r.addColorStop(0, 'rgba(0,0,0,.85)'); r.addColorStop(.55, 'rgba(0,0,0,.45)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, W, H); });
-    const ks = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, opacity: .8 })); ks.rotation.x = -Math.PI / 2; ks.position.y = .004; ks.renderOrder = 1; ks.raycast = () => { }; scene.add(ks); }
+    const ks = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8, opacity: .8 })); ks.rotation.x = -Math.PI / 2; ks.position.y = .004; ks.renderOrder = 1; ks.raycast = () => { }; scene.add(ks); }
   if (L.boden) { const [w, h, y] = L.boden; const t = canvasTex(256, 256, (g, W, H) => { const r = g.createRadialGradient(W / 2, H / 2, W * .1, W / 2, H / 2, W * .5); r.addColorStop(0, 'rgba(0,0,0,.8)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, W, H); });
-    const bs = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, opacity: .75 })); bs.rotation.x = -Math.PI / 2; bs.position.y = y + .005; bs.renderOrder = 1; bs.raycast = () => { }; scene.add(bs); }
+    const bs = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8, opacity: .75 })); bs.rotation.x = -Math.PI / 2; bs.position.y = y + .005; bs.renderOrder = 1; bs.raycast = () => { }; scene.add(bs); }
 
   // ---------- Kamera ----------
   const KA = cfg.kamera;
@@ -296,25 +298,31 @@ function zoomAuf(mx, my, faktor) {
   const SPEICHER = cfg.speicher;
   const S = Object.assign(JSON.parse(JSON.stringify(cfg.S0)), { zeit: 0, hinweis: 0, spielzeit: 0, geloest: [], inv: [], fertig: false }, JSON.parse(localStorage.getItem(SPEICHER) || localStorage.getItem(SPEICHER + '_b') || '{}'));
   const speichern = () => { const j = JSON.stringify(S); localStorage.setItem(SPEICHER, j); localStorage.setItem(SPEICHER + '_b', j); };
-  const geloest = (k, txt) => { if (!S.geloest.includes(k)) { S.geloest.push(k); log('K' + cfg.nr + ' gelöst ' + k + ' nach ' + Math.round(S.spielzeit) + ' s'); } if (txt) melde(txt); };
+  const geloest = (k, txt) => { if (!S.geloest.includes(k)) { S.geloest.push(k); log('K' + cfg.nr + ' gelöst ' + k + ' nach ' + Math.round(S.spielzeit) + ' s');  if (k === hinweisZiel) TIPPBOX.aus(); } if (txt) melde(txt); };
 
   // ---------- Inventar ----------
   let gewaehlt = null;
   function invZeigen() {
     const b = $('#inv'); b.innerHTML = '';
     S.inv.forEach(n => { const k = document.createElement('button'); k.className = 'slot' + (gewaehlt === n ? ' an' : ''); k.innerHTML = cfg.icons?.[n] || n; k.setAttribute('aria-label', n);
-      k.onclick = () => { gewaehlt = gewaehlt === n ? null : n; ton('schluessel', .25, 1.8); invZeigen(); }; b.appendChild(k); });
+      k.onclick = () => { gewaehlt = gewaehlt === n ? null : n; ton('schluessel', .25, 1.8); invZeigen(); melde(gewaehlt ? 'In der Hand. Tippe jetzt die Stelle an, an der es gebraucht wird.' : 'Wieder eingesteckt.'); }; b.appendChild(k); });   // 12.12.: Rückmeldung beim Wählen
     b.classList.toggle('leer', !S.inv.length);
   }
 
   // ---------- Tippen ----------
   const ray = new THREE.Raycaster(), maus = new THREE.Vector2();
   let busy = false, letzteAktion = performance.now(), faden = Object.keys(cfg.offeneZiele(S))[0], zustand = 'spiel', geladen = false;
+  const NAH = [[0,0],[12,0],[-12,0],[0,12],[0,-12],[20,0],[-20,0],[0,20],[0,-20],[15,15],[-15,15],[15,-15],[-15,-15]];
   async function tippen(x, y) {
     if (!geladen || busy || zustand === 'ende') return;
     if ($('#blatt').classList.contains('an')) { blattZu(); return; }
-    maus.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);
-    const hit = ray.intersectObjects(scene.children, true).find(h => { if (!h.object.isMesh) return false; let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v && h.object.visible && !(h.object.material?.opacity === 0) && !h.object.userData.durch; });
+    let hit; const wl = (cfg.wichtig?.(ctx) || []).filter(o => o && o.visible !== false);   // v2.x: kleine, wichtige Teile zuerst (Trefffläche ~44 px)
+    if (wl.length) { let best = 1e9; const v = new THREE.Vector3(), bx = new THREE.Box3();   // unter allen getroffenen wichtigen Teilen das, dessen Mitte dem Finger am nächsten liegt
+      for (const [dx, dy] of NAH) { maus.set((x + dx) / innerWidth * 2 - 1, -((y + dy) / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);
+        for (const h of ray.intersectObjects(wl, true)) { let w = h.object; while (w.parent && !wl.includes(w)) w = w.parent; bx.setFromObject(w).getCenter(v).project(camera);
+          const d = Math.hypot((v.x + 1) / 2 * innerWidth - x, (1 - v.y) / 2 * innerHeight - y); if (d < best) { best = d; hit = h; } } } }
+    if (!hit) for (const [dx, dy] of NAH) { maus.set((x + dx) / innerWidth * 2 - 1, -((y + dy) / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);   // Trefffläche ~44 px
+      hit = ray.intersectObjects(scene.children, true).find(h => { if (!h.object.isMesh) return false; let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v && h.object.visible && !(h.object.material?.opacity === 0) && !h.object.userData.durch; }); if (hit) break; }
     if (!hit) { gewaehlt = null; invZeigen(); return; }
     const n = hit.object.userData.namen?.[hit.instanceId] ?? hit.object.name; log('Tipp ' + n); letzteAktion = performance.now(); faden = cfg.faden(n) || faden;
     await handle(n, hit.object, hit.point);
@@ -346,10 +354,22 @@ function zoomAuf(mx, my, faktor) {
   // ---------- Hinweise: 3 Stufen je offenem Ziel, Faden = zuletzt berührter Bereich ----------
   let hinweisZiel = null, hinweisStufe = 0;
   setInterval(() => { if (TIPPBOX.an && hinweisZiel && !Object.values(cfg.offeneZiele(S)).includes(hinweisZiel)) TIPPBOX.aus(); }, 500);
+  function zeigeAuf(name, dist, yaw = null, pitch = null) {
+    let o = null; scene.traverse(x => { if (!o && x.name === name && x.visible !== false && !(x.material && x.material.opacity === 0)) o = x; }); if (!o) return;
+    const v = new THREE.Box3().setFromObject(o).getCenter(new THREE.Vector3()); schau([v.x, v.y, v.z], Math.min(blick.zDist, dist), yaw, pitch);
+    document.querySelectorAll('.zring').forEach(r => r.remove());
+    const r = document.createElement('div'); r.className = 'zring'; r.style.display = 'none'; document.body.appendChild(r); const t0 = performance.now();   // 12.12.: Ring folgt dem Teil, bis man die Szene antippt (höchstens 60 s)
+    const weg = () => { r.remove(); removeEventListener('pointerdown', aus, true); }, aus = e => { if (e.target.tagName === 'CANVAS') weg(); };
+    addEventListener('pointerdown', aus, true);
+    const lauf = () => { if (!r.isConnected) return; if (performance.now() - t0 > 60000) return weg(); const q = v.clone().project(camera);
+      r.style.display = q.z > 1 ? 'none' : ''; r.style.left = (q.x + 1) / 2 * innerWidth + 'px'; r.style.top = (1 - q.y) / 2 * innerHeight + 'px'; requestAnimationFrame(lauf); };
+    setTimeout(lauf, RM ? 100 : 600);
+  }
   function hinweis() {
     const z = cfg.offeneZiele(S); const ziel_ = z[faden] || Object.values(z).find(x => x); if (!ziel_) return;
     if (hinweisZiel !== ziel_) { hinweisZiel = ziel_; hinweisStufe = 0; }
-    const h = cfg.hinweise[ziel_]; TIPPBOX.zeigen('Tipp ' + (Math.min(hinweisStufe, 2) + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('K' + cfg.nr + ' Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
+    const zg = typeof cfg.zeige?.[ziel_] === 'function' ? cfg.zeige[ziel_](S) : cfg.zeige?.[ziel_]; if (hinweisStufe >= 2 && zg) zeigeAuf(...zg);   // 12.12.: Lösungs-Tipp fährt zum Teil und markiert es
+    const h = cfg.hinweise[ziel_]; TIPPBOX.zeigen(hinweisStufe >= 2 ? 'Tipp 3 von 3 · Lösung' : 'Tipp ' + (hinweisStufe + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('K' + cfg.nr + ' Hinweis ' + ziel_ + '/' + hinweisStufe); hinweisStufe++; speichern();
   }
 
   // ---------- Ende ----------
@@ -366,7 +386,7 @@ function zoomAuf(mx, my, faktor) {
   // ---------- Kontext für das Kapitel ----------
   const teile = {}, zeitMats = [];
   const ctx = { THREE, scene, camera, renderer, S, teile, MATS, messing, stahl, patina, TX, FL, canvasTex, ton, schleifeTon, tween, warte, zucke, ease, federn, schwer, melde, log, geloest, speichern,
-    invZeigen, get gewaehlt() { return gewaehlt; }, set gewaehlt(v) { gewaehlt = v; }, setzeZeit, blick, ziel: zielZ, schau, blattAuf, blattZu, ende, funkenStart, ueberdreht, ueberdrehZahl, zeitMats,
+    invZeigen, zeigeAuf, get gewaehlt() { return gewaehlt; }, set gewaehlt(v) { gewaehlt = v; }, setzeZeit, blick, ziel: zielZ, schau, blattAuf, blattZu, ende, funkenStart, ueberdreht, ueberdrehZahl, zeitMats,
     get zustand() { return zustand; }, get AC() { return AC; }, musikDaempf: 1, musikStellen: () => musikStellen(false), pastOK: () => S.zeit > .8, heuteOK: () => S.zeit < .2, mitteOK: () => S.zeit > .3 && S.zeit < .7, get vz() { return vz; } };
 
   // ---------- Modell laden ----------
@@ -387,7 +407,7 @@ function zoomAuf(mx, my, faktor) {
       const z = new THREE.Mesh(new THREE.CylinderGeometry(R, R, h, 96, 1, true), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, color: new THREE.Color().setScalar(K.bildHell ?? .5), fog: false, depthWrite: false }));
       z.position.y = fb - (K.bildUnten ?? 4) * 2 + h / 2; z.rotation.y = (K.dreh || 0) - Math.PI / 2; z.renderOrder = -1; z.userData.durch = true; z.name = 'kulisse'; scene.add(z); log('KI-Kulisse ' + K.bild); }
     if (cfg.teppich && teile.F_boden) { const [w, d, x = 0, zz = 0] = cfg.teppich, fb = new THREE.Box3().setFromObject(teile.F_boden).max.y;   // v1.7: KI-Teppich unter dem Tisch
-      const tp = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({ ...AI.teppich, color: 0xb8a8a0, roughness: 1, envMapIntensity: .15, normalScale: new THREE.Vector2(.8, .8) })); tp.rotation.x = -Math.PI / 2; tp.position.set(x, fb + .003, zz); tp.receiveShadow = true; tp.userData.durch = true; tp.name = 'teppich'; scene.add(tp); }
+      const tp = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({ ...AI.teppich, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8,  color: 0xb8a8a0, roughness: 1, envMapIntensity: .15, normalScale: new THREE.Vector2(.8, .8) })); tp.rotation.x = -Math.PI / 2; tp.position.set(x, fb + .003, zz); tp.receiveShadow = true; tp.userData.durch = true; tp.name = 'teppich'; scene.add(tp); }
     cfg.aufbauen(ctx);
     scene.traverse(o => { if (o.isMesh && o.castShadow) { const g = o.geometry, n = (g.index ? g.index.count : g.attributes.position.count) / 3; if (n < (cfg.schattenMin ?? 400)) o.castShadow = false; } });   // v1.4: Kleinteile ohne Echtzeitschatten (spart Draw Calls)
     scene.traverse(o => { if (o.isMesh && o.material?.metalness === 1 && !zeitMats.includes(o.material)) zeitMats.push(o.material); });
@@ -402,6 +422,7 @@ function zoomAuf(mx, my, faktor) {
   const uhr2 = j => { const d = letzteZeit ? Math.min(.25, (j - letzteZeit) / 1000) : 0; letzteZeit = j; return d; };
   function schleife() {
     requestAnimationFrame(schleife);
+    if (window.__ruhe) return;   // nur Testwerkzeug (Software-Rendering ~1 fps): Bild kurz anhalten, damit ein Tipp sofort ankommt
     const dt = Math.min(uhr.getDelta(), .05), zt = uhr.elapsedTime, jetzt = performance.now();
     for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
     if (zeiger.size === 0) { blick.zYaw += blick.vy; blick.zPitch = THREE.MathUtils.clamp(blick.zPitch + blick.vp, -.1, 1.3); blick.vy *= .86; blick.vp *= .84; }
@@ -419,7 +440,7 @@ function zoomAuf(mx, my, faktor) {
       for (const m of zeitMats) { m.color.copy(m.userData.c0).lerp(NEU, vz * .55); m.roughness = m.userData.r0 * (1 - vz * .45); }
       cfg.schritt?.(dt, zt, vz, ctx);
     }
-    if (performance.now() - letzteAktion > 90000 && !S.fertig) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
+    if (performance.now() - letzteAktion > 25000 && !S.fertig) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
     renderer.setRenderTarget(rtMain); renderer.render(scene, camera);
     if (window.__probe) { window.__probe.calls = renderer.info.render.calls; window.__probe.tris = renderer.info.render.triangles; }
     pHell.m.uniforms.t.value = rtMain.texture; renderer.setRenderTarget(rtA); renderer.render(pHell.s, quadCam);

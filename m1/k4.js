@@ -1,8 +1,8 @@
 // Finale „Die Werkstatt, heute“ – Ilses Taschenuhr: Zeitfeder, Zeiger, Repetition (Ton + Hämmer sichtbar), Unruh, Entscheidung, 3 Enden.
 import { kapitel, THREE, canvasTex, RM, mergeGeometries, ueberdrehZahl } from './kern.js';
 
-const VERSION = 'K4 v2.1';
-const AENDERUNGEN = ['K4 v2.1 (09.12.2026): Nach dem Ende und Neuladen erscheinen die Entscheidungs-Knöpfe nicht mehr über dem Startknopf; ein gewähltes Ende kann nicht überschrieben werden.', 'K4 v2.0 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K4 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K4 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K4 v1.7 (07.12.2026): KI-Texturen (Gemini), Werkstatt-Kulisse als Bild, Parkett.', 'K4 v1.5 (07.12.2026): iPhone schärfer (weniger MSAA, Auflösung ≥55 %).', 'K4 v1.4 (07.12.2026): ruhigere Kamera im Leerlauf (Flackern).', 'K4 v1.3 (06.12.2026): Gold satter (18 kt Gelbgold), Flacker-Prüfung.', 'K4 v1.2 (06.12.2026): Guilloche als weichgezeichnete Normalenkarte mit Mipmaps/Anisotropie (kein Moiré mehr), Hochformat mit engerem Bildwinkel.', 'K4 v1.1 (06.12.2026): Emaille-Zifferblatt mit Guilloche-Mitte, kleiner Sekunde und Fenstern für Unruh/Hämmer, gebläute Breguet-Zeiger, Rotgold gedämpft, Deckel mit Guilloche + Monogramm IK, Breguet-Spirale, Steine in Chatons, Nussbaumständer mit Samtkissen, Werkbank + Parkett, Werkstatt-Kulisse.', 'K4 v1.0 (06.12.2026): Finale „Werkstatt heute“ spielbar: Ilses Taschenuhr (Blender, AO-Bake) mit Sprungdeckel, Skelett-Zifferring, Repetition mit zwei Hämmern und Tonfedern, Unruh; Entscheidung mit 3 Enden (abhängig vom Überdrehen in allen Kapiteln); Kulisse Werkstatt (Poly Haven, CC0), Musik Bach BWV 1001 Adagio (CC0).'];
+const VERSION = 'K4 v2.3';
+const AENDERUNGEN = ['K4 v2.3 (12.12.2026): Das feine Teil an der Unruh, Krone und Schieber lassen sich leichter treffen; Antippen der Zeiger stellt sie heute wie die Krone; nach dem Öffnen nennt die Meldung, was es zu sehen gibt. Im Hochformat liegt nichts Wichtiges mehr unter dem Zeitrad. Der Lösungs-Tipp (3 von 3) fährt zum gesuchten Teil und markiert es mit einem Leuchtring.', 'K4 v2.2 (09.12.2026): Bedienung nach Spieldesign-Leitfaden: jeder Tipp zeigt einen Ring (auch ins Leere), kleine Teile lassen sich leichter treffen, Knöpfe mind. 44 px, Tipp-Knopf leuchtet schon nach 25 s Stillstand, dritter Tipp als „Lösung“ gekennzeichnet, Einführung verdeckt das Menü nicht mehr, Lade-Wächter statt ewigem „lade …“.', 'K4 v2.1 (09.12.2026): Nach dem Ende und Neuladen erscheinen die Entscheidungs-Knöpfe nicht mehr über dem Startknopf; ein gewähltes Ende kann nicht überschrieben werden.', 'K4 v2.0 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'K4 v1.9 (07.12.2026): Hauptmenü-Knopf oben links, Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt).', 'K4 v1.8 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet.', 'K4 v1.7 (07.12.2026): KI-Texturen (Gemini), Werkstatt-Kulisse als Bild, Parkett.', 'K4 v1.5 (07.12.2026): iPhone schärfer (weniger MSAA, Auflösung ≥55 %).', 'K4 v1.4 (07.12.2026): ruhigere Kamera im Leerlauf (Flackern).', 'K4 v1.3 (06.12.2026): Gold satter (18 kt Gelbgold), Flacker-Prüfung.', 'K4 v1.2 (06.12.2026): Guilloche als weichgezeichnete Normalenkarte mit Mipmaps/Anisotropie (kein Moiré mehr), Hochformat mit engerem Bildwinkel.', 'K4 v1.1 (06.12.2026): Emaille-Zifferblatt mit Guilloche-Mitte, kleiner Sekunde und Fenstern für Unruh/Hämmer, gebläute Breguet-Zeiger, Rotgold gedämpft, Deckel mit Guilloche + Monogramm IK, Breguet-Spirale, Steine in Chatons, Nussbaumständer mit Samtkissen, Werkbank + Parkett, Werkstatt-Kulisse.', 'K4 v1.0 (06.12.2026): Finale „Werkstatt heute“ spielbar: Ilses Taschenuhr (Blender, AO-Bake) mit Sprungdeckel, Skelett-Zifferring, Repetition mit zwei Hämmern und Tonfedern, Unruh; Entscheidung mit 3 Enden (abhängig vom Überdrehen in allen Kapiteln); Kulisse Werkstatt (Poly Haven, CC0), Musik Bach BWV 1001 Adagio (CC0).'];
 const ZIEL = 15;   // 3:45 in Viertelstunden
 const S0 = { deckel: false, zeiger: 0, haar: false, gehoert: false, laeuft: false, wahl: null };
 const HINWEISE = {
@@ -94,6 +94,10 @@ function aufbauen(c) {
   const pts = []; for (let i = 0; i <= 40; i++) { const u = i / 40; pts.push(new THREE.Vector3(.4 + Math.cos(u * 9) * (.05 + u * .15), .92 + Math.sin(u * 9) * (.05 + u * .12) - u * .1, .015 + Math.sin(u * 20) * .004)); }
   haar = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 120, .003, 5), new THREE.MeshStandardMaterial({ color: 0x5a3418, roughness: .5, transparent: true }));
   haar.name = 'haar'; haar.visible = !S.haar; c.scene.add(haar);
+  for (const o of [krone, schieber]) if (o && o.geometry) { o.geometry.computeBoundingBox(); const bb = o.geometry.boundingBox, gr = bb.getSize(new c.THREE.Vector3()), m = bb.getCenter(new c.THREE.Vector3());   // v2.3: größere Trefferhülle
+    const h = new c.THREE.Mesh(new c.THREE.BoxGeometry(Math.max(gr.x, .06) * 1.5, Math.max(gr.y, .06) * 1.5, Math.max(gr.z, .06) * 1.5), new c.THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })); h.position.copy(m); h.name = o.name; o.add(h); }
+  { haar.geometry.computeBoundingBox(); const bb = haar.geometry.boundingBox, gr = bb.getSize(new c.THREE.Vector3()), m = bb.getCenter(new c.THREE.Vector3());   // v2.3: Trefferhülle ums feine Haar
+    const h = new c.THREE.Mesh(new c.THREE.BoxGeometry(Math.max(gr.x, .05) * 1.4, Math.max(gr.y, .05) * 1.4, Math.max(gr.z, .05) * 1.4), new c.THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })); h.position.copy(m); h.name = 'haar'; haar.add(h); }
   // Gravur im Deckel: 1889 frisch, heute abgegriffen
   for (const teil of [0, 1]) {
     const tx = canvasTex(1024, 1024, (g, w) => { g.clearRect(0, 0, w, w); g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -122,12 +126,16 @@ async function repetition(c, q) {   // Stunden tief, Viertel als Doppelschlag (s
 async function handle(n, o, p, c) {
   const S = c.S;
   if (S.wahl) return;
+  if (n === 'zeiger' && S.deckel) {   // v2.3: Zeiger antippen = an der Krone stellen (heute) bzw. erklären (1889)
+    if (c.pastOK()) { c.melde('So standen sie 1889. Heute zeigen sie etwas anderes.'); return; }
+    n = 'M_krone';
+  }
   if (n === 'M_krone') {
     if (!S.deckel) {
       if (!c.pastOK()) { c.ton('klopf', .4, 2); c.zucke(krone, .01, 'y'); c.melde('Der Deckel ist verbeult. Die Krone gibt nicht nach.'); return; }
       c.ton('schloss', .7, 2.2); await c.tween(.12, t => krone.position.y = T.M_krone.position.y - .02 * Math.sin(t * Math.PI));
       await c.tween(1.2, t => deckel.rotation.y = -2.0 * t, c.federn); S.deckel = true; c.schau([0, 1.3, 0], 5.5, -.2, .1);
-      c.geloest('deckel', 'Der Deckel springt auf. Innen eine Gravur.'); return;
+      c.geloest('deckel', 'Der Deckel springt auf. Innen eine Gravur. Rechts am Band ein Schieber, unten rechts die Unruh.'); return;
     }
     if (c.pastOK()) { c.ton('klopf', .3, 2.2); c.melde('1889 ist die Krone gesperrt. Ilses Zeit steht.'); return; }
     if (S.laeuft) return;
@@ -139,6 +147,7 @@ async function handle(n, o, p, c) {
     const alt = c.S.zeit > .5; await repetition(c, alt ? ZIEL : S.zeiger);
     if (alt && !S.gehoert) { S.gehoert = true; c.geloest('repetition', 'Drei tief, drei doppelt: drei Viertel vier.'); } return;
   }
+  if (n === 'M_unruh' && !S.haar) n = 'haar';   // v2.3: wer die Unruh trifft, meint das Haar
   if (n === 'haar') {
     if (S.haar) return;
     if (!c.pastOK()) { c.ton('klopf', .2, 2.4); c.melde('Ein Haar, festgebacken im alten Öl.'); return; }
@@ -193,7 +202,7 @@ kapitel({
   licht: { staerke: 190, ziel: [0, 1.2, 0], kontakt: [2.6, 2], boden: [9, 6, -3], innen: [[0, 1.3, .6, .12, 1.4]] },
   musik: 'musik_k4.m4a', toene: { uhr_tick_loop: 'uhr_tick.wav' }, startMeldung: 'Die Werkstatt, heute. Auf der Matte liegt Ilses Taschenuhr. Sie steht.',
   wanken: .002,
-  hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, weiter: 'index.html',
+  zeige: { deckel: ['M_krone', 3], repetition: ['M_schieber', 3], zeiger: ['M_krone', 3], haar: ['haar', 2.4] }, hinweise: HINWEISE, offeneZiele, faden: FADEN, aufbauen, handle, schritt, weiter: 'index.html', wichtig: c => [krone, schieber, ...(haar && haar.visible && c.S.deckel ? [haar] : [])],
   bilanzExtra: () => { const n = ueberdrehZahl(); return (n ? n + '× überdreht' : 'nie überdreht'); },
   probe: { ZIEL, entscheiden: (was) => entscheiden(window.__probe.ctx, was) },
 });

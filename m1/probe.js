@@ -3,7 +3,7 @@ import { GLTFLoader } from './lib/GLTFLoader.js';
 import { RGBELoader } from './lib/RGBELoader.js';
 import { mergeGeometries } from './lib/BufferGeometryUtils.js';
 
-const VERSION = 'M2 v1.6';
+const VERSION = 'M2 v1.7.3';
 const $ = s => document.querySelector(s);
 $('#ver').textContent = VERSION;
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,7 +12,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const LOG = JSON.parse(localStorage.getItem('uhrmacher_log') || '[]');
 function log(t) { LOG.push(new Date().toISOString().slice(11, 19) + ' ' + t); while (LOG.length > 300) LOG.shift(); localStorage.setItem('uhrmacher_log', JSON.stringify(LOG)); }
 addEventListener('error', e => log('FEHLER ' + e.message));
-const AENDERUNGEN = ['M2 v1.6 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Federschloss per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff.', 'M2 v0.9.9 (07.12.2026): Prolog beginnt nah an der Kassette und fährt langsam zurück; Tischschnitzerei als echtes Relief; Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Prolog: Tisch neu geschnitzt (Akanthus-Fries, Profile, gedrechselte Beine) und ganz im Bild, dynamische Auflösung für flüssige 30 fps.', 'M2 v0.9.7 (07.12.2026): Prolog ohne Flimmern, Tisch mit Beinen ganz im Bild, Überdrehen der Feder wird gezählt.', 'M2 v0.9.6 (06.12.2026): Prolog: Tisch mit gedrechselten Beinen und Schnitzzarge, Dielenboden mit Teppich, Kamera etwas weiter weg.', 'M2 v0.9.5 (06.12.2026): Kapitel 1: hellere Werkstatt-Kulisse, ruhigere Glasbrechung, Bronzeglocke, schneller auf dem Handy.', 'M2 v0.9.4 (06.12.2026): Prolog: kein greller Glanz mehr an der oberen Messingkante der Kassette. Kapitel 1: eigene Werkstatt-Kulisse, Glas mit Brechung, Bronzeglocke, deutlichere Alterung heute.', 'M2 v0.9.3 (06.12.2026): Prolog: kein Leuchtschleier mehr am Messing (Bloom nur für echte Lichtquellen), Messing satter; Kassette passt im Hochformat ganz ins Bild.', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
+const AENDERUNGEN = ['M2 v1.7.3 (12.12.2026): Im Hochformat liegt das Bild etwas weiter links, damit nichts Wichtiges unter dem Zeitrad verschwindet; Zeitrad fängt keine Tipps neben sich mehr ab.', 'M2 v1.7.2 (11.12.2026): Klopfen gibt auch ohne Ton eine Textrückmeldung, kleine Teile in Kapitel 1 leichter zu treffen, ausgeblendete Einführungskarte schluckt keine Tipps mehr.', 'M2 v1.7.1 (09.12.2026): deutlichere Rückmeldungen – falsche Einstellung an Rätseln wird gemeldet, eingesetzte Teile zeigt die Kamera.', 'M2 v1.7 (09.12.2026): Bedienung nach Spieldesign-Leitfaden: jeder Tipp zeigt einen Ring (auch ins Leere), kleine Teile lassen sich leichter treffen, Knöpfe mind. 44 px, Tipp-Knopf leuchtet schon nach 25 s Stillstand, dritter Tipp als „Lösung“ gekennzeichnet, Einführung verdeckt das Menü nicht mehr, Lade-Wächter statt ewigem „lade …“.', 'M2 v1.6 (08.12.2026): Bewegen ruhiger: Zoom gleitet zum Finger statt zu springen, nach dem Zoomen dreht der übrig gebliebene Finger nicht mehr ungewollt, Drehen herangezoomt feiner, kein Nachschwingen nach Stillhalten.', 'M2 v1.5 (07.12.2026): Hauptmenü-Knopf oben links (Kapitelwahl), Zoom zielt auf die Finger, mit zwei Fingern verschieben; Tipp-Knopf beschriftet, Tipps bleiben stehen bis gelöst (antippen schließt). Kapitel 1: Federschloss per Kreiswischen drehen, Zahlenring 0–9 mit Rastenanzeige, Hinweis korrigiert.', 'M2 v1.4 (07.12.2026): Zoom bleibt stehen (Safari-Seitenzoom gesperrt), Bewegungssteuerung per Neigen abgeschaltet. Neuer Name „Ilses Uhr“, neues App-Symbol (Taschenuhr).', 'M2 v1.3 (07.12.2026): Parkett warm und großes Fischgrät, Tischplatte heller mit weichem Lackglanz.', 'M2 v1.2 (07.12.2026): Tischholz warmbraun (Umgebungsglanz gedämpft), Mahagoni ruhig und dunkel, Teppich mit Medaillon scharf + Normal-/Rauheitskarte.', 'M2 v1.1 (07.12.2026): Gemini-Bilder: Nussbaum, Mahagoni, Messing, Parkett, Teppich, Akanthus, Werkstatt-Kulisse.', 'M2 v1.0 (07.12.2026): Eck-Rosetten als geschnitzte Blüten, Feinschliff.', 'M2 v0.9.9 (07.12.2026): Prolog beginnt nah an der Kassette und fährt langsam zurück; Tischschnitzerei als echtes Relief; Boden läuft weich in den Raum aus.', 'M2 v0.9.8 (07.12.2026): Prolog: Tisch neu geschnitzt (Akanthus-Fries, Profile, gedrechselte Beine) und ganz im Bild, dynamische Auflösung für flüssige 30 fps.', 'M2 v0.9.7 (07.12.2026): Prolog ohne Flimmern, Tisch mit Beinen ganz im Bild, Überdrehen der Feder wird gezählt.', 'M2 v0.9.6 (06.12.2026): Prolog: Tisch mit gedrechselten Beinen und Schnitzzarge, Dielenboden mit Teppich, Kamera etwas weiter weg.', 'M2 v0.9.5 (06.12.2026): Kapitel 1: hellere Werkstatt-Kulisse, ruhigere Glasbrechung, Bronzeglocke, schneller auf dem Handy.', 'M2 v0.9.4 (06.12.2026): Prolog: kein greller Glanz mehr an der oberen Messingkante der Kassette. Kapitel 1: eigene Werkstatt-Kulisse, Glas mit Brechung, Bronzeglocke, deutlichere Alterung heute.', 'M2 v0.9.3 (06.12.2026): Prolog: kein Leuchtschleier mehr am Messing (Bloom nur für echte Lichtquellen), Messing satter; Kassette passt im Hochformat ganz ins Bild.', 'M2 v0.8 (06.12.2026): Kapitel 1 „Werkstatt Königsberg“ (Turmuhr-Modell, 10 Rätsel) spielbar, Kapitelwahl auf dem Titel, Weiter-Knopf am Prolog-Ende.', 'M1 v0.7 (06.12.2026): echte Aufnahmen statt Synthesizer-Töne (CC0/PD), Klaviermusik Satie mit Musik-Schalter, Offline-PWA (Service Worker, Icons), Hinweiszähler, Endbild mit Bilanz, Logbuch per Tipp auf die Versionsmarke.', 'M1 v0.6.2: Geheimfach-Licht, Feinschliff Prolog.'];
 if (localStorage.getItem('uhrmacher_ver') !== VERSION) { log('Neue Version ' + VERSION + ': ' + AENDERUNGEN[0]); localStorage.setItem('uhrmacher_ver', VERSION); }
 // Logbuch ansehen: Versionsmarke antippen
 $('#ver').addEventListener('click', () => { const b = $('#logbuch'); b.classList.toggle('an'); b.textContent = AENDERUNGEN.join('\n') + '\n\n— Logbuch —\n' + LOG.slice(-80).reverse().join('\n'); });
@@ -39,7 +39,7 @@ function kulissenBild(ks, alt) {   // v1.1: Werkstatt Königsberg 1889 als gebog
   const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: kt, side: THREE.BackSide, color: alt ? 0x3c3e44 : 0x9a8268, fog: false })); m.position.y = 3.4; ks.add(m); return true; }
 scene.background = new THREE.Color(0x020203);
 scene.fog = new THREE.FogExp2(0x020203, 0.055);
-const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.2, 100);
 
 // ---------- Umgebung für Spiegelungen (warme Lampe, kühles Fenster) ----------
 function baueUmgebung() {
@@ -98,7 +98,7 @@ const pEnde = pass(`uniform sampler2D t; uniform sampler2D b; uniform float zeit
 function groesse() {
   const w = innerWidth, h = innerHeight; DPR = DPR0 * skal;
   renderer.setPixelRatio(DPR); renderer.setSize(w, h, false);
-  camera.aspect = w / h; camera.fov = w < h ? 40 : 25; HOCH = w < h ? Math.max(1, Math.tan(THREE.MathUtils.degToRad(13.5)) / (Math.tan(THREE.MathUtils.degToRad(20)) * camera.aspect)) : 1; camera.updateProjectionMatrix();   // Hochformat: Kamera weiter weg statt Weitwinkel, Kassette passt in die Breite
+  camera.aspect = w / h; camera.fov = w < h ? 40 : 25; HOCH = w < h ? Math.max(1, .78 * Math.tan(THREE.MathUtils.degToRad(13.5)) / (Math.tan(THREE.MathUtils.degToRad(20)) * camera.aspect)) : 1; if (w < h) camera.setViewOffset(w, h, 40, 0, w, h); else camera.clearViewOffset(); camera.updateProjectionMatrix();   // 12.12.: Bild weg vom Zeitrad   // Hochformat: Kamera weiter weg statt Weitwinkel, Kassette passt in die Breite
   rtMain?.dispose(); rtA?.dispose(); rtB?.dispose();
   rtMain = new THREE.WebGLRenderTarget(w * DPR, h * DPR, { ...rtOpt, samples: 4 });
   const bw = Math.max(1, (w * DPR) >> 2), bh = Math.max(1, (h * DPR) >> 2);
@@ -424,7 +424,7 @@ scene.add(new THREE.HemisphereLight(0x302820, 0x050403, .12));
 const fuell = new THREE.DirectionalLight(0xffd8b0, .22); fuell.position.set(5, 2.5, 7); scene.add(fuell);
 // Kontaktschatten: weicher dunkler Fleck direkt unter der Kassette
 { const t = canvasTex(256, 256, (g, w) => { const gr = g.createRadialGradient(128, 128, 30, 128, 128, 128); gr.addColorStop(0, 'rgba(0,0,0,.85)'); gr.addColorStop(.55, 'rgba(0,0,0,.45)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, w); });
-  const ks = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 3.2), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false })); ks.rotation.x = -Math.PI / 2; ks.position.y = .004; scene.add(ks); }
+  const ks = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 3.2), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -8 })); ks.rotation.x = -Math.PI / 2; ks.position.y = .004; scene.add(ks); }
 const nischenLicht = new THREE.PointLight(0xffc89a, 0, 2.2, 1.2); nischenLicht.position.set(2.45, 1.0, .55); scene.add(nischenLicht);
 const innenLicht = new THREE.PointLight(0xffa860, 0, 1.6, 2); innenLicht.position.set(-.72, 1.75, .22); scene.add(innenLicht);
 
@@ -616,10 +616,10 @@ function aufbauen() {
   scheiben = [-1.12, -.78, -.44].map((x, i) => baueScheibe(i, new THREE.Vector3(x, fz, z)));
   // Schlüssel im Geheimfach
   schluessel = baueSchluessel(); schluessel.position.set(SCHL_X, .84, 0); schluessel.rotation.set(0, Math.PI / 2, 0); /* liegt in der Samt-Mulde der Nische */ scene.add(schluessel);
-  schluessel.traverse(o => o.isMesh && klickbar.push(o)); schluessel.visible = S.schritt >= 1 && !S.inv.includes('schluessel') && S.schritt < 3;
+  schluessel.traverse(o => { if (o.isMesh) { o.userData.wichtig = 1; klickbar.push(o); } }); schluessel.visible = S.schritt >= 1 && !S.inv.includes('schluessel') && S.schritt < 3;
   // Zeitfeder in der Schublade
   feder = baueFeder(); feder.position.set(.3, .332, .7); feder.rotation.set(Math.PI / 2, 0, .6); lade.add(feder);
-  feder.traverse(o => o.isMesh && klickbar.push(o)); feder.visible = S.schritt >= 3 && !S.inv.includes('feder') && !S.feder;
+  feder.traverse(o => { if (o.isMesh) { o.userData.wichtig = 1; klickbar.push(o); } }); feder.visible = S.schritt >= 3 && !S.inv.includes('feder') && !S.feder;
   // Brief + Gravur
   brief = baueBrief(); brief.position.set(.67, 1.077, .22); brief.rotation.y = -.07; scene.add(brief); brief.traverse(o => o.isMesh && klickbar.push(o));
   const grav = baueGravur(); grav.position.set(0, 1.3 + .36 + .006, 0); scene.add(grav); pivot.attach(grav);
@@ -657,10 +657,15 @@ function klopf(hohl) { ton('klopf', hohl ? .9 : .55, hohl ? .78 : 1.25); if (hoh
 function zucke(o, amp = .006) { const p0 = o.position.clone(); tween(.35, t => o.position.x = p0.x + Math.sin(t * 30) * amp * (1 - t), x => x).then(() => o.position.copy(p0)); }
 const pastOK = () => S.zeit > .8;
 
+const NAH = [[0,0],[12,0],[-12,0],[0,12],[0,-12],[20,0],[-20,0],[0,20],[0,-20],[15,15],[-15,15],[15,-15],[-15,-15]];
 async function tippen(x, y) {
   if (!pivot || busy) return;
-  maus.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);
-  const hit = ray.intersectObjects(klickbar.filter(o => o.visible !== false), false).find(h => { let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v; });
+  fahrt = null;   // v1.7: Tippen beendet die Startfahrt (sonst zieht die Kamera wieder zurück)
+  let hit; const wichtig = klickbar.filter(o => o.userData.wichtig && o.visible !== false);
+  for (const [dx, dy] of NAH) { maus.set((x + dx) / innerWidth * 2 - 1, -((y + dy) / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);   // kleine wichtige Teile zuerst (Trefffläche ~44 px)
+    hit = ray.intersectObjects(wichtig, false).find(h => { let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v; }); if (hit) break; }
+  if (!hit) for (const [dx, dy] of NAH) { maus.set((x + dx) / innerWidth * 2 - 1, -((y + dy) / innerHeight) * 2 + 1); ray.setFromCamera(maus, camera);   // Trefffläche ~44 px auch für kleine Teile
+    hit = ray.intersectObjects(klickbar.filter(o => o.visible !== false), false).find(h => { let v = true; h.object.traverseAncestors(a => { if (a.visible === false) v = false; }); return v; }); if (hit) break; }
   if (!hit) { gewaehlt = null; invZeigen(); return; }
   const n = hit.object.name; log('Tipp ' + n + ' s' + S.schritt); letzteAktion = performance.now();
   busy = true; try { await handle(n, hit.object); } finally { busy = false; }
@@ -671,8 +676,9 @@ async function handle(n, o) {
   // Holzfüllungen abklopfen
   if (n.startsWith('H_feld') || n === 'H_korpus') {
     const hohl = n === 'H_feld_r'; klopf(hohl); zucke(o, hohl ? .008 : .002);
+    if (!hohl && S.schritt === 0) melde('Tock. Massives Holz.');   // v1.7.2: Klopfen auch ohne Ton verständlich
     if (hohl && S.schritt === 0) {
-      S.klopf++; if (S.klopf === 1) melde('Das klingt hohl …');
+      S.klopf++; if (S.klopf === 1) melde('Tonk … Das klingt hohl. Dahinter ist Platz.');
       if (S.klopf >= 2) { await warte(.4); ton('holz', 1, 1.1); const y0 = o.position.y; await tween(1.1, t => o.position.y = y0 + .52 * t, federn); S.schritt = 1; schluessel.visible = true; ton('glocke', .12, 2); }
     } return;
   }
@@ -700,9 +706,12 @@ async function handle(n, o) {
     const i = +n.slice(7);
     if (S.schritt >= 5.5) { ton('ratsche', .3, .8); return; }
     if (i === 2 && !pastOK()) { klopf(false); zucke(o.parent, .003); melde('Festgerostet.'); return; }
+    if (blick.zDist > 5.5) { zielZ.set(-.78, .9, .9); blick.zDist = 3.6; blick.zYaw = 0; blick.zPitch = .12; }   // v1.7: heranfahren, damit man die Zeichen sieht
     S.scheiben[i] = (S.scheiben[i] + 1) % 6; const r0 = o.rotation.y; ton('ratsche', .8, .9 + i * .12);
     await tween(.3, t => o.rotation.y = r0 + Math.PI / 3 * t, federn);
+    melde('Scheiben oben: ' + S.scheiben.map(v => SYM[v]).join(' · '));
     if (S.schritt === 5 && S.scheiben.every((v, k) => v === LOESUNG[k])) { await warte(.4); ton('schloss', 1, .8); ton('glocke', .3, 1.33, .1); melde('Im Deckel löst sich ein Riegel.'); S.schritt = 5.5; }
+    else if (S.schritt === 5 && S.scheiben.every(v => v !== 0)) melde('Scheiben oben: ' + S.scheiben.map(v => SYM[v]).join(' · ') + ' – der Deckel rührt sich nicht. Stimmen die Zeichen mit dem Deckel überein?');   // v1.7.1: Rückmeldung bei falscher Stellung
     return;
   }
   if ((n === 'M_knauf' || n.startsWith('H_deckel') || n === 'L_einlage' || n.startsWith('M_rahmen')) && S.schritt === 5.5) { S.schritt = 6; await oeffnen(); return; }
@@ -734,12 +743,12 @@ function setzeZeit(v) {
 }
 // Hinweise: 3 Stufen je Schritt
 const HINWEISE = {
-  0: ['Nicht jede Füllung ist gleich.', 'Klopfe auf die Holzfelder und hör genau hin.', 'Die rechte Seitenfüllung klingt hohl. Klopfe zweimal darauf.'],
+  0: ['Nicht jede Füllung ist gleich.', 'Klopfe auf die Holzfelder, auch an den Seiten der Kiste, und hör genau hin.', 'Dreh die Kiste nach rechts: Die rechte Seitenfüllung klingt hohl. Tippe zweimal darauf.'],
   1: ['Im Fach liegt etwas.', 'Tippe auf das, was im Seitenfach glänzt.', 'Nimm den Schlüssel aus dem rechten Seitenfach.'],
   2: ['Wo passt ein Schlüssel?', 'Wähle den Schlüssel unten und tippe aufs Schloss.', 'Schlüssel unten antippen, dann die Messing-Schlossplatte vorn.'],
-  3: ['Die Schublade hat etwas freigegeben.', 'Sieh in die offene Schublade.', 'Nimm den Aufzugschlüssel aus der Schublade.'],
+  3: ['Die Schublade hat etwas freigegeben.', 'Sieh in die offene Schublade.', 'Tippe auf den kleinen Aufzugschlüssel in der offenen Schublade (ggf. mit zwei Fingern heranzoomen).'],
   4: ['Wo lässt sich etwas aufziehen?', 'Schau dir die linke Seite an.', 'Feder unten wählen, dann die Messingbuchse links antippen.'],
-  5: ['Die Scheiben wollen drei Zeichen. Die dritte klemmt.', 'Dreh das Zeitrad am Rand nach oben und sieh dir den Deckel von oben an. Was Du dort verstellst, bleibt verstellt.', 'Auf dem Deckel stehen Mond, Rad, Stern. Die rechte Scheibe lässt sich nur mit hochgedrehtem Zeitrad drehen.'],
+  5: ['Die Scheiben wollen drei Zeichen. Die dritte klemmt.', 'Dreh das Zeitrad am Rand nach oben und sieh dir den Deckel von oben an. Was Du dort verstellst, bleibt verstellt.', 'Jedes Antippen dreht eine Scheibe um ein Zeichen weiter. Stelle Mond, Rad, Stern ein (wie auf dem Deckel); die rechte Scheibe nur mit dem Zeitrad oben auf 1889.'],
   5.5: ['Etwas hat sich gelöst.', 'Der Deckel.', 'Tippe auf den Deckel oder den Griff vorn.'],
   6: ['Im Inneren liegt etwas.', 'Lies den Brief, dann sieh Dir das Zahnrad an.', 'Tippe auf das leuchtende Zahnrad.'] };
 let hinweisSchritt = -1, hinweisStufe = 0;
@@ -751,7 +760,7 @@ const TIPPBOX = (() => { const st = document.createElement('style'); st.textCont
 setInterval(() => { if (TIPPBOX.an && hinweisSchritt !== S.schritt) TIPPBOX.aus(); }, 500);
 function hinweis() {
   if (hinweisSchritt !== S.schritt) { hinweisSchritt = S.schritt; hinweisStufe = 0; }
-  const h = HINWEISE[S.schritt]; if (!h) return; TIPPBOX.zeigen('Tipp ' + (Math.min(hinweisStufe, 2) + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('Hinweis ' + S.schritt + '/' + hinweisStufe); hinweisStufe++;
+  const h = HINWEISE[S.schritt]; if (!h) return; TIPPBOX.zeigen(hinweisStufe >= 2 ? 'Tipp 3 von 3 · Lösung' : 'Tipp ' + (hinweisStufe + 1) + ' von 3', h[Math.min(hinweisStufe, 2)]); S.hinweis++; log('Hinweis ' + S.schritt + '/' + hinweisStufe); hinweisStufe++;
 }
 let meldT; function melde(t, dauer = Math.max(4600, t.length * 75)) { const m = $('#meldung'); m.textContent = t; m.classList.add('an'); clearTimeout(meldT); meldT = setTimeout(() => m.classList.remove('an'), dauer); }
 
@@ -785,6 +794,7 @@ const uhr = new THREE.Clock(); let fpsN = 0, fpsT = 0;
 let letzteZeit = 0; const uhr2 = j => { const d = letzteZeit ? Math.min(.25, (j - letzteZeit) / 1000) : 0; letzteZeit = j; return d; };
 function schleife() {
   requestAnimationFrame(schleife);
+  if (window.__ruhe) return;   // nur Testwerkzeug (Software-Rendering ~1 fps): Bild kurz anhalten, damit ein Tipp sofort ankommt
   let dt = Math.min(uhr.getDelta(), .05); const zt = uhr.elapsedTime, jetzt = performance.now();
   if (window.__probe?.dtFest) dt = window.__probe.dtFest; // nur Test: Kamera sofort einrasten (langsamer Software-Renderer)
   for (let i = tweens.length - 1; i >= 0; i--) { const tw = tweens[i]; const p = Math.min(1, (jetzt - tw.t0) / tw.dauer); tw.fn(tw.e(p)); if (p >= 1) { tweens.splice(i, 1); tw.r(); } }
@@ -815,7 +825,7 @@ function schleife() {
   const v = S.zeit; pEnde.m.uniforms.verg.value = v; sepia += (sepiaZiel - sepia) * k * .3; pEnde.m.uniforms.sepia.value = sepia * .8;
   for (const m of zeitMats) { m.color.copy(m.userData.c0).lerp(NEU, v * .55); m.roughness = m.userData.r0 * (1 - v * .45); }
   if (gravurMat) gravurMat.opacity = THREE.MathUtils.smoothstep(v, .45, .95) * .9;
-  if (performance.now() - letzteAktion > 90000 && S.schritt < 7) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
+  if (performance.now() - letzteAktion > 25000 && S.schritt < 7) { letzteAktion = performance.now(); $('#hilfe').classList.add('puls'); }
   // Rendern
   renderer.setRenderTarget(rtMain); renderer.render(scene, camera);
   pHell.m.uniforms.t.value = rtMain.texture; renderer.setRenderTarget(rtA); renderer.render(pHell.s, quadCam);
@@ -833,7 +843,7 @@ function schleife() {
 }
 schleife();
 
-$('#start').onclick = () => { if (!S.schritt) setTimeout(() => { HEIM.y = -.25; fahrt = { d: 15, y: -.25 }; }, 900); else { HEIM.y = -.25; blick.zDist = 15; ziel.y = -.25; } tonStart(); gyroAn(); $('#titel').classList.add('weg'); log('Gestartet'); setTimeout(() => melde(S.schritt ? 'Weiter, wo Du warst.' : 'Die Kassette aus dem Nachlass. Sie ist schwerer, als sie aussieht.'), 1600); };
+$('#start').onclick = () => { if (!S.schritt) setTimeout(() => { HEIM.y = -.25; fahrt = { d: 10.5, y: -.25 }; }, 900); else { HEIM.y = -.25; blick.zDist = 10.5; ziel.y = -.25; } tonStart(); gyroAn(); $('#titel').classList.add('weg'); log('Gestartet'); setTimeout(() => melde(S.schritt ? 'Weiter, wo Du warst.' : 'Die Kassette aus dem Nachlass. Sie ist schwerer, als sie aussieht.'), 1600); };
 $('#musik').classList.toggle('aus', musikAus);
 $('#musik').onclick = e => { e.stopPropagation(); musikAus = !musikAus; localStorage.setItem('uhrmacher_musik', musikAus ? '0' : '1'); $('#musik').classList.toggle('aus', musikAus); tonStart(); musikStellen(false); log('Musik ' + (musikAus ? 'aus' : 'an')); };
 $('#hilfe').onclick = e => { e.stopPropagation(); $('#hilfe').classList.remove('puls'); hinweis(); };
