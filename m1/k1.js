@@ -3,7 +3,7 @@ import { GLTFLoader } from './lib/GLTFLoader.js';
 import { RGBELoader } from './lib/RGBELoader.js';
 import { mergeGeometries } from './lib/BufferGeometryUtils.js';
 
-const VERSION = 'M2 v1.7.3';
+const VERSION = 'M2 v1.7.3-u1';
 const $ = s => document.querySelector(s);
 $('#ver').textContent = VERSION;
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
