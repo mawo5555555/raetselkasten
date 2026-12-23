@@ -8,7 +8,7 @@ export const HINWEISE = {
   kraxe: ['Die Kraxe hängt an der Wand gleich neben der Eingangstür – am Eingang stehend hinter Dir (umdrehen: wischen). Sie hängt schief, daneben steht eine Kiste mit Gewichten.', '1889 war die Kraxe beladen. Lies die Plomben an den kleinen Uhren – die Gewichte heute tragen dieselben Lot-Zahlen.', 'Heute an die Haken hängen (von der Mitte nach außen): links 4, 5, 2 Lot – rechts 3, 1 Lot. Dann hängt die Kraxe gerade und das Fach springt auf.'],
   klinke: ['Am rechten Regulator sitzt seitlich eine Messing-Fassung mit dem Zeichen der Sperrklinke. Eine Klinke kann nur ein Werk festhalten, das gerade läuft.', 'Die Klinke hält eine Stelle in der Zeit fest, in der sie gesetzt wird. Setz sie, während das Werk läuft – also 1889.', 'Zeitrad auf 1889, unten die Sperrklinke antippen, dann die Fassung am Regulator antippen. Zurück auf heute: Das Werk von 1889 läuft im offenen Gehäuse.'],
   pendel: ['Die beiden Regulatoren hängen am selben Wandbalken. Der Stich daneben erzählt von Huygens.', 'Der Balken muss nachgeben dürfen (Flügelschrauben), und beide Pendel müssen gleich lang sein (Reguliermutter).', 'Heute beide Flügelschrauben am Balken lösen, die Reguliermutter von Regulator II auf Marke III stellen – wie bei Regulator I. Dann kurz zusehen. (Regulator I muss laufen: Klinke 1889 gesetzt.)'],
-  ring: ['Zwei Schriftstücke im Kontor nennen Minuten – eines je Zeit: das Kursbuch auf dem Pult und heute das weiße Emailleschild rechts neben den beiden Regulatoren.', 'Königsberg geht 29 Minuten vor Berlin (12.22 gegen 11.53). Berlin selbst wurde 1893 um 7 Minuten vorgestellt.', '29 − 7 = 22: Mit dem Stellschlüssel den Ortszeit-Ring am rechten Regulator 22 Minuten vorstellen und einrasten.'],
+  ring: ['Zwei Schriftstücke im Kontor nennen Minuten – eines je Zeit: das Kursbuch auf dem Pult und heute das weiße Emailleschild rechts neben den beiden Regulatoren.', 'Königsberg geht 29 Minuten vor Berlin (12.22 gegen 11.53). Berlin selbst wurde 1893 um 7 Minuten vorgestellt.', '29 − 7 = 22: Mit dem Stellschlüssel den Ortszeit-Ring am rechten Regulator 22 Minuten vorstellen und einrasten. Das Werk muss dabei laufen (Klinke in der Fassung, 1889 gesetzt) – sonst sitzt die Stellwelle fest.'],
   bund: ['Unter dem rechten Regulator ist eine Schublade aufgesprungen.', 'In der Schublade liegt etwas Klimperndes.', 'Den Schlüsselbund in der Schublade unter Regulator I antippen.']
 };
 const DINGE = {
@@ -312,7 +312,7 @@ export async function kontorBauen(c) {
       faden('ring');
       if (!z) meldeEinmal('Die Glastür ist verschlossen.');
       else if (k.lade) meldeEinmal('Der Ring ist gestellt: 22 Minuten vor.');
-      else if (!werkLaeuft()) { federT = performance.now(); ton('feder', 1.3, .5); meldeEinmal('Das Werk ist verharzt, die Stellwelle sitzt fest.'); }
+      else if (!werkLaeuft()) { federT = performance.now(); ton('feder', 1.3, .5); meldeEinmal('Das Werk ist verharzt, die Stellwelle sitzt fest. Nur ein laufendes Werk lässt sich stellen: Die Sperrklinke muss 1889 in der Fassung sitzen.'); }
       else if (w !== 'schluessel' && !k.inv.includes('schluessel')) meldeEinmal('Die Stellwelle hat einen Vierkant. Dafür fehlt ein Schlüssel.');
       else { k.wahl = null; invZeigen(); ringKarte(); }
     } else if (id === 'schraube0' || id === 'schraube1') {
